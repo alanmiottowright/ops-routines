@@ -5,8 +5,8 @@
     "subject": "Provide details of Rocket Chat user (TR NO. 48/26)",
     "who": "ATS Cyber Unit via legal@ / Linode",
     "ask": "Data-disclosure request routed to legal@ 23 Nov; confirm legal owns it",
-    "status": "due in 1 days",
-    "elapsed_bd": 4,
+    "status": "overdue",
+    "elapsed_bd": 5,
     "due": "2026-11-30"
   },
   {
@@ -16,7 +16,7 @@
     "who": "Paragon Micro (AP)",
     "ask": "Collections follow-up sent 24 Nov from cfo@; awaiting payment/reply",
     "status": "due in 6 days",
-    "elapsed_bd": 2,
+    "elapsed_bd": 4,
     "due": "2026-12-08"
   },
   {
@@ -26,17 +26,8 @@
     "who": "Mayara Santos (internal)",
     "ask": "Declined renewal as structured; awaiting revised proposal",
     "status": "overdue",
-    "elapsed_bd": 8,
+    "elapsed_bd": 9,
     "due": "2026-11-20"
-  },
-  {
-    "kind": "stale",
-    "thread_id": "1a1b1f0a52edf2f5",
-    "subject": "Address Confirmation",
-    "who": "CSC Global",
-    "ask": "Sent 6 Nov, no CSC reply in 15 bd; call CSC or drop",
-    "status": "overdue",
-    "elapsed_bd": 15
   },
   {
     "kind": "elsewhere",
@@ -78,7 +69,7 @@
   },
   {
     "kind": "elsewhere",
-    "subject": "Pexip Order Form Wegman; IMA Renewal 360D Order Form signature requests",
+    "subject": "Zoho Sign: Pexip/Wegman + IMA 360D done; reminders to sign Order Form (Marcela) and Bordeaux-INP Partner OF (Carlos)",
     "who": "Zoho Sign",
     "ask": "Sign order forms",
     "status": "pending",
