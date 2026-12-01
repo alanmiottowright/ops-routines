@@ -173,3 +173,15 @@ Context harvested by the RC triage routine ([[rocketchat-triage-routine]]). Each
 **Fleet SKU pricing (Pricing_Pexip / Pricing Initiative, 24-Nov-2026):** Pexip gets 40% off Fleet Workspace License in all tiers (~$15K/yr); PMW 740 quote is 26 workspace licenses at $12K to partner; Fleet tier prices awaiting Skelly approval (25-Nov).
 **Pipeline weekly (Pipeline Review, 25-Nov-2026):** 271.3K added (down from 796.1K); QTD 4.3M vs 5.9M target (72.87%).
 **Jugendarbeit Digital churn (rocketchat-revops-and-finance-invoicing, 25-Nov-2026):** Churned to Matrix; moving to Closed Lost, finance checking pending invoices.
+
+**Q4 manager forecasts (RevOps Pipeline Reports, 26-Nov-2026 check-in):** EMEA-APAC low $225K / high $1.53M, closed won DSTA - Project TC $103K, none of the 3 low deals fully qualified (Bruno says Fujitsu UK is in procurement paperwork, Motel One in signature). NORAM low $165K (+$38.3K) / high $1.42M (-$52.8K, L3Harris and Collins), closed won Boeing $2.6K, 1 of 3 low deals qualified. EMEA pipe-gen $1.6M of $3.6M at the 30-Nov team meeting, about 20 working days left.
+
+**Pexip year-end term change (aging-AR, 1-Dec-2026):** the partner asked by email to move the contract to a 1-Dec start/end. Alan requires an addendum or new order form before the change is recognised; Samuel is issuing a new invoice dated 1-Dec in parallel. Skelly to call Alan. Spanish Defense (Pexip deal) implementation only just starting per Bruno, 30-Nov.
+
+**Kryptus renewal (sales-ops, 24-Nov to 1-Dec-2026):** moves legacy Enterprise seats to the 2026 catalog plus SWL, Voice and AI bundle, all at a 65.65% discount; ACV $10,897 → $19,345 (+$8,448), BRL → USD. Aligned with Skelly 30-Nov; Achylley approved 1-Dec.
+
+**FY27 wallet & comp (RevOps Alignment, 1-Dec-2026):** 2027 base = renewal pool $7.62M + multi-year $4.88M = $12.51M, plus $703K of open 2026 renewals entering in the January true-up; pool cut-off 31-Dec. 2026 New Sales: 54 deals in 50 accounts, $2.46M (15-Jan to 23-Nov). Comp review sessions 2-3 Dec, policy by 15-Dec, plans by year-end. Non-ICP accounts ≤$7.5K (38 accounts) move to the Support-led transactional model under Marcelo (CSM&CX-Ops, 27-Nov). Skelly wants 100% Q4 focus; Q1-27 forecast review pushed to week of 14-Dec at the earliest.
+
+**Sales Quoting Calculator live (rocketchat-sales, 30-Nov-2026):** Claude project that prices deals from Zoho and produces PDF quotes/decks; Strategic Initiative "Pricing - Phase 2" marked done.
+
+**Release pipeline incident (Customer Support Backroom, 30-Nov-2026):** download.rocket.chat served a 9.1.0-develop build as 9.0.0; Gabriel Engel says hundreds of installs pulled it. Julio Bertelli fixed it manually (broken record in the ci→releases pipeline); no automated check yet and no decision on notifying affected installs.
