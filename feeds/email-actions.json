@@ -1,88 +1,12 @@
 [
-  {
-    "kind": "my-action",
-    "thread_id": "1a2077978405eb25",
-    "subject": "Provide details of Rocket Chat user (TR NO. 48/26)",
-    "who": "ATS Cyber Unit via legal@ / Linode",
-    "ask": "Data-disclosure request routed to legal@ 23 Nov; confirm legal owns it",
-    "status": "overdue",
-    "elapsed_bd": 5,
-    "due": "2026-11-30"
-  },
-  {
-    "kind": "waiting",
-    "thread_id": "1a20f6f29ccf34d3",
-    "subject": "Outstanding Balance INV4618 and INV4619",
-    "who": "Paragon Micro (AP)",
-    "ask": "Collections follow-up sent 24 Nov from cfo@; awaiting payment/reply",
-    "status": "due in 6 days",
-    "elapsed_bd": 4,
-    "due": "2026-12-08"
-  },
-  {
-    "kind": "waiting",
-    "thread_id": "1a1eb0b4ef44368d",
-    "subject": "Drata renewal",
-    "who": "Mayara Santos (internal)",
-    "ask": "Declined renewal as structured; awaiting revised proposal",
-    "status": "overdue",
-    "elapsed_bd": 9,
-    "due": "2026-11-20"
-  },
-  {
-    "kind": "elsewhere",
-    "subject": "Brex: payment to approve",
-    "who": "Brex",
-    "ask": "Approve pending payment in Brex",
-    "status": "pending",
-    "elapsed_bd": 0,
-    "system": "Brex"
-  },
-  {
-    "kind": "elsewhere",
-    "subject": "Insperity nondiscrimination testing questionnaire",
-    "who": "Insperity",
-    "ask": "Submit questionnaire",
-    "status": "pending",
-    "elapsed_bd": 0,
-    "system": "Insperity"
-  },
-  {
-    "kind": "elsewhere",
-    "subject": "Zoho CRM: Wegmann mention; Calcagni/Engel approvals; closed-won deal changed",
-    "who": "Zoho CRM",
-    "ask": "Review mention; approve/reject deals",
-    "status": "pending",
-    "elapsed_bd": 0,
-    "system": "Zoho CRM"
-  },
-  {
-    "kind": "elsewhere",
-    "subject": "Maryland FAMLI registration for Insperity PEO",
-    "who": "Insperity / MD FAMLI",
-    "ask": "Alan asked 27 Nov to prioritize Mon 30 Nov: register with FAMLI to respond to Insperity PEO invitation (Mayra forwarded)",
-    "status": "priority Mon 30 Nov",
-    "elapsed_bd": 0,
-    "system": "MD FAMLI portal",
-    "due": "2026-11-30",
-    "thread_id": "1a1c08ac0decedca"
-  },
-  {
-    "kind": "elsewhere",
-    "subject": "Zoho Sign: Pexip/Wegman + IMA 360D done; reminders to sign Order Form (Marcela) and Bordeaux-INP Partner OF (Carlos)",
-    "who": "Zoho Sign",
-    "ask": "Sign order forms",
-    "status": "pending",
-    "elapsed_bd": 0,
-    "system": "Zoho Sign"
-  },
-  {
-    "kind": "elsewhere",
-    "subject": "Valor Capital quarterly data request (Sep 2026) reminder",
-    "who": "Ipreo / IHS Markit",
-    "ask": "Submit quarterly data",
-    "status": "pending",
-    "elapsed_bd": 0,
-    "system": "Ipreo"
-  }
+{"kind":"my-action","thread_id":"1a2077978405eb25","subject":"Provide details of Rocket Chat user (TR NO. 48/26)","who":"ATS Cyber Unit via legal@ / Linode","ask":"Data-disclosure request routed to legal@ 23 Nov; confirm legal owns it","status":"overdue","elapsed_bd":6,"due":"2026-11-30"},
+{"kind":"waiting","thread_id":"1a1eb0b4ef44368d","subject":"Drata renewal","who":"Mayara Santos (internal)","ask":"Declined renewal as structured; awaiting revised proposal","status":"overdue","elapsed_bd":10,"due":"2026-11-20"},
+{"kind":"elsewhere","subject":"Approve Insperity power of attorney in FAMLI portal (FAMLI registration done 30 Nov)","who":"Insperity / MD FAMLI","ask":"Approve pending Insperity PEO authorization in FAMLI account; Fernanda asked 1 Dec","status":"pending","elapsed_bd":0,"system":"MD FAMLI portal","due":"2026-12-09"},
+{"kind":"elsewhere","subject":"Brex: payment to approve","who":"Brex","ask":"Approve pending payment in Brex","status":"pending","elapsed_bd":0,"system":"Brex"},
+{"kind":"elsewhere","subject":"Insperity nondiscrimination testing questionnaire","who":"Insperity","ask":"Submit questionnaire","status":"pending","elapsed_bd":0,"system":"Insperity"},
+{"kind":"elsewhere","subject":"Zoho CRM: Wegmann mention; Calcagni/Engel approvals; CBO/COO discount approval","who":"Zoho CRM","ask":"Review mention; approve/reject deals","status":"pending","elapsed_bd":0,"system":"Zoho CRM"},
+{"kind":"elsewhere","subject":"Zoho Sign: AMENDMENT TO ORDER FORM RC-OF-11503 (Daniel Rosenberg); terms-of-supply-agreement (Thiago); Serpro CORE-RJ Order Form (Felipe, via salesops); earlier Order Form (Marcela), Bordeaux-INP OF (Carlos)","who":"Zoho Sign","ask":"Sign documents","status":"pending","elapsed_bd":0,"system":"Zoho Sign"},
+{"kind":"elsewhere","subject":"SAP Ariba certificate renewal EVC4670340 reminder","who":"SAP Ariba","ask":"Renew certificate","status":"pending","elapsed_bd":0,"system":"SAP Ariba"},
+{"kind":"elsewhere","subject":"TeamGuide Pulse #1","who":"TeamGuide","ask":"Complete pulse check-in","status":"pending","elapsed_bd":0,"system":"TeamGuide"},
+{"kind":"elsewhere","subject":"Valor Capital quarterly data request (Sep 2026) reminder","who":"Ipreo / IHS Markit","ask":"Submit quarterly data","status":"pending","elapsed_bd":0,"system":"Ipreo"}
 ]
