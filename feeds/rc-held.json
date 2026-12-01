@@ -1,42 +1,26 @@
 [
- {
-  "rid": "69c694407fef750c23496dd5",
-  "room": "Stock Option Plan",
-  "ask": "Wants Alan to help Mayra with the first question on the option grants (ES-429 / ES-448 exercise prices and board approval dates).",
-  "age_days": 4,
-  "held_since": "2026-11-27",
-  "link": "https://open.rocket.chat/group/nMzChPvyNKP7yNcXh?msg=hdGpkjti6fWQ4SqQW"
- },
- {
-  "rid": "6af5b8d1fdddd0020076b321",
-  "room": "Partner Portal",
-  "ask": "Needs Alan to set an annual budget for a new Marketing AWS account (start ~USD 1,000/yr) for the Partner Portal / Field Kit work.",
-  "age_days": 4,
-  "held_since": "2026-11-27",
-  "link": "https://open.rocket.chat/group/wtkAfiw7x5NthCNXF?msg=uENkwG5sA56xLT7NH"
- },
- {
-  "rid": "67HP7mTrTeqhJpqXPELdRTp6F4MGdGx9zj",
-  "room": "Aline Nunes",
-  "ask": "Asks whether Alan has seen the comments on the GRC renewal thread, and whether he has a next step in the playbook.",
-  "age_days": 5,
-  "held_since": "2026-11-26",
-  "link": "https://open.rocket.chat/direct/67HP7mTrTeqhJpqXPELdRTp6F4MGdGx9zj?msg=CtKYbk2xYL52BdrLr"
- },
- {
-  "rid": "6af4877e0a93df403d80ce09",
-  "room": "Yan",
-  "ask": "Budget 2027 pack for Alan's areas (Management, Ops, Finance, Legal; depts 211/221/231/251): Loom, two artifacts, and a sheet where Alan edits People and Others.",
-  "age_days": 5,
-  "held_since": "2026-11-26",
-  "link": "https://open.rocket.chat/direct/6af4877e0a93df403d80ce09?msg=xJSD2vHX9PQhpjWLE"
- },
- {
-  "rid": "ELdRTp6F4MGdGx9zjNQjT6sArwEx6x4EJ6",
-  "room": "Thiago Paixão",
-  "ask": "Sent the centerprise supplier agreement (reviewed and validated) for Alan to sign.",
-  "age_days": 1,
-  "held_since": "2026-11-30",
-  "link": "https://open.rocket.chat/direct/ELdRTp6F4MGdGx9zjNQjT6sArwEx6x4EJ6?msg=xa4J8E4ziBhDhwHij"
- }
+  {
+    "rid": "67HP7mTrTeqhJpqXPELdRTp6F4MGdGx9zj",
+    "room": "Aline Nunes",
+    "ask": "Asks whether Alan has seen the comments on the GRC renewal thread, and whether he has a next step in the playbook.",
+    "age_days": 5,
+    "held_since": "2026-11-26",
+    "link": "https://open.rocket.chat/direct/67HP7mTrTeqhJpqXPELdRTp6F4MGdGx9zj?msg=CtKYbk2xYL52BdrLr"
+  },
+  {
+    "rid": "6af4877e0a93df403d80ce09",
+    "room": "Yan",
+    "ask": "Budget 2027 pack for Alan's areas (Management, Ops, Finance, Legal; depts 211/221/231/251): Loom, two artifacts, and a sheet where Alan edits People and Others.",
+    "age_days": 5,
+    "held_since": "2026-11-26",
+    "link": "https://open.rocket.chat/direct/6af4877e0a93df403d80ce09?msg=xJSD2vHX9PQhpjWLE"
+  },
+  {
+    "rid": "ELdRTp6F4MGdGx9zjNQjT6sArwEx6x4EJ6",
+    "room": "Thiago Paixão",
+    "ask": "Sent the centerprise supplier agreement (reviewed and validated) for Alan to sign.",
+    "age_days": 1,
+    "held_since": "2026-11-30",
+    "link": "https://open.rocket.chat/direct/ELdRTp6F4MGdGx9zjNQjT6sArwEx6x4EJ6?msg=xa4J8E4ziBhDhwHij"
+  }
 ]
