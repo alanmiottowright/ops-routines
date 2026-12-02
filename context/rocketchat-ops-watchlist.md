@@ -185,3 +185,9 @@ Context harvested by the RC triage routine ([[rocketchat-triage-routine]]). Each
 **Sales Quoting Calculator live (rocketchat-sales, 30-Nov-2026):** Claude project that prices deals from Zoho and produces PDF quotes/decks; Strategic Initiative "Pricing - Phase 2" marked done.
 
 **Release pipeline incident (Customer Support Backroom, 30-Nov-2026):** download.rocket.chat served a 9.1.0-develop build as 9.0.0; Gabriel Engel says hundreds of installs pulled it. Julio Bertelli fixed it manually (broken record in the ci→releases pipeline); no automated check yet and no decision on notifying affected installs.
+
+**Pipeline weekly (Pipeline Review, 2-Dec-2026):** 136.4K added (NORAM 47.7K, EMEA/APAC 28.7K, LAC 60.0K); QTD 4.4M vs 5.9M target (75.18%, up from 72.87%).
+
+**School renewal via partner CCNet (sales-hand-raises, 1-Dec-2026):** Carlos Mayorca asks the CRO to approve a minimum of EUR 1,884/yr and a target of EUR 1,950/yr (3-year term, 90 paid seats, free student/parent seats raised 710 to 920) and to decide whether to waive the mandatory Secure Workspace License; billing to move to CCNet from 5-Dec. No decision seen.
+
+**Virgin Atlantic / Pexip service description (support-backroom, 2-Dec-2026):** Pexip drafted a Service Description for the Rocket.Chat portion of the Virgin Atlantic deal; Scott Truchot asked Marcelo's team to review.

@@ -1,0 +1,125 @@
+{
+  "id": "2026-12-02",
+  "kind": "daily",
+  "generated_at": "2026-12-02T21:10:00Z",
+  "label": "Wed 2 Dec",
+  "tab": "2 Dec",
+  "window_text": "Unread as of 4:00 pm ET",
+  "counts": {
+    "needs": 0,
+    "read": 2,
+    "rooms_triaged": 18,
+    "marked_read": 18,
+    "held": 2
+  },
+  "needs": [],
+  "read": [
+    {
+      "room": "Pipeline Review (Weekly)",
+      "rid": "651fc6551da6e3f3bface3ec",
+      "who": "Daniel Hauser Rosenberg",
+      "summary": "Weekly review: 136.4K pipeline added globally; QTD 4.4M vs 5.9M target (75.18%, up from 72.87%). NORAM 47.7K, EMEA/APAC 28.7K, LAC 60.0K; upsell 61.6K.",
+      "why": "Quarter pipeline still ~1.5M short of target with about 4 weeks left.",
+      "link": "https://open.rocket.chat/group/Pipeline Review (Weekly)?msg=toiwobcx9t94mefrE",
+      "important": true
+    },
+    {
+      "room": "rocketchat-security",
+      "rid": "YFGDi4YmQEda4FkPC",
+      "who": "Scott Truchot",
+      "summary": "Proposes revisiting in-product banner notifications for connected customers given the rapid pace of AI-found vulnerabilities; Gabriel Engel separately asks whether anyone knows of a security issue with a particular customer.",
+      "why": "Possible customer security exposure and a product policy question; no owner yet.",
+      "link": "https://open.rocket.chat/group/rocketchat-security?msg=qZ22ge8f9DF4rtjwf",
+      "important": false
+    }
+  ],
+  "skim": [
+    {
+      "room": "rocketchat-aging-accounts-receivable",
+      "gist": "Sciences Po renewal: order form shows EUR 960 (PO FP00404233) vs CRM and PO FP00414619 at EUR 1,261; Samuel asked Achylley and Marcela to confirm and is replying to Carlos by email.",
+      "link": "https://open.rocket.chat/group/rocketchat-aging-accounts-receivable?msg=m942gSgwSaTK5Rqun"
+    },
+    {
+      "room": "rocketchat-sales-ops",
+      "gist": "Quote-vs-deal confusion on a deal; Daniel shared the quote doc and asks whether it is the standard format; Samuel to send a card payment link once looped into the email thread.",
+      "link": "https://open.rocket.chat/group/rocketchat-sales-ops?msg=PbKQXeRAsAhMSDBFB"
+    },
+    {
+      "room": "sales-hand-raises",
+      "gist": "Carlos Mayorca (1 Dec) asks the CRO for approval of a school renewal moving to partner CCNet: floor EUR 1,884/yr, target EUR 1,950/yr, 3-year term, and a call on waiving the mandatory Secure Workspace License; plus hand-raise alerts, incl. a 450-500 user on-prem inquiry.",
+      "link": "https://open.rocket.chat/group/sales-hand-raises?msg=yGt4dzQC6gbXATpKb"
+    },
+    {
+      "room": "rocketchat-dev",
+      "gist": "GitHub link-preview bug reported; Virtru is also blocking the rocket.chat URL (Morgan Lemke), Gabriel asks if rocketchat.com works for them.",
+      "link": "https://open.rocket.chat/channel/rocketchat-dev?msg=cr58JkA8RxybnW3eT"
+    },
+    {
+      "room": "support-backroom",
+      "gist": "Scott shared a Pexip-drafted Service Description for a Virgin Atlantic deal and asked Marcelo's team to review the Rocket.Chat portion.",
+      "link": "https://open.rocket.chat/channel/support-backroom?msg=faPGY3dgJ3gvK48r2"
+    },
+    {
+      "room": "NORAM Marketing",
+      "gist": "Kristina supplied a video and copy on the ABAC-enforced workspace (9.0) for a LinkedIn post; Monica approved.",
+      "link": "https://open.rocket.chat/group/NORAM Marketing?msg=pj9Hyh7WdTLyntfne"
+    },
+    {
+      "room": "[EoY Gift Card] 2026",
+      "gist": "Amanda and Ana discussing whether contractors should get the same gift card value; Amanda favors one simple amount.",
+      "link": "https://open.rocket.chat/group/[EoY Gift Card] 2026?msg=fX2EnIgBAKpJ7b4RT"
+    },
+    {
+      "room": "EMEA Sales Team",
+      "gist": "Monthly Docs-to-buy-intent report: Bavarian State Portal is the hottest public-sector account; Swedish Economic Crime Authority flagged in the Nordics.",
+      "link": "https://open.rocket.chat/channel/EMEA Sales Team?msg=zAnkoCKstEeWyNpQD"
+    },
+    {
+      "room": "[RevOps] Pipeline Reports - EMEA-APAC",
+      "gist": "Weekly regional report posted (Bruno Weiblen, week of 30 Nov).",
+      "link": "https://open.rocket.chat/group/[RevOps] Pipeline Reports - EMEA-APAC?msg=emraits5LgZAXa4mh"
+    },
+    {
+      "room": "rocketchat-q-and-a",
+      "gist": "Daily Koko emoji check-in.",
+      "link": "https://open.rocket.chat/channel/rocketchat-q-and-a?msg=ZFBpv7KK5RyG7aNoe"
+    }
+  ],
+  "quiet": [
+    {
+      "room": "rocketchat-sales-alerts",
+      "count": 30
+    },
+    {
+      "room": "sales-product-tour-requests",
+      "count": 2
+    },
+    {
+      "room": "random",
+      "count": 2
+    },
+    {
+      "room": "[RevOps] Pipeline Reports - NORAM",
+      "count": 2
+    },
+    {
+      "room": "confluence-publishers",
+      "count": 1
+    },
+    {
+      "room": "rocketchat-thanks",
+      "count": 1
+    }
+  ],
+  "quiet_note": "Nothing triggered. (Confluence flagged a low-severity view-restriction removal on the PEOPLE page 'How We Pay at Rocket.Chat'; no action implied.)",
+  "watchlist": [
+    "Pipeline weekly 2-Dec (QTD 75.18%)",
+    "School renewal via CCNet pricing approval",
+    "Virgin Atlantic / Pexip service description"
+  ],
+  "integrity": "18 unread -> 18 marked read, 0 held from unread; the re-check matched (0 unread). No @alan.wright asks. 2 earlier open DM asks (Yan, Thiago) carried forward in the held feed; Aline dropped (Alan messaged her 2 Dec). sales-alerts count capped at 30 by the history call. Run text mentioned tier commands and stars; PROMPT.md has no such parts, so none were applied. Page: not published from cloud (the local conductor republishes it).",
+  "dm": {
+    "rid": "6b04a6111b0e8554851a02c0",
+    "parent_id": "FFsWy9JDoYogDkY2A"
+  }
+}
