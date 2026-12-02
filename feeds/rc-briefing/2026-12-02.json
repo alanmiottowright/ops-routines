@@ -117,7 +117,7 @@
     "School renewal via CCNet pricing approval",
     "Virgin Atlantic / Pexip service description"
   ],
-  "integrity": "18 unread -> 18 marked read, 0 held from unread; the re-check matched (0 unread). No @alan.wright asks. 2 earlier open DM asks (Yan, Thiago) carried forward in the held feed; Aline dropped (Alan messaged her 2 Dec). sales-alerts count capped at 30 by the history call. Run text mentioned tier commands and stars; PROMPT.md has no such parts, so none were applied. Page: not published from cloud (the local conductor republishes it).",
+  "integrity": "18 unread -> 18 marked read, 0 held from unread; the re-check matched (0 unread). No @alan.wright asks. 2 earlier open DM asks (Yan, Thiago) carried forward in the held feed; Aline dropped (Alan messaged her 2 Dec). sales-alerts count capped at 30 by the history call. Run text mentioned tier commands and stars; PROMPT.md has no such parts, so none were applied. Page published from cloud.",
   "dm": {
     "rid": "6b04a6111b0e8554851a02c0",
     "parent_id": "FFsWy9JDoYogDkY2A"
