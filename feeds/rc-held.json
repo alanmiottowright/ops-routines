@@ -1,18 +1,18 @@
 [
- {
-  "rid": "6af4877e0a93df403d80ce09",
-  "room": "Yan",
-  "ask": "Budget 2027 pack for Alan's areas (Management, Ops, Finance, Legal; depts 211/221/231/251): Loom, two artifacts, and a sheet where Alan edits People and Others.",
-  "age_days": 6,
-  "held_since": "2026-11-26",
-  "link": "https://open.rocket.chat/direct/6af4877e0a93df403d80ce09?msg=xJSD2vHX9PQhpjWLE"
- },
- {
-  "rid": "ELdRTp6F4MGdGx9zjNQjT6sArwEx6x4EJ6",
-  "room": "Thiago Paix\u00e3o",
-  "ask": "Sent the centerprise supplier agreement (reviewed and validated) for Alan to sign.",
-  "age_days": 2,
-  "held_since": "2026-11-30",
-  "link": "https://open.rocket.chat/direct/ELdRTp6F4MGdGx9zjNQjT6sArwEx6x4EJ6?msg=xa4J8E4ziBhDhwHij"
- }
+  {
+    "rid": "68c41d58c96a47b4a0922c75",
+    "room": "[Finance] [Internal] Operations",
+    "ask": "Approve this week's payments (Santander BRL 3,573.54 + Brex USD 54,154.19 = USD 54,850.67); Karine followed up at 19:53 UTC asking if you've checked.",
+    "age_days": 0,
+    "held_since": "2026-12-03",
+    "link": "https://open.rocket.chat/group/xpTnTy7jXyQffkNMn?msg=wrMoxgkcTFA4jZj5u"
+  },
+  {
+    "rid": "650c40db43d05276bc4d3046",
+    "room": "People Projects",
+    "ask": "Asks you and Ana Paula whether giving Mayra Carta access while she works with Drummond Advisors on the stock option plan review is a problem (Ana Paula said no problem).",
+    "age_days": 0,
+    "held_since": "2026-12-03",
+    "link": "https://open.rocket.chat/group/People-Projects?msg=aGK5fLQh6Dy4NCLBw"
+  }
 ]

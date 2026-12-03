@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-03",
+  "kind": "daily",
+  "generated_at": "2026-12-03T21:09:24Z",
+  "label": "Thu 3 Dec",
+  "tab": "3 Dec",
+  "window_text": "Unread as of 4:00 pm ET",
+  "counts": {
+    "needs": 2,
+    "read": 1,
+    "rooms_triaged": 12,
+    "marked_read": 10,
+    "held": 2
+  },
+  "needs": [
+    {
+      "room": "[Finance] [Internal] Operations",
+      "rid": "68c41d58c96a47b4a0922c75",
+      "who": "Karine Dourado",
+      "ask": "Approve this week's payments (Santander BRL 3,573.54 + Brex USD 54,154.19 = USD 54,850.67); Karine followed up at 19:53 UTC asking if you've checked.",
+      "age_days": 0,
+      "link": "https://open.rocket.chat/group/xpTnTy7jXyQffkNMn?msg=wrMoxgkcTFA4jZj5u"
+    },
+    {
+      "room": "People Projects",
+      "rid": "650c40db43d05276bc4d3046",
+      "who": "Fernanda Bernardes",
+      "ask": "Asks you and Ana Paula whether giving Mayra Carta access while she works with Drummond Advisors on the stock option plan review is a problem (Ana Paula said no problem).",
+      "age_days": 0,
+      "link": "https://open.rocket.chat/group/People-Projects?msg=aGK5fLQh6Dy4NCLBw"
+    }
+  ],
+  "read": [
+    {
+      "room": "Amanda Oliveira",
+      "rid": "ELdRTp6F4MGdGx9zjzssPT52X9eKWz8YmA",
+      "who": "Amanda Oliveira",
+      "summary": "Shared the job description for Marcelo's AI Lead role: lead AI solutions across G&A, working with GTM Ops, Business Systems and Data, COO as executive sponsor.",
+      "why": "People change under your sponsorship; the JD is for your review.",
+      "link": "https://open.rocket.chat/direct/ELdRTp6F4MGdGx9zjzssPT52X9eKWz8YmA?msg=Ja8xP3Hs2JoFsqL8C",
+      "important": false
+    }
+  ],
+  "skim": [
+    {
+      "room": "rocketchat-dev",
+      "gist": "Question on seeing all thread followers; Apps.QA updated the workspace from 9.1.0-rc.5 to 9.1.0.",
+      "link": "https://open.rocket.chat/channel/rocketchat-dev?msg=45opLhndeQLwutaKA"
+    },
+    {
+      "room": "US-employees",
+      "gist": "Tom Strobel thanked the team for the clarity provided.",
+      "link": "https://open.rocket.chat/group/US-employees?msg=MqqKtmATSmrDqfPT7"
+    },
+    {
+      "room": "rocketchat-q-and-a",
+      "gist": "Koko's daily question on what people do to make the world a better place.",
+      "link": "https://open.rocket.chat/channel/rocketchat-q-and-a?msg=gZ4FCCNmNWm2wMzyc"
+    }
+  ],
+  "quiet": [
+    {
+      "room": "rocketchat-sales-alerts",
+      "count": 30
+    },
+    {
+      "room": "Customer Support Backroom",
+      "count": 18
+    },
+    {
+      "room": "random",
+      "count": 5
+    },
+    {
+      "room": "support-backroom",
+      "count": 2
+    },
+    {
+      "room": "rocketchat-thanks",
+      "count": 1
+    },
+    {
+      "room": "Koko",
+      "count": 1
+    }
+  ],
+  "quiet_note": "Nothing triggered.",
+  "watchlist": [],
+  "integrity": "12 unread → 10 marked read, 2 held; the re-check matched. No failures. The two earlier held DMs (Yan budget pack, Thiago supplier agreement) were no longer unread this run, so they dropped off the held feed; check them if still open.",
+  "dm": {
+    "rid": "6b04a6111b0e8554851a02c0",
+    "parent_id": "Q8DWqh4MbA5475cKr"
+  }
+}
