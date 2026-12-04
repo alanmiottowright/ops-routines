@@ -102,7 +102,7 @@
   "watchlist": [
     "Critical security release and cloud fleet upgrade (BBTS exception)"
   ],
-  "integrity": "15 unread → 15 marked read, 0 held; re-check matched after one retry on BBTS Internal (new messages arrived mid-run). sales-alerts read capped at 30 newest. Held feed reset to [] (previous finance payment approval room was no longer unread). Page: not published from cloud (the local conductor republishes it).",
+  "integrity": "15 unread → 15 marked read, 0 held; re-check matched after one retry on BBTS Internal (new messages arrived mid-run). sales-alerts read capped at 30 newest. Held feed reset to [] (previous finance payment approval room was no longer unread). Page published from cloud.",
   "dm": {
     "rid": "6b04a6111b0e8554851a02c0",
     "parent_id": "kAPeWKHTGXkSreffC"
