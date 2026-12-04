@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-04",
+  "kind": "daily",
+  "generated_at": "2026-12-04T21:12:00Z",
+  "label": "Fri 4 Dec",
+  "tab": "4 Dec",
+  "window_text": "Unread as of 4:00 pm ET",
+  "counts": {
+    "needs": 0,
+    "read": 2,
+    "rooms_triaged": 15,
+    "marked_read": 15,
+    "held": 0
+  },
+  "needs": [],
+  "possibly_missed": [],
+  "read": [
+    {
+      "room": "Customer Support Backroom",
+      "rid": "EHcemnckAFFisuS8K",
+      "who": "Julio Bertelli",
+      "summary": "Immediate upgrade being pushed to all cloud-hosted workspaces after today's security release (two critical vulnerabilities); fleet mostly on 9.0.0 so a minor bump, and now on 9.1.0 flat except BBTS.",
+      "why": "Critical security release; customer-facing fleet patching with one dedicated-cluster exception.",
+      "link": "https://open.rocket.chat/group/Customer%20Support%20Backroom?msg=GGbrtecaa7CNAqN2K",
+      "important": false
+    },
+    {
+      "room": "BBTS Internal",
+      "rid": "65a56a919a64d730c0540f1a",
+      "who": "Julio Bertelli",
+      "summary": "BBTS patch upgrade to 8.7.3 scheduled for 18:00 BRT (Gabriel Casals approved, after hours); BBTS QA workspace has unacceptable 5xx rates, and an unknown suspended bbts-debug workspace (6.10.2) will be removed if nobody claims it.",
+      "why": "Only customer still off the fleet-wide security upgrade; QA instability and an orphan workspace.",
+      "link": "https://open.rocket.chat/group/BBTS%20Internal?msg=Mf3BCQTGNJK2Lr4yk",
+      "important": false
+    }
+  ],
+  "skim": [
+    {
+      "room": "Privacy-Security Requests/Forms",
+      "gist": "Two more GDPR-style erasure requests (Desk #117084, #116889); both accounts are free/unused with no deals, and Julio and Julia confirmed no CRM record or deleted.",
+      "link": "https://open.rocket.chat/group/Privacy-Security%20Requests%2FForms?msg=jCeMGtEEHBnpMwgGR"
+    },
+    {
+      "room": "[Employee Devices] Approvals",
+      "gist": "Thread on a departing employee's laptop still tied to an Apple ID; security can't verify remotely, a Monday call is set, and they are discussing a screen-share offboarding step after your question on confirming reconfiguration before offboarding.",
+      "link": "https://open.rocket.chat/group/%5BEmployee%20Devices%5D%20Approvals?msg=oJ0RZN7JdyuJRRNmB"
+    },
+    {
+      "room": "EMEA Partnerships & Sales/CSM",
+      "gist": "Sanitas renewal: Carlos asks whether to use a partner; Luis notes a partner adds a 10% uplift just for their margin and wants customer health and uplift goals first.",
+      "link": "https://open.rocket.chat/group/EMEA%20Partnerships%20%26%20Sales%2FCSM?msg=XA2SRXhTfJiYuabSg"
+    },
+    {
+      "room": "rocketchat-dev",
+      "gist": "Settings vs permissions question on restricting file uploads; QA workspace auto-updated to sha-f47b02c.",
+      "link": "https://open.rocket.chat/channel/rocketchat-dev?msg=aaZba76ENuY2PmCXH"
+    },
+    {
+      "room": "rocketchat-security",
+      "gist": "Google drops trust for ECDSA P-256 CA keys in March 2027; Rocket.Chat already moving to X25519MLKEM768. A joke image was also posted.",
+      "link": "https://open.rocket.chat/channel/rocketchat-security?msg=6tweRGuN2rbJeXMtx"
+    },
+    {
+      "room": "EMEA Sales Team",
+      "gist": "New Dutch Ministry of Justice (CJIB) webinar lead being followed up; UK Events 2027 and Benelux community workspace notes for Damovo.",
+      "link": "https://open.rocket.chat/channel/EMEA%20Sales%20Team?msg=ZebZ7SyD4fhZc8DK3"
+    },
+    {
+      "room": "Escalated-Red-Accounts",
+      "gist": "Gabriel Casals: currently zero escalated red accounts (FYI only).",
+      "link": "https://open.rocket.chat/group/Escalated-Red-Accounts?msg=n3GyjYAd5J57W6jxf"
+    },
+    {
+      "room": "cloud-sre-support",
+      "gist": "New cloud workspace announced for Nutrameg (formerly Science22.com).",
+      "link": "https://open.rocket.chat/channel/cloud-sre-support?msg=wEAtKcFwafpSJaxbJ"
+    }
+  ],
+  "quiet": [
+    {
+      "room": "rocketchat-sales-alerts",
+      "count": 30
+    },
+    {
+      "room": "sales-product-tour-requests",
+      "count": 1
+    },
+    {
+      "room": "random",
+      "count": 3
+    },
+    {
+      "room": "rocketchat-q-and-a",
+      "count": 1
+    },
+    {
+      "room": "Koko",
+      "count": 1
+    }
+  ],
+  "quiet_note": "Nothing triggered.",
+  "watchlist": [
+    "Critical security release and cloud fleet upgrade (BBTS exception)"
+  ],
+  "integrity": "15 unread → 15 marked read, 0 held; re-check matched after one retry on BBTS Internal (new messages arrived mid-run). sales-alerts read capped at 30 newest. Held feed reset to [] (previous finance payment approval room was no longer unread). Page: not published from cloud (the local conductor republishes it).",
+  "dm": {
+    "rid": "6b04a6111b0e8554851a02c0",
+    "parent_id": "kAPeWKHTGXkSreffC"
+  }
+}
