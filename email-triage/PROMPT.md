@@ -60,6 +60,9 @@ Therefore:
 - Only when you must quote or summarize the substance of that latest message, re-fetch that ONE message with `get_message` / `messageFormat: PLAIN_TEXT`. Do not summarize from a search snippet: snippets belong to whichever message the search chose to show, which may be several messages stale.
 - A thread whose `search_threads` message count equals the cap is presumed truncated. Never conclude anything from it without the `get_thread` call.
 
+=== INBOX SWEEP — HOW TO FIND AUTO-ARCHIVE MAIL (learned 2026-12-04) ===
+`search_threads` with THREAD_VIEW_MINIMAL / SUMMARY / METADATA_ONLY silently DROPS some threads (Claude "Meeting notes" and "shared ... on Claude" mail came back as an empty `threads` array although `resultCountEstimate` was 16 and 12). Never trust an empty or short list when the estimate is larger. Discover with `view: THREAD_VIEW_IDS_ONLY`, which returns every ID, and archive by ID. Filter on `in:inbox is:unread` plus sender/subject terms; a bare `in:inbox` inside a large OR group is not reliable on its own, so keep `in:inbox is:unread` at the front. After archiving, re-run the same IDS_ONLY query: it must return `{}`. If it does not, loop (page size 50) until it does, and report any remainder in Run integrity. Claude notifications arrive with subjects like "<Name> shared \"...\" with you on Claude", "You've been invited to edit an artifact" and "Meeting notes: ..."; match on those subjects as well as the sender. Brex payment alerts arrive from payment_alerts@brex.com with a Promotions tab label; they are still archived.
+
 === RUN POLICY ===
 One run per weekday, fired by a Claude Code cloud routine at 13:00 UTC (08:00 ET in winter). There is no catch-up: if a run fails, the next one fully covers the gap because the tracker re-scans all unread mail and every tracked thread.
 

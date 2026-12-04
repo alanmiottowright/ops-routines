@@ -28,3 +28,5 @@ Reviewed ~20 runs of the [[email-triage]] task on 2026-07-29 and rewrote the ski
 **2026-11-27 (Alan):** Virginia sales tax (Baker Tilly) thread 19e74bdb2f07ce8d closed out — labels removed, pin retired, no longer reported. **MD FAMLI registration** (thread 1a1c08ac0decedca, Mayra's "Action Required: Register with FAMLI") starred + unread + inbox; Alan wants it top priority on Mon 2026-11-30 — lead the report's "Needs me today" with it that day, then resume normal act-elsewhere handling.
 
 **2026-12-04 (Alan):** Claude/Anthropic notifications, Brex payment notices (including approve/approved), Google Meet notifications and shared-file notifications are marked read + archived by default (skip rule). They are still listed one line each under "Auto-archived — for review" in the digest draft, digest page and report, so Alan can review them there rather than in the inbox.
+
+**2026-12-04 (tool fact):** Searches with MINIMAL/SUMMARY/METADATA views drop some Claude/Meeting-notes threads (empty `threads`, nonzero estimate). Use THREAD_VIEW_IDS_ONLY for sweep discovery and verify by re-querying until it returns `{}`. See the INBOX SWEEP section of email-triage/PROMPT.md.
