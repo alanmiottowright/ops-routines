@@ -6,7 +6,7 @@ import json, sys, html
 date = sys.argv[1] if len(sys.argv) > 1 else ""
 items = json.load(open("feeds/email-actions.json"))
 SECTIONS = [("my-action", "My action"), ("waiting", "Waiting on others"),
-            ("elsewhere", "Actions in other systems"), ("stale", "Retired as stale")]
+            ("elsewhere", "Actions in other systems"), ("archived", "Auto-archived — for review"), ("stale", "Retired as stale")]
 def link(it):
     t = it.get("thread_id")
     return f"https://mail.google.com/mail/u/0/#all/{t}" if t else ""
