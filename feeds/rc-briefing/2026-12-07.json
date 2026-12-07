@@ -1,0 +1,156 @@
+{
+  "id": "2026-12-07",
+  "kind": "daily",
+  "generated_at": "2026-12-07T21:09:11Z",
+  "label": "Mon 7 Dec",
+  "tab": "7 Dec",
+  "window_text": "Unread as of 4:00 pm ET",
+  "counts": {
+    "needs": 1,
+    "read": 3,
+    "rooms_triaged": 21,
+    "marked_read": 20,
+    "held": 1
+  },
+  "needs": [
+    {
+      "room": "RevOps Alignment (Achy, Alan, Amanda)",
+      "rid": "69eba23be604781c51e3a357",
+      "who": "Amanda Oliveira",
+      "ask": "Asks if you have context on the open Leidos and NGC renewals and whether they have a close forecast; if not, she suggests using the manager forecast to decide an outcome (otherwise it looks like churn). Achy and Amanda are waiting on your guidance.",
+      "age_days": 0,
+      "link": "https://open.rocket.chat/group/RevOps-Alignment-Achy-Alan-Amanda?msg=GHh8yxX9lWZDROEvr"
+    }
+  ],
+  "possibly_missed": [],
+  "read": [
+    {
+      "room": "RevOps Alignment (Achy, Alan, Amanda)",
+      "rid": "69eba23be604781c51e3a357",
+      "who": "Achylley Macedo",
+      "summary": "Achy sees Leidos and NGC renewals as lost: no movement for weeks, workspace no longer in use, no forecast to close this year; worried they are being held to book as New Sales in January. Suggests moving both to Lost if Amanda agrees.",
+      "why": "Renewal churn and ACV hit before year end; ties to the Q3 open-renewal sweep.",
+      "link": "https://open.rocket.chat/group/RevOps-Alignment-Achy-Alan-Amanda?msg=GHh8yxX9lWZDROEvr",
+      "important": false
+    },
+    {
+      "room": "rocketchat-sales-ops",
+      "rid": "Tnz6huWGGDhwqPA3N",
+      "who": "Achylley Macedo",
+      "summary": "Asked Peter Sucher whether Leidos is a lost deal with no renewal in Q4 or Q1 2027, and asked T. Strobel for his view on NGC.",
+      "why": "Same renewals as above; the answer from sales decides lost vs. keep open.",
+      "link": "https://open.rocket.chat/group/rocketchat-sales-ops?msg=DRsMoC2mozSeeN8Zj",
+      "important": false
+    },
+    {
+      "room": "Rocket.Chat - RevOps & Biz Sys",
+      "rid": "bEfNsQpS7Ne5Bep4J",
+      "who": "Amanda Oliveira",
+      "summary": "For a pending order form, Amanda says card or wire is acceptable if provisioning follows payment, and auto-renewal can be removed; Daniel defaulting to wire unless the customer asks for card.",
+      "why": "Contract and payment-terms exception (auto-renew removed, pay-before-provision).",
+      "link": "https://open.rocket.chat/group/rocket-chat-revops-and-biz-sys?msg=zEhUnbAO27FJD01Mj",
+      "important": false
+    }
+  ],
+  "skim": [
+    {
+      "room": "Marketing&Operations",
+      "gist": "Kelly Mullin (new NORAM marketing manager) added; HubSpot/Apollo GDPR consent set up for France/Italy; Livestorm webinar leads were stuck in a HubSpot quarantine workflow (a Dutch Ministry of Justice registrant missed CRM); AFCEA/ACSC event leads to be imported, no follow-up tasks.",
+      "link": "https://open.rocket.chat/group/marketing-and-operations?msg=7DXDvXFTwWW28XkN8"
+    },
+    {
+      "room": "rocketchat-pipeline-generation",
+      "gist": "Partner-sourced webinar leads handling, lead routing questions (HQ country vs office), OOB content ready.",
+      "link": "https://open.rocket.chat/group/rocketchat-pipeline-generation?msg=6b16ada20e071399667696e9"
+    },
+    {
+      "room": "sales-product-tour-requests",
+      "gist": "Lead Quality Gate AI reviews: Pharmadex (Lebanon pharma SMB) Pass; Chesterfield County VA (.gov, ~2,600 staff) Hot. Christian Calcagni already reached Pharmadex.",
+      "link": "https://open.rocket.chat/group/sales-product-tour-requests?msg=oayN9ngHnRAE4pMPk"
+    },
+    {
+      "room": "Damovo Partner Agreement - Negotiation Summary",
+      "gist": "Thiago Paixao posted the agreement summary (Damovo Deutschland signs first and guarantees group payment; per-entity liability is the higher of EUR 500k or 12-month fees, with a group ceiling; takeover rights if continuity fails) and tagged you FYI. No ask. Nothing newer than your last visit, so marked read.",
+      "link": "https://open.rocket.chat/group/WALN4Ws5GtjttS4ct?msg=PTMt2WCDkbrqdt2FW"
+    },
+    {
+      "room": "[Ops Team] Sprint Planning & Review",
+      "gist": "Sprint 25 (Dec 7-18): main project is updating Order Form templates in CRM and Confluence (OPS-7862/7863/7864).",
+      "link": "https://open.rocket.chat/group/dCh8SYiaZyic422db?msg=Xw5QrxKWH2X3TY2Qb"
+    },
+    {
+      "room": "Rocket.Chat - RevOps & Biz Sys (AI lead gate)",
+      "gist": "Amanda and Julia aligning the Lead Quality Gate AI skill (Apollo step, sprint priorities); Julia can ship by end of week if it is the priority.",
+      "link": "https://open.rocket.chat/group/rocket-chat-revops-and-biz-sys?msg=zEhUnbAO27FJD01Mj"
+    },
+    {
+      "room": "rocketchat-dev",
+      "gist": "Morgan Lemke cannot create new rooms on open.rocket.chat since a client update; a proposal doc on app file-upload confirmation; two appsqa workspace updates.",
+      "link": "https://open.rocket.chat/channel/rocketchat-dev?msg=yTDs2mXzqWk3Xx3Y3"
+    },
+    {
+      "room": "Jira Bot",
+      "gist": "Achy mentioned you in a comment on OPS-8480 ([Monthly] Payment Frequency report for closed-won deals). Content not visible from here; worth a look.",
+      "link": "https://open.rocket.chat/direct/6ae4ca0d11ab47af769f7039?msg=nm3iD6zxCZBft5d92"
+    },
+    {
+      "room": "rocketchat-aging-accounts-receivable",
+      "gist": "Amanda asked Bruno Weiblen to help again on an AR thread; no figures in the post.",
+      "link": "https://open.rocket.chat/group/rocketchat-aging-accounts-receivable?msg=PJA62m0ECw3N9pXg6"
+    },
+    {
+      "room": "[RevOps] Pipeline Reports - EMEA-APAC",
+      "gist": "Weekly EMEA/APAC report bot post (week of 30 Nov to 4 Dec).",
+      "link": "https://open.rocket.chat/group/RevOps-Pipeline-Reports-EMEA-APAC?msg=yZ5hDbzT9A6DvTbZy"
+    },
+    {
+      "room": "BBTS Internal",
+      "gist": "Julio Bertelli: a soft record only, no assets, deleted.",
+      "link": "https://open.rocket.chat/group/BBTS-Internal?msg=hJ6TWuY4oHXd5cw4u"
+    },
+    {
+      "room": "rocketchat-q-and-a",
+      "gist": "Koko check-ins and a Kelly Mullin add request.",
+      "link": "https://open.rocket.chat/channel/rocketchat-q-and-a?msg=Y9uAcKr7eSQoM4LrM"
+    }
+  ],
+  "quiet": [
+    {
+      "room": "rocketchat-sales-alerts",
+      "count": 30
+    },
+    {
+      "room": "sales-hand-raises",
+      "count": 5
+    },
+    {
+      "room": "random",
+      "count": 3
+    },
+    {
+      "room": "competitors",
+      "count": 2
+    },
+    {
+      "room": "rocketchat-thanks",
+      "count": 2
+    },
+    {
+      "room": "Koko (DM bot)",
+      "count": 2
+    },
+    {
+      "room": "rocketchat-ai-club",
+      "count": 1
+    }
+  ],
+  "quiet_note": "Nothing triggered.",
+  "watchlist": [
+    "Leidos and NGC renewals likely lost"
+  ],
+  "integrity": "21 unread -> 20 marked read, 1 held; the re-check matched (only the held room remains). No failures. Page published from cloud. Run text mentioned tier commands, stars and rcpost; PROMPT.md has none (uses rcping), so none were applied.",
+  "dm": {
+    "rid": "6b04a6111b0e8554851a02c0",
+    "parent_id": "weJ2feWqG7hchNMXN"
+  }
+}
