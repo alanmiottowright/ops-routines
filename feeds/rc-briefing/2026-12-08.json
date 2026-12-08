@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-08",
+  "kind": "daily",
+  "generated_at": "2026-12-08T21:10:00Z",
+  "label": "Tue 8 Dec",
+  "tab": "8 Dec",
+  "window_text": "Unread as of 4:00 pm ET",
+  "counts": {
+    "needs": 0,
+    "read": 2,
+    "rooms_triaged": 16,
+    "marked_read": 16,
+    "held": 0
+  },
+  "needs": [],
+  "read": [
+    {
+      "room": "rocketchat-security",
+      "rid": "YFGDi4YmQEda4FkPC",
+      "who": "Matheus Cardoso",
+      "summary": "HashiCorp disclosed a breach of its CI systems (HCSEC-2026-64) and recommends reviewing activity logs for suspicious access and rotating credentials.",
+      "why": "Security exposure if we use HashiCorp tooling in CI or infra; worth a check with security.",
+      "link": "https://open.rocket.chat/channel/rocketchat-security?msg=FwbgRTcvEv9q52iW9",
+      "important": false
+    },
+    {
+      "room": "Rocket.Chat - RevOps & Biz Sys",
+      "rid": "bEfNsQpS7Ne5Bep4J",
+      "who": "Julia Knabem / Amanda Oliveira",
+      "summary": "Lead-quality-gate pilot is running as a scheduled Claude skill for AEs, using free Apollo lookups only, before any n8n build. Amanda wants the pilot out fast for sales feedback. Julia asked for help prioritizing her sprint.",
+      "why": "RevOps AI workflow ahead of AE feedback; Apollo re-calls could raise cost.",
+      "link": "https://open.rocket.chat/group/rocket-chat-revops-and-biz-sys?msg=BpjBj9kMp7migN8Wm",
+      "important": false
+    }
+  ],
+  "skim": [
+    {
+      "room": "EMEA Sales Team",
+      "gist": "Damovo Belgium offers co-sponsorship of two conferences and three customer roundtables; the team is checking with Dieter and Bruno V whether it was discussed and if roundtables are worthwhile.",
+      "link": "https://open.rocket.chat/channel/emea-sales-team?msg=ftQxoMwn2qaMiRfSY"
+    },
+    {
+      "room": "[Ops Team] Sprint Planning & Review",
+      "gist": "Sprint 25 (Dec 7-18) set up. Biz Sys top priority is the OPS-8621 fix, then Partnership Agreement renewals creation.",
+      "link": "https://open.rocket.chat/group/dCh8SYiaZyic422db?msg=sEQje5hptA6DZStEC"
+    },
+    {
+      "room": "Partner Portal",
+      "gist": "Utsav asked Ops for help linking CRM to the portal (deals and partner access). The earlier AWS budget question is closed: Cloudflare, under $1k/yr.",
+      "link": "https://open.rocket.chat/group/wtkAfiw7x5NthCNXF?msg=knmZgNTSNRaCtZS2Y"
+    },
+    {
+      "room": "Rocket.Chat - Data + Analytics",
+      "gist": "Zero-ETL exploration: the Zoho connector has no custom modules or Deals and a 50-column limit, so alternatives (Stripe, HubSpot, Apollo, NetSuite) are being scoped in OPS-8608.",
+      "link": "https://open.rocket.chat/group/rocket-chat-data-analytics?msg=2Pz46RwozFSjKvazF"
+    },
+    {
+      "room": "rocketchat-dev",
+      "gist": "Report that Google sign-in no longer works on mobile for open.rocket.chat; otherwise a QA deploy bot update.",
+      "link": "https://open.rocket.chat/channel/rocketchat-dev?msg=8z6bnDeGfM2AcAPLK"
+    }
+  ],
+  "quiet": [
+    {
+      "room": "rocketchat-sales-alerts",
+      "count": 30
+    },
+    {
+      "room": "cloud-sre-support",
+      "count": 5
+    },
+    {
+      "room": "Customer Support Backroom",
+      "count": 7
+    },
+    {
+      "room": "Rocket.Chat Core Team",
+      "count": 5
+    },
+    {
+      "room": "amw-email-triage",
+      "count": 1
+    },
+    {
+      "room": "rocketchat-thanks",
+      "count": 2
+    },
+    {
+      "room": "good-vibes",
+      "count": 2
+    },
+    {
+      "room": "random",
+      "count": 1
+    },
+    {
+      "room": "Tom Mersman",
+      "count": 1
+    }
+  ],
+  "quiet_note": "Nothing triggered. FYI: Google Cloud wants the rocket-chat project's Security and Technical Essential Contacts reviewed by Dec 9 and nobody in cloud-sre-support has the IAM access yet. Also a Hostpoint AG escalation (CORE-2196 badge, High priority) is moving, and a debate on adding the XMPP federation module to every license.",
+  "watchlist": [
+    "Google Cloud essential-contacts review due Dec 9"
+  ],
+  "integrity": "16 unread -> 16 marked read, 0 held. The re-check found 1 new room, rocketchat-pipeline-generation, that went unread during the run; left for the next run. Page published from cloud. No other failures.",
+  "dm": {
+    "rid": null,
+    "parent_id": "nrbo9cpfJaPBcpYf3"
+  }
+}
