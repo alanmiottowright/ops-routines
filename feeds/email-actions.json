@@ -1,196 +1,252 @@
 [
-{
-"kind": "my-action",
-"thread_id": "1a23333f3b1142f2",
-"subject": "Rocket.Chat - FY 2027 Board Meeting Dates (#032-#035)",
-"who": "Antoine Cola\u00e7o (Valor)",
-"ask": "Antoine can't make NY May 13 (week before/after works); can do Aug 12 in SP; conflicts with dates confirmed to board separately",
-"status": "due in 4 days",
-"elapsed_bd": 2,
-"due": "2026-12-11"
-},
-{
-"kind": "my-action",
-"thread_id": "1a2077978405eb25",
-"subject": "Provide details of Rocket Chat user (TR NO. 48/26)",
-"who": "ATS Cyber Unit via legal@ / Linode",
-"ask": "Data-disclosure request routed to legal@ 23 Nov; confirm legal owns it",
-"status": "overdue",
-"elapsed_bd": 10,
-"due": "2026-11-30"
-},
-{
-"kind": "waiting",
-"thread_id": "1a133dca110a5687",
-"subject": "Notice of Default - Order Form RC-OF-09649 (Evamp & Saanga, INV3783 $5,110)",
-"who": "Samuel Souza (internal)",
-"ask": "Alan asked Samuel on 4 Dec to track payment and follow up Mon 7 Dec; Evamp said 2 Dec payment is processing",
-"status": "due today",
-"elapsed_bd": 1,
-"due": "2026-12-07"
-},
-{
-"kind": "waiting",
-"thread_id": "1a1eb0b4ef44368d",
-"subject": "Drata renewal",
-"who": "Mayara Santos (internal)",
-"ask": "Declined renewal as structured; awaiting revised proposal",
-"status": "overdue",
-"elapsed_bd": 14,
-"due": "2026-11-20"
-},
-{
-"kind": "waiting",
-"thread_id": "19ffc6efab801fa2",
-"subject": "NEA management carve-out",
-"who": "Arjun Jain (NEA)",
-"ask": "Alan sent update 2 Dec; cross-channel thread, awaiting NEA feedback",
-"status": "quiet - confirm",
-"elapsed_bd": 3
-},
-{
-"kind": "elsewhere",
-"subject": "Review/sign Drummond Tax Planning + Transfer Pricing engagement letters (Estonia entity)",
-"who": "Drummond Advisors (Ana Maria Silva)",
-"ask": "Review and sign via Asten platform; email also in inbox with PDFs",
-"status": "pending",
-"elapsed_bd": 0,
-"system": "Asten Assinatura"
-},
-{
-"kind": "elsewhere",
-"subject": "Approve Insperity power of attorney in FAMLI portal (Alan reported completing it 1 Dec)",
-"who": "Insperity / MD FAMLI",
-"ask": "Verify the pending POA is cleared",
-"status": "pending",
-"elapsed_bd": 0,
-"system": "MD FAMLI portal",
-"due": "2026-12-09"
-},
-{
-"kind": "elsewhere",
-"subject": "Insperity 2027 renewal paperwork (#6255000)",
-"who": "Insperity",
-"ask": "Complete renewal paperwork",
-"status": "pending",
-"elapsed_bd": 0,
-"system": "Insperity"
-},
-{
-"kind": "elsewhere",
-"subject": "Insperity nondiscrimination testing questionnaire",
-"who": "Insperity",
-"ask": "Submit questionnaire",
-"status": "pending",
-"elapsed_bd": 0,
-"system": "Insperity"
-},
-{
-"kind": "elsewhere",
-"subject": "Brex: payment to approve",
-"who": "Brex",
-"ask": "Approve pending payment in Brex",
-"status": "pending",
-"elapsed_bd": 0,
-"system": "Brex"
-},
-{
-"kind": "elsewhere",
-"subject": "Zoho Sign: PIIA (Kelly Danielle Mullin) from Karine; partner Order Forms (Marcela, Carlos CCNET reminder)",
-"who": "Zoho Sign",
-"ask": "Sign documents",
-"status": "pending",
-"elapsed_bd": 0,
-"system": "Zoho Sign"
-},
-{
-"kind": "elsewhere",
-"subject": "Zoho CRM approvals (CBO/COO discount)",
-"who": "Zoho CRM",
-"ask": "Approve/reject deals",
-"status": "pending",
-"elapsed_bd": 0,
-"system": "Zoho CRM"
-},
-{
-"kind": "elsewhere",
-"subject": "TeamGuide Pulse #1",
-"who": "TeamGuide",
-"ask": "Complete pulse check-in",
-"status": "pending",
-"elapsed_bd": 0,
-"system": "TeamGuide"
-},
-{
-"kind": "elsewhere",
-"subject": "Valor Capital quarterly data request (Sep 2026)",
-"who": "Ipreo / IHS Markit",
-"ask": "Submit quarterly data (reminder received 3 Dec)",
-"status": "pending",
-"elapsed_bd": 0,
-"system": "Ipreo"
-},
-{
-"kind": "elsewhere",
-"subject": "Sign Partner Agreement for DSTA (one-time resell) - request from Luis Zaleta",
-"who": "Luis Zaleta",
-"ask": "Sign in Zoho Sign",
-"status": "pending",
-"elapsed_bd": 0,
-"system": "Zoho Sign"
-},
-{
-"kind": "archived",
-"thread_id": "1a24e727edc27497",
-"subject": "Asten: signature pending, Drummond engagement letter (3305)",
-"who": "Asten",
-"ask": "Asten: signature pending, Drummond engagement letter (3305)",
-"status": "archived",
-"elapsed_bd": 0
-},
-{
-"kind": "archived",
-"thread_id": "1a2494d2f37c553f",
-"subject": "Asten: signature pending, Drummond engagement letter (3305)",
-"who": "Asten",
-"ask": "Asten: signature pending, Drummond engagement letter (3305)",
-"status": "archived",
-"elapsed_bd": 0
-},
-{
-"kind": "archived",
-"thread_id": "1a24425c7f50017a",
-"subject": "Asten: signature pending, Drummond engagement letter (3305)",
-"who": "Asten",
-"ask": "Asten: signature pending, Drummond engagement letter (3305)",
-"status": "archived",
-"elapsed_bd": 0
-},
-{
-"kind": "archived",
-"thread_id": "1a2504ccabfa033c",
-"subject": "Drive share: [To Share - Alan] Check-In_1.2026.xlsx",
-"who": "Google Drive",
-"ask": "Drive share: [To Share - Alan] Check-In_1.2026.xlsx",
-"status": "archived",
-"elapsed_bd": 0
-},
-{
-"kind": "archived",
-"thread_id": "1a247a5eb0acf18d",
-"subject": "SAP Ariba certificate renewal COMPLETED (EVC4570437)",
-"who": "SAP Ariba",
-"ask": "SAP Ariba certificate renewal COMPLETED (EVC4570437)",
-"status": "archived",
-"elapsed_bd": 0
-},
-{
-"kind": "archived",
-"thread_id": "1a246eba118f478c",
-"subject": "SAP Ariba certificate renewal STARTED (EVC4800140)",
-"who": "SAP Ariba",
-"ask": "SAP Ariba certificate renewal STARTED (EVC4800140)",
-"status": "archived",
-"elapsed_bd": 0
-}
+ {
+  "kind": "my-action",
+  "thread_id": "1a23333f3b1142f2",
+  "subject": "Rocket.Chat - FY 2027 Board Meeting Dates (#032-#035)",
+  "who": "Antoine Cola\u00e7o (Valor)",
+  "ask": "Antoine can't make NY May 13 (week before/after works); can do Aug 12 in SP; conflicts with dates confirmed to board separately",
+  "status": "due in 3 days",
+  "elapsed_bd": 3,
+  "due": "2026-12-11"
+ },
+ {
+  "kind": "my-action",
+  "thread_id": "1a2077978405eb25",
+  "subject": "Provide details of Rocket Chat user (TR NO. 48/26)",
+  "who": "ATS Cyber Unit via legal@ / Linode",
+  "ask": "Data-disclosure request routed to legal@ 23 Nov; confirm legal owns it",
+  "status": "overdue",
+  "elapsed_bd": 11,
+  "due": "2026-11-30"
+ },
+ {
+  "kind": "waiting",
+  "thread_id": "1a133dca110a5687",
+  "subject": "Notice of Default - Order Form RC-OF-09649 (Evamp & Saanga, INV3783 $5,110)",
+  "who": "Samuel Souza (internal)",
+  "ask": "Alan asked Samuel on 4 Dec to track payment and follow up Mon 7 Dec; stated deadline passed, no reply seen",
+  "status": "overdue",
+  "elapsed_bd": 2,
+  "due": "2026-12-07"
+ },
+ {
+  "kind": "waiting",
+  "thread_id": "19ffc6efab801fa2",
+  "subject": "NEA management carve-out",
+  "who": "Arjun Jain (NEA)",
+  "ask": "Alan sent update 2 Dec; cross-channel thread, awaiting NEA feedback",
+  "status": "quiet - confirm",
+  "elapsed_bd": 4
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Review/sign Drummond Tax Planning + Transfer Pricing engagement letters (Estonia entity)",
+  "who": "Drummond Advisors (Ana Maria Silva)",
+  "ask": "Review and sign via Asten platform; email also in inbox with PDFs",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Asten Assinatura"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Approve Insperity power of attorney in FAMLI portal (Alan reported completing it 1 Dec)",
+  "who": "Insperity / MD FAMLI",
+  "ask": "Verify the pending POA is cleared",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "MD FAMLI portal",
+  "due": "2026-12-09"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Insperity 2027 renewal paperwork (#6255000)",
+  "who": "Insperity",
+  "ask": "Complete renewal paperwork",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Insperity"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Insperity nondiscrimination testing questionnaire",
+  "who": "Insperity",
+  "ask": "Submit questionnaire",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Insperity"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Brex: payment to approve",
+  "who": "Brex",
+  "ask": "Approve pending payment in Brex",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Brex"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Zoho Sign: PIIA (Kelly Danielle Mullin) from Karine; partner Order Forms (Marcela, Carlos CCNET reminder)",
+  "who": "Zoho Sign",
+  "ask": "Sign documents",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Zoho Sign"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Zoho CRM approvals (CBO/COO discount)",
+  "who": "Zoho CRM",
+  "ask": "Approve/reject deals",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Zoho CRM"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Valor Capital quarterly data request (Sep 2026)",
+  "who": "Ipreo / IHS Markit",
+  "ask": "Submit quarterly data (reminder received 3 Dec)",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Ipreo"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Sign Partner Agreement for DSTA (one-time resell) - request from Luis Zaleta",
+  "who": "Luis Zaleta",
+  "ask": "Sign in Zoho Sign",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Zoho Sign"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Sign CGV DPA FR Annexe 6 and CNL Lettre Engagements (Annexe 6-D)",
+  "who": "Thiago Paixao",
+  "ask": "Sign both documents",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Signature platform (sign request)"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Sign Amendment + PMA Reseller Cyber Zero 2026 (internal copy)",
+  "who": "Luis Zaleta",
+  "ask": "Sign",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Signature platform (sign request)"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Order Form (EN) and Order Form Partner reminder, sign requests",
+  "who": "Marcela Lima",
+  "ask": "Sign (also on salesops@)",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Signature platform (sign request)"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Insperity payroll due Fri 11 Dec 3PM ET",
+  "who": "Insperity",
+  "ask": "Submit, approve and process payroll",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Insperity",
+  "due": "2026-12-11"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Google Cloud Essential Contacts review",
+  "who": "Google Cloud",
+  "ask": "Review and update contacts",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Google Cloud console",
+  "due": "2026-12-09"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Deel: replace API tokens",
+  "who": "Deel",
+  "ask": "Replace API tokens",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Deel",
+  "due": "2027-01-04"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "TeamGuide Pulse #2",
+  "who": "TeamGuide",
+  "ask": "Complete pulse",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "TeamGuide"
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a2550eb6db91949",
+  "subject": "Claude/Brex notification (not readable via connector; matched sweep query)",
+  "who": "Claude / Brex",
+  "ask": "Auto-archived by sweep",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a2550e76859d700",
+  "subject": "Claude/Brex notification (not readable via connector; matched sweep query)",
+  "who": "Claude / Brex",
+  "ask": "Auto-archived by sweep",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a251f22cdadb1e1",
+  "subject": "Claude/Brex notification (not readable via connector; matched sweep query)",
+  "who": "Claude / Brex",
+  "ask": "Auto-archived by sweep",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a25194de6c0ee18",
+  "subject": "Claude/Brex notification (not readable via connector; matched sweep query)",
+  "who": "Claude / Brex",
+  "ask": "Auto-archived by sweep",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a2511e8c575f41c",
+  "subject": "Claude/Brex notification (not readable via connector; matched sweep query)",
+  "who": "Claude / Brex",
+  "ask": "Auto-archived by sweep",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a2476f20b232fb2",
+  "subject": "Claude/Brex notification (not readable via connector; matched sweep query)",
+  "who": "Claude / Brex",
+  "ask": "Auto-archived by sweep",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "stale",
+  "thread_id": "1a1eb0b4ef44368d",
+  "subject": "Drata renewal",
+  "who": "Mayara Santos (internal)",
+  "ask": "Declined renewal as structured; awaiting revised proposal; no movement 15 bd",
+  "status": "overdue",
+  "elapsed_bd": 15
+ }
 ]
