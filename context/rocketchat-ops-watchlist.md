@@ -197,3 +197,11 @@ Context harvested by the RC triage routine ([[rocketchat-triage-routine]]). Each
 **Leidos / NGC renewals (RevOps Alignment, 07-Dec-2026):** Amanda and Achy now treat both as likely lost: no movement for weeks, workspace not in use, no close forecast for this year (same answer in manager forecast ~3 weeks ago). Concern they are held to book as New Sales in January. Decision on lost/churn pending Alan.
 
 **Google Cloud essential contacts (cloud-sre-support, 08-Dec-2026):** Google Cloud asked that Security and Technical Essential Contacts for the rocket-chat project be reviewed by 9 Dec; Julio Bertelli and Dustin Rice lack org IAM access, so it may fall to security (Rodrigo).
+
+**Pipeline weekly (Pipeline Review, 09-Dec-2026):** 7.1K added this week (NORAM 0, EMEA/APAC 3.0K, LAC 4.1K); QTD 4.4M vs 5.9M target (75.31%, up from 75.19%). NORAM NBM: US SOCOM Joint Task Force Autonomous Warfare.
+
+**Sanitas 2027 fixed fee (aging-accounts-receivable, 09-Dec-2026):** fixed fee is EUR 36,185/quarter; proforma shared, but the signed Order Form can't be found and billing terms need to be updated in the CRM.
+
+**ACER renewal overdue (aging-accounts-receivable, 09-Dec-2026):** INV4687 EUR 21,132 overdue and the contact is not responding; Samuel Souza asked Carlos Mayorca for an alternative contact.
+
+**AI governance / KR-174 (DM Marcelo Schmidt, 09-Dec-2026):** autonomous support-agent playbook published; EU AI Act Art. 50 notice, zero data retention and manual queue for public sector/defense done; OpenRouter procurement open as LSR-1110 and subprocessor list update pending Legal.
