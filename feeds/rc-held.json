@@ -1,18 +1,18 @@
 [
   {
-    "rid": "ELdRTp6F4MGdGx9zjjrnR99viqXELp4XYn",
-    "room": "Marcelo Schmidt",
-    "ask": "Marcelo asks whether to log the support-agent work in KR-174 now or wait for Legal/Procurement to close the OpenRouter (LSR-1110) and subprocessor items.",
+    "rid": "69eba23be604781c51e3a357",
+    "room": "RevOps Alignment (Achy, Alan, Amanda)",
+    "ask": "Asks when Marcela's move takes effect and whether she should keep supporting Anna's Q1 renewals; has a transition model to decide on.",
     "age_days": 0,
-    "held_since": "2026-12-09",
-    "link": "https://open.rocket.chat/direct/ELdRTp6F4MGdGx9zjjrnR99viqXELp4XYn?msg=eYWZQDegQyu9TGTLD"
+    "held_since": "2026-12-10",
+    "link": "https://open.rocket.chat/group/RevOps-Alignment-Achy-Alan-Amanda?msg=spJMXwuNvftaGof32"
   },
   {
-    "rid": "696133773bd459bbdc4ca3fc",
-    "room": "[External] Nova Gestao <> Rocket.Chat: Full Team",
-    "ask": "Karine Dourado asks Alan to buy a Tier 5 MacBook Pro 14\" M5 Pro (48GB) for Morgan Lemke (Insperity) and request the trade-in.",
+    "rid": "69eba23be604781c51e3a357",
+    "room": "RevOps Alignment (Achy, Alan, Amanda)",
+    "ask": "Asks Alan and Amanda to approve the FY27 Support tier rule: non-ICP accounts with renewal pool up to $9,999 go to Support (103 accounts / $497K, ~$115K expected loss), with four exceptions.",
     "age_days": 0,
-    "held_since": "2026-12-09",
-    "link": "https://open.rocket.chat/group/iqwTr7cgLcqvyjpJL?msg=sB6C92FvyG6cz6eTc"
+    "held_since": "2026-12-10",
+    "link": "https://open.rocket.chat/group/RevOps-Alignment-Achy-Alan-Amanda?msg=EEPqtyJRE6cKZg8Ry"
   }
 ]

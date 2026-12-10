@@ -205,3 +205,11 @@ Context harvested by the RC triage routine ([[rocketchat-triage-routine]]). Each
 **ACER renewal overdue (aging-accounts-receivable, 09-Dec-2026):** INV4687 EUR 21,132 overdue and the contact is not responding; Samuel Souza asked Carlos Mayorca for an alternative contact.
 
 **AI governance / KR-174 (DM Marcelo Schmidt, 09-Dec-2026):** autonomous support-agent playbook published; EU AI Act Art. 50 notice, zero data retention and manual queue for public sector/defense done; OpenRouter procurement open as LSR-1110 and subprocessor list update pending Legal.
+
+**FY27 Support tier for non-ICP accounts (RevOps Alignment, 10-Dec-2026):** Achy proposes non-ICP renewal pool up to $9,999 moves to Support: 103 accounts / $497K (3.8% of 2027 book; +21 accounts / $176K vs today); expected ~35% loss on that band (~$115K, 1.5% of the $7.90M renewal pool). Exceptions kept with CSM: gpofcu, Enercoop, IFSUL-MG, Sami. Related: Marcela's move and Anna's leave until Mar 2027 put some Q1 renewals at risk; decision pending Alan.
+
+**CitEng 2026 renewal (rocketchat-sales-ops, 10-Dec-2026):** Achy asks to mark the deal Lost in the CRM and fold it into the makeone pool.
+
+**Air-gapped customer license sync (rocketchat-sales-ops, 10-Dec-2026):** not caused by the security patch; likely a license/supportedVersions payload issue, new key may fix; Gabriel Casals handling, SRE on standby.
+
+**CRM > NetSuite invoice validation (Confirm CRM > Netsuite Integration Architecture, 10-Dec-2026):** Samuel Souza found invoice defects on SO173/176/177 (Testlio, Sanwa): wrong item quantity, Sanwa whole-term rate ($4.90 vs $294), payment terms, missing PO; Testlio Order Form and CRM monthly values differ.
