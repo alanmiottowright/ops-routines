@@ -3,10 +3,10 @@
   "kind": "my-action",
   "thread_id": "1a23333f3b1142f2",
   "subject": "Rocket.Chat - FY 2027 Board Meeting Dates (#032-#035)",
-  "who": "Antoine Cola\u00e7o (Valor)",
-  "ask": "Antoine can't make NY May 13 (week before/after works); can do Aug 12 in SP; conflicts with dates confirmed to board separately",
-  "status": "due in 2 days",
-  "elapsed_bd": 4,
+  "who": "Antoine Colaço (Valor)",
+  "ask": "Antoine can't make NY May 13; can do Aug 12 in SP; his latest (3 Dec) is unanswered. Due today",
+  "status": "due today",
+  "elapsed_bd": 6,
   "due": "2026-12-11"
  },
  {
@@ -16,36 +16,44 @@
   "who": "ATS Cyber Unit via legal@ / Linode",
   "ask": "Data-disclosure request routed to legal@ 23 Nov; confirm legal owns it",
   "status": "overdue",
-  "elapsed_bd": 12,
+  "elapsed_bd": 14,
   "due": "2026-11-30"
- },
- {
-  "kind": "my-action",
-  "thread_id": "1a25a2f38db3883e",
-  "subject": "Refund (Virtru encrypted message from Virginia Dept. of Taxation)",
-  "who": "Robert Hill (tax.virginia.gov), unverified",
-  "ask": "Encrypted message about a refund; do not click the unlock link until confirmed with Baker Tilly or by calling VA Tax; sender authenticity not verifiable via connector",
-  "status": "new",
-  "elapsed_bd": 0
- },
- {
-  "kind": "waiting",
-  "thread_id": "1a133dca110a5687",
-  "subject": "Notice of Default - Order Form RC-OF-09649 (Evamp & Saanga, INV3783 $5,110)",
-  "who": "Samuel Souza (internal)",
-  "ask": "Alan asked Samuel on 4 Dec to track payment and follow up Mon 7 Dec; stated deadline passed, no reply seen",
-  "status": "overdue",
-  "elapsed_bd": 3,
-  "due": "2026-12-07"
  },
  {
   "kind": "waiting",
   "thread_id": "19ffc6efab801fa2",
   "subject": "NEA management carve-out",
-  "who": "Arjun Jain (NEA)",
-  "ask": "Alan sent update 2 Dec; cross-channel thread, awaiting NEA feedback",
+  "who": "Nicole Hatcher / Arjun Jain (NEA)",
+  "ask": "You replied 9 Dec; awaiting NEA feedback (cross-channel)",
   "status": "quiet - confirm",
-  "elapsed_bd": 5
+  "elapsed_bd": 2
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Asten: Drummond Tax Planning engagement letter envelope shows COMPLETED 10 Dec (Mayra said HOLD, do not sign)",
+  "who": "Drummond Advisors / Mayra Lima",
+  "ask": "Confirm whether it was signed intentionally",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Asten Assinatura"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Brex: new payment to approve (10 Dec)",
+  "who": "Brex",
+  "ask": "Approve payment in Brex",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Brex"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Google Cloud cost anomaly (API Integrations) + spend cap lifted",
+  "who": "Google Cloud",
+  "ask": "Review anomaly and cap change",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Google Cloud"
  },
  {
   "kind": "elsewhere",
@@ -188,11 +196,110 @@
   "due": "2026-12-31"
  },
  {
+  "kind": "elsewhere",
+  "subject": "Sign Order Form - Partner (Marcela; Zoho Sign reminder)",
+  "who": "Marcela Lima",
+  "ask": "Sign [EN] Order Form - Partner",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Zoho Sign"
+ },
+ {
   "kind": "archived",
-  "thread_id": "1a25632f6ed2a4e8",
-  "subject": "Claude/Brex-type notification (not readable via connector; matched sweep)",
-  "who": "Claude / Brex",
-  "ask": "Auto-archived by sweep",
+  "thread_id": "1a2600c00b2cfde1",
+  "subject": "Action required: new payment to approve",
+  "who": "Brex",
+  "ask": "Auto-archived notification",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a2606997c01a4c8",
+  "subject": "You approved Karine's payment to Greenhouse",
+  "who": "Brex",
+  "ask": "Auto-archived notification",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a26069dfd9ec923",
+  "subject": "Approved payment to Monica Nelson",
+  "who": "Brex",
+  "ask": "Auto-archived notification",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a26069cee766ba8",
+  "subject": "Approved payment to C A Ferreira HOD",
+  "who": "Brex",
+  "ask": "Auto-archived notification",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a26069c12c94e22",
+  "subject": "Approved payment to Polsinelli PC",
+  "who": "Brex",
+  "ask": "Auto-archived notification",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a26069b015186f6",
+  "subject": "Approved payment to Thomas R Mersman",
+  "who": "Brex",
+  "ask": "Auto-archived notification",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a2606972b3464be",
+  "subject": "Approved payment to Christopher Skelly",
+  "who": "Brex",
+  "ask": "Auto-archived notification",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a26068d2556766a",
+  "subject": "Approved payment to Campbells Corporate Services",
+  "who": "Brex",
+  "ask": "Auto-archived notification",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a260e93da5eea20",
+  "subject": "Brex: card bill will be posted soon",
+  "who": "Brex",
+  "ask": "Auto-archived notification",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a26127b573fa9b9",
+  "subject": "Gemini notes: Global Pipeline Review - Weekly",
+  "who": "Google Meet notes",
+  "ask": "Auto-archived notification",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a260464d4e9f304",
+  "subject": "Gemini notes: [Ops Team] Daily Meeting",
+  "who": "Google Meet notes",
+  "ask": "Auto-archived notification",
   "status": "archived",
   "elapsed_bd": 0
  }
