@@ -2,7 +2,7 @@
 """Render the RC Briefing page from feeds/rc-briefing/*.json (newest 14) into one self-contained HTML file.
 Usage: python3 rc-triage/briefing_page.py > /tmp/rc-briefing.html
 Shows only the briefing one-liners and links, never full message bodies."""
-import glob, html, json, os
+import re, glob, html, json, os
 files = sorted(glob.glob("feeds/rc-briefing/*.json"), key=os.path.getmtime)
 briefs = []
 for f in files:
@@ -17,7 +17,11 @@ def item(i, kind, key):
             "skim": lambda: e(i.get("gist"))}[kind]()
     meta = " · ".join(x for x in [e(i.get("who")), (f'{i["age_days"]}d' if i.get("age_days") is not None else ""),
                                   ("#important" if i.get("important") else "")] if x)
-    btn = f'<a class="btn" href="{e(i["link"])}" target="_blank" rel="noopener">Open in RC</a>' if i.get("link") else ""
+    btn = ""
+    if i.get("link"):
+        m = re.match(r"https://open\.rocket\.chat/(channel|group|direct)/([^?#]+)", i["link"])
+        app = (f'<a class="btn" href="rocketchat://room?host=open.rocket.chat&amp;path={m.group(1)}/{e(m.group(2))}" target="_top">Open in app</a>' if m else "")
+        btn = f'<span class="btns">{app}<a class="btn" href="{e(i["link"])}" target="_blank" rel="noopener">Open in RC</a></span>'
     return (f'<li class="it"><input type="checkbox" data-k="{e(key)}" aria-label="Done"><div class="tx"><b>{title}</b>'
             f'{f"<span class=meta>{meta}</span>" if meta else ""}<p>{body}</p></div>{btn}</li>')
 def section(b, kind, label, cls, rows):
@@ -78,10 +82,10 @@ ul.plain{list-style:disc;padding-left:20px;gap:4px}
 .it input{margin-top:4px;width:16px;height:16px}
 .tx{min-width:0;overflow-wrap:anywhere;display:flex;flex-direction:column;gap:2px}
 .meta{color:var(--mut);font-size:12px}.tx small{display:block;color:var(--mut);font-size:13px}
-.btn{font-size:12px;font-weight:600;border:1px solid var(--line);border-radius:6px;padding:3px 9px;white-space:nowrap;text-decoration:none;color:var(--fg);background:var(--card)}
+.btns{display:flex;gap:6px;flex-wrap:wrap}.btn{font-size:12px;font-weight:600;border:1px solid var(--line);border-radius:6px;padding:3px 9px;white-space:nowrap;text-decoration:none;color:var(--fg);background:var(--card)}
 .it input:checked~.tx{opacity:.45;text-decoration:line-through}
 .tab:focus-visible,.btn:focus-visible{outline:2px solid var(--link);outline-offset:2px}
-@media (max-width:560px){.it{grid-template-columns:20px minmax(0,1fr)}.btn{grid-column:2;justify-self:start}}
+@media (max-width:560px){.it{grid-template-columns:20px minmax(0,1fr)}.btns{grid-column:2;justify-self:start}}
 </style>
 <main><h1>RC Briefing</h1><div class="tabs" role="group" aria-label="Briefings">""" + "".join(tabs) + "</div>" + "".join(panels) + """</main>
 <script>
