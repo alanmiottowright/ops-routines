@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-11",
+  "kind": "daily",
+  "generated_at": "2026-12-11T21:08:41Z",
+  "label": "Fri 11 Dec",
+  "tab": "11 Dec",
+  "window_text": "Unread as of 4:00 pm ET",
+  "counts": {
+    "needs": 1,
+    "read": 2,
+    "rooms_triaged": 13,
+    "marked_read": 13,
+    "held": 1
+  },
+  "needs": [
+    {
+      "room": "RevOps Alignment (Achy, Alan, Amanda)",
+      "rid": "69eba23be604781c51e3a357",
+      "who": "Achylley Macedo",
+      "ask": "Still waiting on the effective date of Marcela's move so Q1 renewals can be reassigned; you said you'd confirm after your call with Chris (carried over, room already read).",
+      "age_days": 1,
+      "link": "https://open.rocket.chat/group/RevOps-Alignment-Achy-Alan-Amanda?msg=spJMXwuNvftaGof32"
+    }
+  ],
+  "read": [
+    {
+      "room": "CSM&CX-Operations",
+      "rid": "HbC9pGqbRAZwGqnS8",
+      "who": "Achylley Macedo",
+      "summary": "CSM weekly: forecast shows $61k Q1 expected loss but evidence points to ~$230k (Makeone $95k, EMSA $42k, CybExer $20k decide the gap); 30 accounts ($561k) At Risk but undeclared. Onboarding report: 45 open ($2.96M), 29 over 180 days.",
+      "why": "Q1 renewal risk and onboarding backlog sizes; forecast likely understates loss.",
+      "link": "https://open.rocket.chat/group/CSM-CX-Operations?msg=hnvTgmssAvYpqYZSF",
+      "important": false
+    },
+    {
+      "room": "[O2C] [SERPRO] Order-To-Cash Alignment",
+      "rid": "6a0e3fa14d4eb76ced8f05a4",
+      "who": "Samuel Souza",
+      "summary": "Serpro not answering on monthly NF validation; NFs issued from net values and customer confirmation needed by Tue before fiscal close. Felipe chasing; Amanda asking about EBSERH, Maricá, Araruama NFs.",
+      "why": "Month-end close and AR exposure on Serpro deals.",
+      "link": "https://open.rocket.chat/group/O2C-SERPRO-Order-To-Cash-Alignment?msg=g87quHxYXYM7ox8d5",
+      "important": false
+    }
+  ],
+  "skim": [
+    {
+      "room": "rocketchat-sales-alerts",
+      "gist": "About 30 lead-converted alerts, mostly Starter/Community sign-ups; some enterprise (SpaceX, ST Engineering).",
+      "link": "https://open.rocket.chat/group/rocketchat-sales-alerts?msg=35arfxSLPjKbumGk5"
+    },
+    {
+      "room": "sales-product-tour-requests",
+      "gist": "Cedar Care Homes (UK, 200-300 users, self-hosted) rated Hot; CORE-SC partner-delivered request passed; Walmart-labelled request failed quality gate.",
+      "link": "https://open.rocket.chat/group/sales-product-tour-requests?msg=ALRUNeA4mFEjoFR2K"
+    },
+    {
+      "room": "Omnichannel Preferred Partner",
+      "gist": "Casals asked Felipe about the Serpro 'Arquitetura - DIALOGA - Nuvem' meeting (AWS Outpost infra); questions go in the MakeOne thread.",
+      "link": "https://open.rocket.chat/group/Omnichannel-Preferred-Partner?msg=xazby7YwEgMQHmwjM"
+    },
+    {
+      "room": "[External] Nova Gestao <> Rocket.Chat: Full Team",
+      "gist": "You replied in thread; Karine passed the forecast to Morgan.",
+      "link": "https://open.rocket.chat/group/External-Nova-Gestao-Rocket-Chat-Full-Team?msg=i5u3SbKuSRfQM7cFk"
+    },
+    {
+      "room": "rocketchat-dev",
+      "gist": "QA workspace update bot; question on sending collapsible messages (not supported).",
+      "link": "https://open.rocket.chat/channel/rocketchat-dev?msg=uZvGrcWzxewB9g2Tg"
+    },
+    {
+      "room": "EMEA Sales Team",
+      "gist": "One cross-post link to a sales thread.",
+      "link": "https://open.rocket.chat/channel/EMEA-Sales-Team?msg=76qqUvgm2BNVuadHp"
+    },
+    {
+      "room": "rocketchat-q-and-a",
+      "gist": "Daily check-in bot prompt.",
+      "link": "https://open.rocket.chat/channel/rocketchat-q-and-a?msg=bbMMsvRWbg3MtX3qM"
+    }
+  ],
+  "quiet": [
+    {
+      "room": "Rocket.Chat Core Team",
+      "count": 3
+    },
+    {
+      "room": "confluence-publishers",
+      "count": 1
+    },
+    {
+      "room": "rocketchat-thanks",
+      "count": 1
+    },
+    {
+      "room": "random",
+      "count": 1
+    }
+  ],
+  "quiet_note": "Nothing triggered. Confluence restriction removal (low severity) on 'Docs Scout' by Faria Masood is the only security-flavoured item.",
+  "watchlist": [
+    "CSM Q1 2027 renewal risk",
+    "Open onboardings backlog",
+    "Serpro NF confirmation / fiscal close"
+  ],
+  "integrity": "13 unread -> 13 marked read, 0 held by unread state; the re-check matched (0 unread). 1 carry-over ask kept in held feed (room already read in client; the other held item, Support tier rule, was approved by Amanda in thread and dropped). Page published from cloud. Briefing thread posted.",
+  "dm": {
+    "rid": "6b04a6111b0e8554851a02c0",
+    "parent_id": "kTRci7kR3k3uNWcn9"
+  }
+}

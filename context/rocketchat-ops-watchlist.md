@@ -213,3 +213,9 @@ Context harvested by the RC triage routine ([[rocketchat-triage-routine]]). Each
 **Air-gapped customer license sync (rocketchat-sales-ops, 10-Dec-2026):** not caused by the security patch; likely a license/supportedVersions payload issue, new key may fix; Gabriel Casals handling, SRE on standby.
 
 **CRM > NetSuite invoice validation (Confirm CRM > Netsuite Integration Architecture, 10-Dec-2026):** Samuel Souza found invoice defects on SO173/176/177 (Testlio, Sanwa): wrong item quantity, Sanwa whole-term rate ($4.90 vs $294), payment terms, missing PO; Testlio Order Form and CRM monthly values differ.
+
+**CSM Q1 2027 renewal risk (CSM&CX-Operations, 11-Dec-2026):** forecast shows $61k expected Q1 loss ($40k At Risk + Luminance lost) but evidence/CSM status points to up to ~$230k; Makeone $95k, EMSA RPAS $42k, CybExer $20k decide the gap. 30 accounts ($561k) have evidence At Risk but undeclared; 12 accounts ($867k, TEPCO $570k) have incomplete risk chains; 32 Q1 renewals ($761k) still Early Stage.
+
+**Open onboardings backlog (CSM&CX-Operations, 11-Dec-2026):** 45 onboardings open ($2.96M); 29 are over 180 days ($1.26M). RevOps closed 7 small ones; escalations suggested on Spanish Defense $586k, Carnival UK $237k, EBSERH-DF $147k, Nevada $133k, DPE-MA $129k. Goal is to clean up before the holidays.
+
+**Serpro NF confirmation / fiscal close (O2C SERPRO, 10-Dec-2026):** Serpro isn't answering on monthly NF validation; Samuel Souza issued NFs from net values and needs customer confirmation by Tue 15-Dec before fiscal close. Felipe is chasing Serpro; Amanda (11-Dec) is asking Samuel about NFs for EBSERH, Maricá and Araruama.
