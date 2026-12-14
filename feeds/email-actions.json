@@ -4,20 +4,19 @@
   "thread_id": "1a23333f3b1142f2",
   "subject": "Rocket.Chat - FY 2027 Board Meeting Dates (#032-#035)",
   "who": "Antoine Colaço (Valor)",
-  "ask": "Antoine can't make NY May 13; can do Aug 12 in SP; his latest (3 Dec) is unanswered. Due today",
-  "status": "due today",
-  "elapsed_bd": 6,
+  "ask": "Antoine can't do NY 13 May, can do 12 Aug in SP; his 3 Dec message is unanswered, deadline passed 11 Dec",
+  "status": "overdue",
+  "elapsed_bd": 7,
   "due": "2026-12-11"
  },
  {
   "kind": "my-action",
-  "thread_id": "1a2077978405eb25",
-  "subject": "Provide details of Rocket Chat user (TR NO. 48/26)",
-  "who": "ATS Cyber Unit via legal@ / Linode",
-  "ask": "Data-disclosure request routed to legal@ 23 Nov; confirm legal owns it",
-  "status": "overdue",
-  "elapsed_bd": 14,
-  "due": "2026-11-30"
+  "thread_id": "1a273cfb75e6bd1f",
+  "subject": "Project Moon Landing - Buyer List & Discussion",
+  "who": "Jason Evezard (D.A. Davidson)",
+  "ask": "Review updated draft buyer list and give comments or edits (cc Gabriel, Skelly)",
+  "status": "due in 5 days",
+  "elapsed_bd": 0
  },
  {
   "kind": "waiting",
@@ -26,7 +25,16 @@
   "who": "Nicole Hatcher / Arjun Jain (NEA)",
   "ask": "You replied 9 Dec; awaiting NEA feedback (cross-channel)",
   "status": "quiet - confirm",
-  "elapsed_bd": 2
+  "elapsed_bd": 3
+ },
+ {
+  "kind": "waiting",
+  "thread_id": "1a274a5209dc3266",
+  "subject": "[URGENT] Sanitas overdue balance 60,174.50 EUR (INV4586 final reminder)",
+  "who": "Sanitas (ybermejo@sanitas.es)",
+  "ask": "Final dunning sent 14 Dec from accounts.receivable@; awaiting payment or reply (collections 10 bd clock)",
+  "status": "due in 10 days",
+  "elapsed_bd": 0
  },
  {
   "kind": "elsewhere",
@@ -94,15 +102,6 @@
  },
  {
   "kind": "elsewhere",
-  "subject": "Zoho CRM approvals (CBO/COO discount)",
-  "who": "Zoho CRM",
-  "ask": "Approve/reject deals",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Zoho CRM"
- },
- {
-  "kind": "elsewhere",
   "subject": "Valor Capital quarterly data request (Sep 2026)",
   "who": "Ipreo / IHS Markit",
   "ask": "Submit quarterly data (reminder received 3 Dec)",
@@ -132,15 +131,6 @@
  },
  {
   "kind": "elsewhere",
-  "subject": "TeamGuide Pulse #2",
-  "who": "TeamGuide",
-  "ask": "Complete pulse",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "TeamGuide"
- },
- {
-  "kind": "elsewhere",
   "subject": "Drummond Tax Planning + Transfer Pricing engagement letter (Asten) - HOLD, do not sign",
   "who": "Mayra Lima (Legal) / Drummond Advisors",
   "ask": "Mayra asked 9 Dec not to sign: quote being revised to drop transfer pricing; she is following up with Drummond",
@@ -157,24 +147,6 @@
   "elapsed_bd": 0,
   "system": "Insperity",
   "due": "2026-12-11"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Sign Order Form - Partner (reminder 8 Dec; [EN] Order Form completed)",
-  "who": "Marcela Lima",
-  "ask": "Confirm the Partner Order Form is signed",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Signature platform (sign request)"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Damovo PMA Reseller agreement: signature to arrive via Damovo's platform",
-  "who": "Damovo (Lasse Peters) / Mayra Lima",
-  "ask": "Alan signs for Rocket.Chat once Damovo's envelope arrives",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Damovo signature platform"
  },
  {
   "kind": "elsewhere",
@@ -197,109 +169,164 @@
  },
  {
   "kind": "elsewhere",
-  "subject": "Sign Order Form - Partner (Marcela; Zoho Sign reminder)",
-  "who": "Marcela Lima",
-  "ask": "Sign [EN] Order Form - Partner",
+  "subject": "TeamGuide Complete Check-In 2026: peer selection stage open",
+  "who": "TeamGuide",
+  "ask": "Select your peer evaluators",
   "status": "pending",
   "elapsed_bd": 0,
-  "system": "Zoho Sign"
+  "system": "TeamGuide"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Zoho CRM: Concession POC deal submitted for approval (Rafal Labeda, Concessions Approval, 0/2)",
+  "who": "Zoho CRM",
+  "ask": "Approve or reject the concession",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Zoho CRM"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Damovo PMA Reseller agreement: Damovo asks about payment terms (60d under Pexip agreement); signature still to come",
+  "who": "Damovo (Lasse Peters) / Mayra Lima",
+  "ask": "Mayra is handling the terms question; Alan signs once Damovo's envelope arrives",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Damovo signature platform"
+ },
+ {
+  "kind": "stale",
+  "thread_id": "1a2077978405eb25",
+  "subject": "Provide details of Rocket Chat user (TR NO. 48/26)",
+  "who": "ATS Cyber Unit via legal@ / Linode",
+  "ask": "Data-disclosure request routed to legal@ since 23 Nov; tracker retired it at 15 bd, confirm legal owns it",
+  "status": "overdue",
+  "elapsed_bd": 15,
+  "due": "2026-11-30"
  },
  {
   "kind": "archived",
-  "thread_id": "1a2600c00b2cfde1",
-  "subject": "Action required: new payment to approve",
+  "thread_id": "1a26f3760f6ada2f",
+  "subject": "Brex: thank you for your payment of $61,799.91",
   "who": "Brex",
-  "ask": "Auto-archived notification",
+  "ask": "Payment applied receipt",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a2606997c01a4c8",
-  "subject": "You approved Karine's payment to Greenhouse",
-  "who": "Brex",
-  "ask": "Auto-archived notification",
+  "thread_id": "1a2749b364678313",
+  "subject": "Zoho Sign: Illumination_Signed_OF.pdf completed",
+  "who": "Zoho Sign",
+  "ask": "Signed document notice, already completed",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a26069dfd9ec923",
-  "subject": "Approved payment to Monica Nelson",
-  "who": "Brex",
-  "ask": "Auto-archived notification",
+  "thread_id": "1a27472f2ac3d057",
+  "subject": "Zoho Sign: TD Motopecas Order Form completed",
+  "who": "Zoho Sign",
+  "ask": "Signed document notice, already completed",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a26069cee766ba8",
-  "subject": "Approved payment to C A Ferreira HOD",
-  "who": "Brex",
-  "ask": "Auto-archived notification",
+  "thread_id": "1a27460066d99586",
+  "subject": "Zoho Sign: CCNET Order Form completed",
+  "who": "Zoho Sign",
+  "ask": "Signed document notice, already completed",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a26069c12c94e22",
-  "subject": "Approved payment to Polsinelli PC",
-  "who": "Brex",
-  "ask": "Auto-archived notification",
+  "thread_id": "1a2659f7d8f246f7",
+  "subject": "Zoho Sign: Partner Order Form completed (11 Dec)",
+  "who": "Zoho Sign",
+  "ask": "Signed document notice, already completed",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a26069b015186f6",
-  "subject": "Approved payment to Thomas R Mersman",
-  "who": "Brex",
-  "ask": "Auto-archived notification",
+  "thread_id": "1a27415c6fe6d45f",
+  "subject": "Zoho Sign request: Illumination OF",
+  "who": "Zoho Sign",
+  "ask": "Sign request, later completed",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a2606972b3464be",
-  "subject": "Approved payment to Christopher Skelly",
-  "who": "Brex",
-  "ask": "Auto-archived notification",
+  "thread_id": "1a2738b4fedfd683",
+  "subject": "Zoho Sign request: CCNET OF",
+  "who": "Zoho Sign",
+  "ask": "Sign request, later completed",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a26068d2556766a",
-  "subject": "Approved payment to Campbells Corporate Services",
-  "who": "Brex",
-  "ask": "Auto-archived notification",
+  "thread_id": "1a266d0e2b2da58f",
+  "subject": "Zoho Sign request: TD Motopecas OF",
+  "who": "Zoho Sign",
+  "ask": "Sign request, later completed",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a260e93da5eea20",
-  "subject": "Brex: card bill will be posted soon",
-  "who": "Brex",
-  "ask": "Auto-archived notification",
+  "thread_id": "1a26f99c7ec4ef12",
+  "subject": "Zoho Sign request: Partner OF reminder",
+  "who": "Zoho Sign",
+  "ask": "Sign request, later completed",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a26127b573fa9b9",
-  "subject": "Gemini notes: Global Pipeline Review - Weekly",
-  "who": "Google Meet notes",
-  "ask": "Auto-archived notification",
+  "thread_id": "1a26ae12c8491ee2",
+  "subject": "Zoho Sign request: Partner OF reminder",
+  "who": "Zoho Sign",
+  "ask": "Sign request, later completed",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a260464d4e9f304",
-  "subject": "Gemini notes: [Ops Team] Daily Meeting",
-  "who": "Google Meet notes",
-  "ask": "Auto-archived notification",
+  "thread_id": "1a266afe0ed48baf",
+  "subject": "Gemini notes: FY 2027 Complan Review",
+  "who": "Gemini",
+  "ask": "Meeting notes",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a266a8d1efa6218",
+  "subject": "Gemini notes: Payroll / AP Bi-Weekly Sync",
+  "who": "Gemini",
+  "ask": "Meeting notes",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a265fae05b1abd4",
+  "subject": "Gemini notes: Global Manager Forecast CQ",
+  "who": "Gemini",
+  "ask": "Meeting notes",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a265ccedc3d109e",
+  "subject": "Anthropic automated account email",
+  "who": "Anthropic",
+  "ask": "Automated account notice",
   "status": "archived",
   "elapsed_bd": 0
  }
