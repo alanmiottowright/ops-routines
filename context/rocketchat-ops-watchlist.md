@@ -219,3 +219,4 @@ Context harvested by the RC triage routine ([[rocketchat-triage-routine]]). Each
 **Open onboardings backlog (CSM&CX-Operations, 11-Dec-2026):** 45 onboardings open ($2.96M); 29 are over 180 days ($1.26M). RevOps closed 7 small ones; escalations suggested on Spanish Defense $586k, Carnival UK $237k, EBSERH-DF $147k, Nevada $133k, DPE-MA $129k. Goal is to clean up before the holidays.
 
 **Serpro NF confirmation / fiscal close (O2C SERPRO, 10-Dec-2026):** Serpro isn't answering on monthly NF validation; Samuel Souza issued NFs from net values and needs customer confirmation by Tue 15-Dec before fiscal close. Felipe is chasing Serpro; Amanda (11-Dec) is asking Samuel about NFs for EBSERH, Maricá and Araruama.
+**Millennium Space order (rocketchat-sales-ops, 14-Dec-2026):** order in via Carahsoft; PO says net 45 vs Order Form net 30, team going with PO 45; our signature pending.

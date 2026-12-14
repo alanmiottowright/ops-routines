@@ -1,0 +1,139 @@
+{
+  "id": "2026-12-14",
+  "kind": "daily",
+  "generated_at": "2026-12-14T21:08:53Z",
+  "label": "Mon 14 Dec",
+  "tab": "14 Dec",
+  "window_text": "Unread as of 4:00 pm ET",
+  "counts": {
+    "needs": 2,
+    "read": 2,
+    "rooms_triaged": 20,
+    "marked_read": 19,
+    "held": 2
+  },
+  "needs": [
+    {
+      "room": "RevOps Alignment (Achy, Alan, Amanda)",
+      "rid": "69eba23be604781c51e3a357",
+      "who": "Amanda Oliveira",
+      "ask": "Still waiting on the effective date of Marcela's move (you said you'd confirm after your call with Chris) to set the Q1 renewal transition. Carried forward; room is already read.",
+      "age_days": 4,
+      "link": "https://open.rocket.chat/group/RevOps-Alignment-Achy-Alan-Amanda?msg=spJMXwuNvftaGof32"
+    },
+    {
+      "room": "Yan",
+      "rid": "6af4877e0a93df403d80ce09",
+      "who": "Yan Lobato",
+      "ask": "Asks you to watch the Loom on the month-end close artifact before tomorrow's close; tell them if the dashboard errors on load (needs access to closing spreadsheets).",
+      "age_days": 0,
+      "link": "https://open.rocket.chat/direct/6af4877e0a93df403d80ce09?msg=CCbhTtsZwSn9zrTif"
+    }
+  ],
+  "possibly_missed": [],
+  "read": [
+    {
+      "room": "rocketchat-sales-ops",
+      "rid": "Tnz6huWGGDhwqPA3N",
+      "who": "Peter Sucher / Daniel Rosenberg",
+      "summary": "Millennium Space order (via Carahsoft) is in and signed by Carahsoft; our signature pending. PO says net 45, Order Form says net 30; Peter says go with the PO's 45.",
+      "why": "Payment-terms exception on a new order; needs our signature.",
+      "link": "https://open.rocket.chat/group/rocketchat-sales-ops?msg=uERPioCywBHRXuDJZ",
+      "important": false
+    },
+    {
+      "room": "Rocket.Chat - RevOps & Biz Sys",
+      "rid": "bEfNsQpS7Ne5Bep4J",
+      "who": "Julia Knabem",
+      "summary": "Decisions: contact region follows account region; monthly exchange-rate update stays manual; Jira Support access changed from Open to Limited Access. The product-tour lead automation had stopped (schedule ended last Friday) and was re-run.",
+      "why": "Process and access changes; a lapsed automation briefly missed leads.",
+      "link": "https://open.rocket.chat/group/rocket-chat-revops-and-biz-sys?msg=TqWcEQqvw5pfGHcRS",
+      "important": false
+    }
+  ],
+  "skim": [
+    {
+      "room": "rocketchat-revenue-ops & sales-leadership",
+      "gist": "Achy posted FY27 Named Accounts for NORAM (to Tom) and EMEA/APAC (to Bruno) from the Wallet 2027 simulation, asking for review; nothing for you.",
+      "link": "https://open.rocket.chat/group/rocketchat-revenue-ops-and-sales-leadership?msg=2pcWn3GcbvRMBm2qs"
+    },
+    {
+      "room": "Rocket.Chat - Data + Analytics",
+      "gist": "Forecast analytics base extended to include 2027 (reports Wednesday updated); health dataset usage-rule review in progress.",
+      "link": "https://open.rocket.chat/group/rocket-chat-data-analytics?msg=ijnT8CFu8CzpKNm4L"
+    },
+    {
+      "room": "rocketchat-dev",
+      "gist": "Minor UI bug reports (Teams dropdown duplicated in Inbox, emoji quickbar hover).",
+      "link": "https://open.rocket.chat/channel/rocketchat-dev?msg=Ymd75kQAhmQRAyJxt"
+    },
+    {
+      "room": "[RevOps] Pipeline Reports - EMEA-APAC",
+      "gist": "Weekly regional report posted.",
+      "link": "https://open.rocket.chat/group/RevOps-Pipeline-Reports-EMEA-APAC?msg=j95HFGcL3rrLfej3L"
+    }
+  ],
+  "quiet": [
+    {
+      "room": "rocketchat-sales-alerts",
+      "count": 30
+    },
+    {
+      "room": "sales-hand-raises",
+      "count": 8
+    },
+    {
+      "room": "opensource",
+      "count": 6
+    },
+    {
+      "room": "sales-product-tour-requests",
+      "count": 4
+    },
+    {
+      "room": "rocketchat-q-and-a",
+      "count": 3
+    },
+    {
+      "room": "Koko",
+      "count": 2
+    },
+    {
+      "room": "EMEA Sales Team",
+      "count": 2
+    },
+    {
+      "room": "random",
+      "count": 2
+    },
+    {
+      "room": "[RevOps] Pipeline Reports - NORAM",
+      "count": 2
+    },
+    {
+      "room": "rocketchat-thanks",
+      "count": 1
+    },
+    {
+      "room": "confluence-publishers",
+      "count": 1
+    },
+    {
+      "room": "amplify-linkedIn",
+      "count": 1
+    },
+    {
+      "room": "amw-email-triage",
+      "count": 1
+    }
+  ],
+  "quiet_note": "Nothing triggered.",
+  "watchlist": [
+    "Millennium Space order: PO net 45 vs OF net 30"
+  ],
+  "integrity": "20 unread -> 19 marked read, 1 held (Yan DM); re-check matched. Plus 1 carried-forward ask from a room already read. No failures. Skipped starring/tier commands: not in PROMPT.md.",
+  "dm": {
+    "rid": "6b04a6111b0e8554851a02c0",
+    "parent_id": "x4gTKcrDPKLDmRuhR"
+  }
+}
