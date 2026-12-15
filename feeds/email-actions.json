@@ -6,17 +6,8 @@
   "who": "Antoine Colaço (Valor)",
   "ask": "Antoine can't do NY 13 May, can do 12 Aug in SP; his 3 Dec message is unanswered, deadline passed 11 Dec",
   "status": "overdue",
-  "elapsed_bd": 7,
+  "elapsed_bd": 8,
   "due": "2026-12-11"
- },
- {
-  "kind": "my-action",
-  "thread_id": "1a273cfb75e6bd1f",
-  "subject": "Project Moon Landing - Buyer List & Discussion",
-  "who": "Jason Evezard (D.A. Davidson)",
-  "ask": "Review updated draft buyer list and give comments or edits (cc Gabriel, Skelly)",
-  "status": "due in 5 days",
-  "elapsed_bd": 0
  },
  {
   "kind": "waiting",
@@ -25,7 +16,7 @@
   "who": "Nicole Hatcher / Arjun Jain (NEA)",
   "ask": "You replied 9 Dec; awaiting NEA feedback (cross-channel)",
   "status": "quiet - confirm",
-  "elapsed_bd": 3
+  "elapsed_bd": 4
  },
  {
   "kind": "waiting",
@@ -33,8 +24,39 @@
   "subject": "[URGENT] Sanitas overdue balance 60,174.50 EUR (INV4586 final reminder)",
   "who": "Sanitas (ybermejo@sanitas.es)",
   "ask": "Final dunning sent 14 Dec from accounts.receivable@; awaiting payment or reply (collections 10 bd clock)",
-  "status": "due in 10 days",
-  "elapsed_bd": 0
+  "status": "due in 9 days",
+  "elapsed_bd": 1,
+  "due": "2026-12-28"
+ },
+ {
+  "kind": "waiting",
+  "thread_id": "1a2762a161a064e7",
+  "subject": "Rocket.Chat EU subsidiary (Estonia): request for review of the proposed parent by Fri 18 Dec",
+  "who": "Nicole Hatcher (NEA)",
+  "ask": "You sent supporting materials 14 Dec; NEA review of the proposed parent due Fri 18 Dec",
+  "status": "expiring 2026-12-18",
+  "elapsed_bd": 1,
+  "due": "2026-12-18"
+ },
+ {
+  "kind": "waiting",
+  "thread_id": "1a260a372d2878ec",
+  "subject": "Project Moon Landing - FY27 Budget for your review",
+  "who": "Richard Yuan / deal team (D.A. Davidson)",
+  "ask": "Sent FY27 budget 10 Dec for their review; no response yet",
+  "status": "due in 2 days",
+  "elapsed_bd": 3,
+  "due": "2026-12-17"
+ },
+ {
+  "kind": "waiting",
+  "thread_id": "1a260678e9588f62",
+  "subject": "Rocket.Chat Management Carve-Out Plan - Approved, Ready for Execution",
+  "who": "Matt Eckert (Polsinelli)",
+  "ask": "Asked Polsinelli to start execution tasks 10 Dec; no response yet",
+  "status": "due in 2 days",
+  "elapsed_bd": 3,
+  "due": "2026-12-17"
  },
  {
   "kind": "elsewhere",
@@ -77,7 +99,7 @@
   "kind": "elsewhere",
   "subject": "Insperity 2027 renewal paperwork (#6255000)",
   "who": "Insperity",
-  "ask": "Complete renewal paperwork",
+  "ask": "Fernanda (People) found no reason to change and is waiting for your OK to sign the renewal",
   "status": "pending",
   "elapsed_bd": 0,
   "system": "Insperity"
@@ -195,138 +217,92 @@
   "system": "Damovo signature platform"
  },
  {
-  "kind": "stale",
-  "thread_id": "1a2077978405eb25",
-  "subject": "Provide details of Rocket Chat user (TR NO. 48/26)",
-  "who": "ATS Cyber Unit via legal@ / Linode",
-  "ask": "Data-disclosure request routed to legal@ since 23 Nov; tracker retired it at 15 bd, confirm legal owns it",
-  "status": "overdue",
-  "elapsed_bd": 15,
-  "due": "2026-11-30"
+  "kind": "elsewhere",
+  "subject": "Job approval requested: Operations Intern (reminder)",
+  "who": "Natália Villain (People)",
+  "ask": "Approve opening the Operations Intern role",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Recruiting platform"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Zoho CRM: IDF - IT 100 (ex Bynet) 3 years, CBO/COO discount approval 1/2",
+  "who": "Zoho CRM",
+  "ask": "Approve deal discount (submitted 14 Dec)",
+  "status": "pending",
+  "elapsed_bd": 1,
+  "system": "Zoho CRM"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Zoho Sign: Partner Order Form signature request from Carlos Mayorca (to sales.ops)",
+  "who": "Carlos Mayorca",
+  "ask": "Order Form - Partner sent to sales.ops for signature; confirm whether it is yours",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Zoho Sign"
  },
  {
   "kind": "archived",
-  "thread_id": "1a26f3760f6ada2f",
-  "subject": "Brex: thank you for your payment of $61,799.91",
-  "who": "Brex",
-  "ask": "Payment applied receipt",
+  "thread_id": "1a2799f591ce81ea",
+  "subject": "Zoho Sign request: [EN] Order Form - Partner.pdf",
+  "who": "Carlos Mayorca",
+  "ask": "Auto-archived notification",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a2749b364678313",
-  "subject": "Zoho Sign: Illumination_Signed_OF.pdf completed",
-  "who": "Zoho Sign",
-  "ask": "Signed document notice, already completed",
+  "thread_id": "1a27994cd1cc0ad6",
+  "subject": "Zoho Sign completed: PMA Centerprise VAR",
+  "who": "Luis Zaleta",
+  "ask": "Auto-archived notification",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a27472f2ac3d057",
-  "subject": "Zoho Sign: TD Motopecas Order Form completed",
-  "who": "Zoho Sign",
-  "ask": "Signed document notice, already completed",
+  "thread_id": "1a276301372cbc46",
+  "subject": "Zoho Sign completed: [EN] Order Form - Partner.pdf",
+  "who": "Peter Sucher",
+  "ask": "Auto-archived notification",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a27460066d99586",
-  "subject": "Zoho Sign: CCNET Order Form completed",
-  "who": "Zoho Sign",
-  "ask": "Signed document notice, already completed",
+  "thread_id": "1a27568e717b3e9e",
+  "subject": "Zoho Sign completed: PMA AMAZIC VAD",
+  "who": "Luis Zaleta",
+  "ask": "Auto-archived notification",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a2659f7d8f246f7",
-  "subject": "Zoho Sign: Partner Order Form completed (11 Dec)",
-  "who": "Zoho Sign",
-  "ask": "Signed document notice, already completed",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27415c6fe6d45f",
-  "subject": "Zoho Sign request: Illumination OF",
-  "who": "Zoho Sign",
-  "ask": "Sign request, later completed",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a2738b4fedfd683",
-  "subject": "Zoho Sign request: CCNET OF",
-  "who": "Zoho Sign",
-  "ask": "Sign request, later completed",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a266d0e2b2da58f",
-  "subject": "Zoho Sign request: TD Motopecas OF",
-  "who": "Zoho Sign",
-  "ask": "Sign request, later completed",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a26f99c7ec4ef12",
-  "subject": "Zoho Sign request: Partner OF reminder",
-  "who": "Zoho Sign",
-  "ask": "Sign request, later completed",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a26ae12c8491ee2",
-  "subject": "Zoho Sign request: Partner OF reminder",
-  "who": "Zoho Sign",
-  "ask": "Sign request, later completed",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a266afe0ed48baf",
-  "subject": "Gemini notes: FY 2027 Complan Review",
+  "thread_id": "1a275f8a9f3a9869",
+  "subject": "Gemini notes: Account Plans x Strategy (14 Dec)",
   "who": "Gemini",
-  "ask": "Meeting notes",
+  "ask": "Auto-archived notification",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a266a8d1efa6218",
-  "subject": "Gemini notes: Payroll / AP Bi-Weekly Sync",
+  "thread_id": "1a275d9382b9f4f6",
+  "subject": "Gemini notes: Global Forecast Call (14 Dec)",
   "who": "Gemini",
-  "ask": "Meeting notes",
+  "ask": "Auto-archived notification",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a265fae05b1abd4",
-  "subject": "Gemini notes: Global Manager Forecast CQ",
+  "thread_id": "1a2754f5041ff474",
+  "subject": "Gemini notes: Amanda / Alan (14 Dec)",
   "who": "Gemini",
-  "ask": "Meeting notes",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a265ccedc3d109e",
-  "subject": "Anthropic automated account email",
-  "who": "Anthropic",
-  "ask": "Automated account notice",
+  "ask": "Auto-archived notification",
   "status": "archived",
   "elapsed_bd": 0
  }
