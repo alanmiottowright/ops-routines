@@ -220,3 +220,5 @@ Context harvested by the RC triage routine ([[rocketchat-triage-routine]]). Each
 
 **Serpro NF confirmation / fiscal close (O2C SERPRO, 10-Dec-2026):** Serpro isn't answering on monthly NF validation; Samuel Souza issued NFs from net values and needs customer confirmation by Tue 15-Dec before fiscal close. Felipe is chasing Serpro; Amanda (11-Dec) is asking Samuel about NFs for EBSERH, Maricá and Araruama.
 **Millennium Space order (rocketchat-sales-ops, 14-Dec-2026):** order in via Carahsoft; PO says net 45 vs Order Form net 30, team going with PO 45; our signature pending.
+**Q4 commission provision (Nova Gestao external room, 15-Dec-2026):** Alan directed provision aligned to Budget ($396.8k; assumes Damovo closes Q4, ARR $14.38M on Budget); Nova's estimate of $283.0k fits only if Damovo slips; FY26 bonus estimate ~75% of target.
+**Linnovate INV4715 (AR, 15-Dec-2026):** Linnovate emailed about Israel Defense invoice INV4715 ($248,073); Nova Gestao asks Alan how to reply (early-payment outreach was agreed in Nov).

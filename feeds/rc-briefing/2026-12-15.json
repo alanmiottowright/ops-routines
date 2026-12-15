@@ -1,0 +1,122 @@
+{
+  "id": "2026-12-15",
+  "kind": "daily",
+  "generated_at": "2026-12-15T21:08:58Z",
+  "label": "Tue 15 Dec",
+  "tab": "15 Dec",
+  "window_text": "Unread as of 4:00 pm ET",
+  "counts": {
+    "needs": 1,
+    "read": 3,
+    "rooms_triaged": 18,
+    "marked_read": 17,
+    "held": 1
+  },
+  "needs": [
+    {
+      "room": "rocketchat-aging-accounts-receivable",
+      "rid": "QMsumw2sv66h2tdZH",
+      "who": "Samuel (Nova Gestão)",
+      "ask": "Linnovate emailed about invoice INV4715 ($248,073, Israel Defense deal); Samuel asks how to reply. Earlier plan was an early-payment request before year-end.",
+      "age_days": 0,
+      "link": "https://open.rocket.chat/group/rocketchat-aging-accounts-receivable?msg=WpnJxbFbgqZYciWQo"
+    }
+  ],
+  "read": [
+    {
+      "room": "important",
+      "rid": "QG6WKaB3YZKzv2ykN",
+      "who": "Gabriel Engel",
+      "summary": "Faria Masood's last day today after 6 years; she built the documentation function.",
+      "why": "People change; #important post.",
+      "link": "https://open.rocket.chat/channel/important?msg=jkK39gDgCeZBfa4aK",
+      "important": true
+    },
+    {
+      "room": "[External] Nova Gestao <> Rocket.Chat: Full Team",
+      "rid": "696133773bd459bbdc4ca3fc",
+      "who": "Alan Wright (you)",
+      "summary": "You told Nova Gestao to align the Q4 commission provision to Budget ($396.8k, assumes Damovo closes Q4; their estimate $283.0k fits if Damovo slips) and bonus at about 75% attainment. Felipe thanked you.",
+      "why": "Your own reply; confirms the Q4 provision basis (ARR $14.38M on Budget).",
+      "link": "https://open.rocket.chat/group/iqwTr7cgLcqvyjpJL?msg=nrH7k5yYh6qzeHfWd",
+      "important": false
+    },
+    {
+      "room": "rocketchat-security",
+      "rid": "YFGDi4YmQEda4FkPC",
+      "who": "Abhinav Kumar",
+      "summary": "A mentor got an email saying some community PRs target Rocket.Chat; suggests caution before running community PRs locally.",
+      "why": "Possible supply-chain/security exposure.",
+      "link": "https://open.rocket.chat/channel/rocketchat-security?msg=XbnrSZ6cFRRDDdTiC",
+      "important": false
+    }
+  ],
+  "skim": [
+    {
+      "room": "CSM&CX-Operations",
+      "gist": "Achy: Q1 2027 CSM forecast review Fri 18 Dec; CSMs must update CRM and add At Risk mitigation plans first.",
+      "link": "https://open.rocket.chat/group/csm-and-cx-operations?msg=yD7AzMnE6CiC7ciLt"
+    },
+    {
+      "room": "Omnichannel Preferred Partner",
+      "gist": "Gabriel Casals (FYI): Make One asked for level-2 KT on Serpro support; Jairo involved, training time tracked against consultancy hours.",
+      "link": "https://open.rocket.chat/group/nWdEqaDKEEebJhm34?msg=9abGiZnqqAxikWSQs"
+    },
+    {
+      "room": "rocketchat-dev",
+      "gist": "Morgan Lemke asks whether FIPS mode can use PBKDF2 instead of bcrypt; QA workspace bot update.",
+      "link": "https://open.rocket.chat/channel/rocketchat-dev?msg=BqhEz4HM62ietj5qX"
+    },
+    {
+      "room": "Rocket.Chat - RevOps & Biz Sys",
+      "gist": "Order-form auto-renewal and skill-sharing threads (Daniel, Julia, Amanda); Achy notes 2027 first-round calcs done, these are MY anniversaries only.",
+      "link": "https://open.rocket.chat/group/rocket-chat-revops-and-biz-sys?msg=iYMQrg4mQyCGkgDYf"
+    },
+    {
+      "room": "Rocket.Chat - Business Systems & Data Analytics",
+      "gist": "Julia shared a Partner Portal Partnership Tab prototype for Izabela.",
+      "link": "https://open.rocket.chat/channel/Rocket-Chat-Business-Systems-and-Data-Analytics?msg=QSJaAta5ao5affe6H"
+    },
+    {
+      "room": "cloud-sre-support",
+      "gist": "Mario Martins reports export not starting on bbts.rocket.chat.",
+      "link": "https://open.rocket.chat/channel/cloud-sre-support?msg=ivxFnmnkFnxRWQrha"
+    }
+  ],
+  "quiet": [
+    {
+      "room": "rocketchat-sales-alerts",
+      "count": 30
+    },
+    {
+      "room": "confluence-publishers",
+      "count": 2
+    },
+    {
+      "room": "rocketchat-thanks",
+      "count": 2
+    },
+    {
+      "room": "random",
+      "count": 2
+    },
+    {
+      "room": "amw-email-triage",
+      "count": 1
+    },
+    {
+      "room": "Rocket.Chat Core Team",
+      "count": 1
+    }
+  ],
+  "quiet_note": "Nothing triggered. Confluence restriction-removed alerts (low) x2; Ops Full Team thread had nothing newer than last read.",
+  "watchlist": [
+    "Q4 commission provision aligned to Budget $396.8k",
+    "Linnovate INV4715 $248k reply pending"
+  ],
+  "integrity": "18 unread -> 17 marked read, 1 held; the re-check matched. No failures. Thread posted via webhook; page published. PROMPT.md used (no tier-command/star steps in it).",
+  "dm": {
+    "rid": "6b04a6111b0e8554851a02c0",
+    "parent_id": "bBqaZ5e4Jhh9z2tnq"
+  }
+}
