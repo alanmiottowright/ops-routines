@@ -1,0 +1,167 @@
+{
+  "id": "2026-12-16",
+  "kind": "daily",
+  "generated_at": "2026-12-16T21:15:00Z",
+  "label": "Wed 16 Dec",
+  "tab": "16 Dec",
+  "window_text": "Unread as of 4:00 pm ET",
+  "counts": {
+    "needs": 2,
+    "read": 5,
+    "rooms_triaged": 23,
+    "marked_read": 21,
+    "held": 2
+  },
+  "needs": [
+    {
+      "room": "[Finance] [Internal] Operations",
+      "rid": "68c41d58c96a47b4a0922c75",
+      "who": "Karine Dourado",
+      "ask": "Asks your approval for two early-January costs in Brazil: pest control + water tank cleaning (Antinsect, R$895) and fire-permit APPCI renewal (Valora, R$650; permit expired 2023).",
+      "age_days": 0,
+      "link": "https://open.rocket.chat/group/xpTnTy7jXyQffkNMn?msg=gWPGvouphGqejqWPX"
+    },
+    {
+      "room": "Bruno Weiblen (DM)",
+      "rid": "ELdRTp6F4MGdGx9zjz23nQRe8pnsdHgSnd",
+      "who": "Bruno Weiblen",
+      "ask": "Sent two voice messages (audio only, could not be read by the routine). Listen to see whether it needs you.",
+      "age_days": 0,
+      "link": "https://open.rocket.chat/direct/ELdRTp6F4MGdGx9zjz23nQRe8pnsdHgSnd?msg=Nnp3AusweThnuGDhe"
+    }
+  ],
+  "read": [
+    {
+      "room": "Pipeline Review (Weekly)",
+      "rid": "651fc6551da6e3f3bface3ec",
+      "who": "Daniel Rosenberg",
+      "summary": "Weekly review: $620.9K pipeline added (NORAM 363.1K, EMEA/APAC 257.8K, LAC 0). QTD $5.1M vs $5.9M target (85.8%, up from 75.3%). Top deals: Marine Corps 1st MLG 363.1K, Heidelberg Materials 196.8K.",
+      "why": "Pipeline coverage against the Q4 target.",
+      "link": "https://open.rocket.chat/group/2Zn2AaoBGAPMrPxqn?msg=gE3gTX8EMDQ76bFiv",
+      "important": false
+    },
+    {
+      "room": "Customer Support Backroom",
+      "rid": "EHcemnckAFFisuS8K",
+      "who": "Vincent Mogah / Bruno Weiblen",
+      "summary": "linnovate.net (IDF contract, 5 yr, $1.3M TCV) escalated: users stuck offline/online on 9.1.0 microservices, blocking production migration. Fix in desktop 4.20; server side pending. Eng suggests steering them to 9.2.0.",
+      "why": "Customer risk on a $1.3M contract; ties to the open INV4715 invoice.",
+      "link": "https://open.rocket.chat/group/Customer-Support-Backroom?msg=LRWQ8sFxaSyDoGoM9",
+      "important": false
+    },
+    {
+      "room": "rocketchat-aging-accounts-receivable",
+      "rid": "QMsumw2sv66h2tdZH",
+      "who": "Samuel (Nova Gestão)",
+      "summary": "Sanitas has two overdue invoices (INV4586 EUR 23,989.50, due 29-Oct, plus a second) with no reply. You asked Carlos Mayorca to engage them on the relationship side; Bruno offered to join a call. Linnovate INV4715: you asked Samuel to forward you the email.",
+      "why": "AR risk; your earlier asks are answered, so no longer held.",
+      "link": "https://open.rocket.chat/group/rocketchat-aging-accounts-receivable?msg=ydxu88pQwZss7E6rh",
+      "important": false
+    },
+    {
+      "room": "rocketchat-sales-ops",
+      "rid": "Tnz6huWGGDhwqPA3N",
+      "who": "Amanda Oliveira",
+      "summary": "ADESTIS GmbH renewal: go ahead with +5% on a weighted-average seat price, quote not below current price or above list. Separate customer: wait to Dec 18 charge, else void invoice and send a one-time invoice at the agreed price.",
+      "why": "Pricing exception and billing workaround.",
+      "link": "https://open.rocket.chat/group/rocketchat-sales-ops?msg=Hy5prJuf4xdOTjByG",
+      "important": false
+    },
+    {
+      "room": "rocketchat-legal-compliance",
+      "rid": "KG3ZvsTj4yFqFyWxk",
+      "who": "Gabriel Engel",
+      "summary": "Gabriel signed the extra incumbency certificate Cobalt requested to complete its KYC due diligence (after KYC form and contract signed on 11 Dec).",
+      "why": "Closes the Cobalt compliance item.",
+      "link": "https://open.rocket.chat/group/rocketchat-legal-compliance?msg=fypXFRiQFTRb7mbTx",
+      "important": false
+    }
+  ],
+  "skim": [
+    {
+      "room": "Rocket.Chat - RevOps & Biz Sys",
+      "gist": "CSM Wallet Update task run in batches (NORAM held until Tom returns); main-partner-required automation let one deal through, fix in production for validation.",
+      "link": "https://open.rocket.chat/group/rocket-chat-revops-and-biz-sys?msg=8zC2tY7qrqLKhWjZm"
+    },
+    {
+      "room": "Partner Portal",
+      "gist": "Field Kit Partnership tab: pulling deal/pipeline data from CRM; access by partner email domain; open question on partner lists.",
+      "link": "https://open.rocket.chat/group/wtkAfiw7x5NthCNXF?msg=oeQojutjE78ffPnoh"
+    },
+    {
+      "room": "rocketchat-dev",
+      "gist": "Juvare offered free Mythos testing against our code after the exploit discussion; plus two mobile/DM bug reports.",
+      "link": "https://open.rocket.chat/channel/rocketchat-dev?msg=n7NRHNs7V5xzDUvCj"
+    },
+    {
+      "room": "rocketchat-security",
+      "gist": "Adrien Pujol asks whether a suspicious email is genuine and whether to change his password.",
+      "link": "https://open.rocket.chat/channel/rocketchat-security?msg=fGa5A2YvC6Q7SRhG9"
+    },
+    {
+      "room": "EMEA Sales Team",
+      "gist": "H1 2027 events overview shared for review; Grant to discuss Monday.",
+      "link": "https://open.rocket.chat/channel/emea-sales-team?msg=dGJGE9FzvG3Xvu6js"
+    },
+    {
+      "room": "Marketing&Operations",
+      "gist": "Amanda proposes a FieldKit button linking AEs to the Claude quoting tool.",
+      "link": "https://open.rocket.chat/group/marketing-and-operations?msg=tkZJmXc59bn5fK6SB"
+    },
+    {
+      "room": "rocketchat-sales",
+      "gist": "Field Kit is live at fieldkit.rocket.chat (Okta sign-in).",
+      "link": "https://open.rocket.chat/group/rocketchat-sales?msg=ApqpxxBdmL88pmzKu"
+    },
+    {
+      "room": "rocketchat-revenue-ops-team",
+      "gist": "RevOps case handoff and meeting logistics.",
+      "link": "https://open.rocket.chat/group/rocketchat-revenue-ops-team?msg=Zw3t8XLMtpDQQYdBp"
+    }
+  ],
+  "quiet": [
+    {
+      "room": "rocketchat-sales-alerts",
+      "count": 30
+    },
+    {
+      "room": "[RevOps] Pipeline Reports - NORAM",
+      "count": 2
+    },
+    {
+      "room": "[RevOps] Pipeline Reports - EMEA-APAC",
+      "count": 2
+    },
+    {
+      "room": "rocketchat-thanks",
+      "count": 2
+    },
+    {
+      "room": "random",
+      "count": 2
+    },
+    {
+      "room": "rocketchat-q-and-a",
+      "count": 1
+    },
+    {
+      "room": "confluence-publishers",
+      "count": 1
+    },
+    {
+      "room": "amw-email-triage",
+      "count": 1
+    }
+  ],
+  "quiet_note": "Nothing triggered in quiet rooms except the Customer Support Backroom linnovate.net escalation (listed under worth reading).",
+  "watchlist": [
+    "Linnovate IDF escalation 9.1.0 presence ($1.3M TCV)",
+    "Q4 pipeline QTD $5.1M vs $5.9M",
+    "Sanitas overdue invoices"
+  ],
+  "integrity": "23 unread -> 21 marked read, 2 held (1 approval, 1 DM with unreadable voice notes); the re-check matched. No failures. Thread posted via webhook; page published.",
+  "dm": {
+    "rid": "6b04a6111b0e8554851a02c0",
+    "parent_id": "DMwJfdqJhrvM7v6MP"
+  }
+}
