@@ -6,8 +6,17 @@
   "who": "Antoine Colaço (Valor)",
   "ask": "Antoine can't do NY 13 May, can do 12 Aug in SP; his 3 Dec message is unanswered, deadline passed 11 Dec",
   "status": "overdue",
-  "elapsed_bd": 8,
+  "elapsed_bd": 9,
   "due": "2026-12-11"
+ },
+ {
+  "kind": "my-action",
+  "thread_id": "1a279fdb8558191f",
+  "subject": "Fwd: Vencimentos - Rocket.Chat",
+  "who": "Gabriel Engel (forwarding Graystone/Morgan Stanley advisor)",
+  "ask": "Gabriel asks if the bank-account maturity renewal (indicative rates 1m-1y) is on your radar; embedded sender domain is msgraystone.com, verify before acting",
+  "status": "new",
+  "elapsed_bd": 0
  },
  {
   "kind": "waiting",
@@ -16,7 +25,7 @@
   "who": "Nicole Hatcher / Arjun Jain (NEA)",
   "ask": "You replied 9 Dec; awaiting NEA feedback (cross-channel)",
   "status": "quiet - confirm",
-  "elapsed_bd": 4
+  "elapsed_bd": 5
  },
  {
   "kind": "waiting",
@@ -24,19 +33,9 @@
   "subject": "[URGENT] Sanitas overdue balance 60,174.50 EUR (INV4586 final reminder)",
   "who": "Sanitas (ybermejo@sanitas.es)",
   "ask": "Final dunning sent 14 Dec from accounts.receivable@; awaiting payment or reply (collections 10 bd clock)",
-  "status": "due in 9 days",
-  "elapsed_bd": 1,
+  "status": "due in 8 days",
+  "elapsed_bd": 2,
   "due": "2026-12-28"
- },
- {
-  "kind": "waiting",
-  "thread_id": "1a2762a161a064e7",
-  "subject": "Rocket.Chat EU subsidiary (Estonia): request for review of the proposed parent by Fri 18 Dec",
-  "who": "Nicole Hatcher (NEA)",
-  "ask": "You sent supporting materials 14 Dec; NEA review of the proposed parent due Fri 18 Dec",
-  "status": "expiring 2026-12-18",
-  "elapsed_bd": 1,
-  "due": "2026-12-18"
  },
  {
   "kind": "waiting",
@@ -44,8 +43,8 @@
   "subject": "Project Moon Landing - FY27 Budget for your review",
   "who": "Richard Yuan / deal team (D.A. Davidson)",
   "ask": "Sent FY27 budget 10 Dec for their review; no response yet",
-  "status": "due in 2 days",
-  "elapsed_bd": 3,
+  "status": "due in 1 days",
+  "elapsed_bd": 4,
   "due": "2026-12-17"
  },
  {
@@ -54,8 +53,8 @@
   "subject": "Rocket.Chat Management Carve-Out Plan - Approved, Ready for Execution",
   "who": "Matt Eckert (Polsinelli)",
   "ask": "Asked Polsinelli to start execution tasks 10 Dec; no response yet",
-  "status": "due in 2 days",
-  "elapsed_bd": 3,
+  "status": "due in 1 days",
+  "elapsed_bd": 4,
   "due": "2026-12-17"
  },
  {
@@ -162,16 +161,6 @@
  },
  {
   "kind": "elsewhere",
-  "subject": "Insperity 12/15 payroll approval in portal; wire $104,314.39 due by Fri 11 Dec 3PM ET",
-  "who": "Insperity (Victoria Thompson) / Karine Dourado",
-  "ask": "Victoria still needs payroll approval in the Insperity portal; First Citizens wire notice shows payment processed 8 Dec",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Insperity",
-  "due": "2026-12-11"
- },
- {
-  "kind": "elsewhere",
   "subject": "Deel: 1 item failed to sync to NetSuite",
   "who": "Deel",
   "ask": "Review the NetSuite sync error",
@@ -188,15 +177,6 @@
   "elapsed_bd": 0,
   "system": "Insperity",
   "due": "2026-12-31"
- },
- {
-  "kind": "elsewhere",
-  "subject": "TeamGuide Complete Check-In 2026: peer selection stage open",
-  "who": "TeamGuide",
-  "ask": "Select your peer evaluators",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "TeamGuide"
  },
  {
   "kind": "elsewhere",
@@ -236,73 +216,245 @@
  },
  {
   "kind": "elsewhere",
-  "subject": "Zoho Sign: Partner Order Form signature request from Carlos Mayorca (to sales.ops)",
-  "who": "Carlos Mayorca",
-  "ask": "Order Form - Partner sent to sales.ops for signature; confirm whether it is yours",
+  "subject": "Insperity payroll reminder: submit by Thu 17 Dec 3PM ET",
+  "who": "Insperity",
+  "ask": "Submit/approve payroll in Insperity portal",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Insperity",
+  "due": "2026-12-17"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "TeamGuide Complete Check-In 2026: peer selection stage started",
+  "who": "TeamGuide",
+  "ask": "Select peers in TeamGuide",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "TeamGuide"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Zoho Sign: Order Forms - Partner (Amazic-Metrea to sales.ops; Carlos [EN]; Felipe [PT] IMA; Marcela reminder)",
+  "who": "Luis Zaleta / Carlos Mayorca / Felipe Guimarães / Marcela Lima",
+  "ask": "Several signature requests landed on sales.ops; confirm which are yours (Carlos's was recalled/completed, Felipe's IMA completed)",
   "status": "pending",
   "elapsed_bd": 0,
   "system": "Zoho Sign"
  },
  {
   "kind": "archived",
-  "thread_id": "1a2799f591ce81ea",
-  "subject": "Zoho Sign request: [EN] Order Form - Partner.pdf",
+  "thread_id": "1a27ef63e1671d59",
+  "subject": "Zoho Sign request: [AMAZIC - METREA] Order Form - Partner",
+  "who": "Luis Zaleta",
+  "ask": "Auto-archived notification: Zoho Sign request: [AMAZIC - METREA] Order Form - Partner",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a27e3040565041c",
+  "subject": "Zoho Sign request: [EN] Order Form - Partner",
   "who": "Carlos Mayorca",
-  "ask": "Auto-archived notification",
+  "ask": "Auto-archived notification: Zoho Sign request: [EN] Order Form - Partner",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a27994cd1cc0ad6",
-  "subject": "Zoho Sign completed: PMA Centerprise VAR",
-  "who": "Luis Zaleta",
-  "ask": "Auto-archived notification",
+  "thread_id": "1a27e9a0c85a2097",
+  "subject": "Zoho Sign completed: [EN] Order Form - Partner",
+  "who": "Carlos Mayorca",
+  "ask": "Auto-archived notification: Zoho Sign completed: [EN] Order Form - Partner",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a276301372cbc46",
-  "subject": "Zoho Sign completed: [EN] Order Form - Partner.pdf",
-  "who": "Peter Sucher",
-  "ask": "Auto-archived notification",
+  "thread_id": "1a27ad4f7dd5e50b",
+  "subject": "Zoho Sign recalled: [EN] Order Form - Partner",
+  "who": "Carlos Mayorca",
+  "ask": "Auto-archived notification: Zoho Sign recalled: [EN] Order Form - Partner",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a27568e717b3e9e",
-  "subject": "Zoho Sign completed: PMA AMAZIC VAD",
-  "who": "Luis Zaleta",
-  "ask": "Auto-archived notification",
+  "thread_id": "1a27a5dbc94b4f68",
+  "subject": "Zoho Sign request: [PT] Order Form - Partner - IMA",
+  "who": "Felipe Guimarães",
+  "ask": "Auto-archived notification: Zoho Sign request: [PT] Order Form - Partner - IMA",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a275f8a9f3a9869",
-  "subject": "Gemini notes: Account Plans x Strategy (14 Dec)",
+  "thread_id": "1a27af0f031496ab",
+  "subject": "Zoho Sign completed: [PT] Order Form - Partner - IMA",
+  "who": "Felipe Guimarães",
+  "ask": "Auto-archived notification: Zoho Sign completed: [PT] Order Form - Partner - IMA",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a27a11d1584bef4",
+  "subject": "Zoho Sign reminder: [EN] Order Form - Partner",
+  "who": "Marcela Lima",
+  "ask": "Auto-archived notification: Zoho Sign reminder: [EN] Order Form - Partner",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a27b5b562a82fc7",
+  "subject": "Gemini notes: Quick Sync (15 Dec)",
   "who": "Gemini",
-  "ask": "Auto-archived notification",
+  "ask": "Auto-archived notification: Gemini notes: Quick Sync (15 Dec)",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a275d9382b9f4f6",
-  "subject": "Gemini notes: Global Forecast Call (14 Dec)",
+  "thread_id": "1a27b10600ad3eca",
+  "subject": "Gemini notes: [Weekly] Rocket.Chat e Nova Gestão (15 Dec)",
   "who": "Gemini",
-  "ask": "Auto-archived notification",
+  "ask": "Auto-archived notification: Gemini notes: [Weekly] Rocket.Chat e Nova Gestão (15 Dec)",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a2754f5041ff474",
-  "subject": "Gemini notes: Amanda / Alan (14 Dec)",
+  "thread_id": "1a27aec9b3756393",
+  "subject": "Gemini notes: OOB SKUs Price Review (15 Dec)",
   "who": "Gemini",
-  "ask": "Auto-archived notification",
+  "ask": "Auto-archived notification: Gemini notes: OOB SKUs Price Review (15 Dec)",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a27a87df99ea11b",
+  "subject": "Gemini notes: Strategic Initiatives Meeting (15 Dec)",
+  "who": "Gemini",
+  "ask": "Auto-archived notification: Gemini notes: Strategic Initiatives Meeting (15 Dec)",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a27a5106ba39bb1",
+  "subject": "Gemini notes: CEO Leadership Team (15 Dec)",
+  "who": "Gemini",
+  "ask": "Auto-archived notification: Gemini notes: CEO Leadership Team (15 Dec)",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a27a02ab774f78d",
+  "subject": "Gemini notes: OKRs Checkpoint (15 Dec)",
+  "who": "Gemini",
+  "ask": "Auto-archived notification: Gemini notes: OKRs Checkpoint (15 Dec)",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a279f0aa6e85ca5",
+  "subject": "Gemini notes: [Ops Team] Daily Meeting (15 Dec)",
+  "who": "Gemini",
+  "ask": "Auto-archived notification: Gemini notes: [Ops Team] Daily Meeting (15 Dec)",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a27ad201af2447f",
+  "subject": "Brex: Complimentary Brex Optimization Session thread",
+  "who": "Brex (Gabriel replied)",
+  "ask": "Auto-archived notification: Brex: Complimentary Brex Optimization Session thread",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a27b048c601a46b",
+  "subject": "Claude/Anthropic account notification (content hidden by connector)",
+  "who": "Anthropic",
+  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a27aae73c8f5acf",
+  "subject": "Claude/Anthropic account notification (content hidden by connector)",
+  "who": "Anthropic",
+  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a27a832e6d4e7ac",
+  "subject": "Claude/Anthropic account notification (content hidden by connector)",
+  "who": "Anthropic",
+  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a27a3c7d919c111",
+  "subject": "Claude/Anthropic account notification (content hidden by connector)",
+  "who": "Anthropic",
+  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a2760a95d6352f6",
+  "subject": "Claude/Anthropic account notification (content hidden by connector)",
+  "who": "Anthropic",
+  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a275c4fb1d4975e",
+  "subject": "Claude/Anthropic account notification (content hidden by connector)",
+  "who": "Anthropic",
+  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a27573e9da4b71e",
+  "subject": "Claude/Anthropic account notification (content hidden by connector)",
+  "who": "Anthropic",
+  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a2756285b684f99",
+  "subject": "Claude/Anthropic account notification (content hidden by connector)",
+  "who": "Anthropic",
+  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a274eebb1f38c0d",
+  "subject": "Claude/Anthropic account notification (content hidden by connector)",
+  "who": "Anthropic",
+  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
   "status": "archived",
   "elapsed_bd": 0
  }
