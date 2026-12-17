@@ -3,18 +3,28 @@
   "kind": "my-action",
   "thread_id": "1a23333f3b1142f2",
   "subject": "Rocket.Chat - FY 2027 Board Meeting Dates (#032-#035)",
-  "who": "Antoine Colaço (Valor)",
+  "who": "Antoine Cola\u00e7o (Valor)",
   "ask": "Antoine can't do NY 13 May, can do 12 Aug in SP; his 3 Dec message is unanswered, deadline passed 11 Dec",
   "status": "overdue",
-  "elapsed_bd": 9,
+  "elapsed_bd": 10,
   "due": "2026-12-11"
  },
  {
   "kind": "my-action",
-  "thread_id": "1a279fdb8558191f",
-  "subject": "Fwd: Vencimentos - Rocket.Chat",
-  "who": "Gabriel Engel (forwarding Graystone/Morgan Stanley advisor)",
-  "ask": "Gabriel asks if the bank-account maturity renewal (indicative rates 1m-1y) is on your radar; embedded sender domain is msgraystone.com, verify before acting",
+  "thread_id": "1a27fdd2edab2fda",
+  "subject": "Linnovate INV4715 ($248,073) due 18 Dec",
+  "who": "Odeya Hubara (Linnovate)",
+  "ask": "Linnovate says year-end payment was agreed 18 Nov with Samuel; your conditional-flexibility offer needs written commitment by EOD 18 Dec",
+  "status": "due in 1 days",
+  "elapsed_bd": 0,
+  "due": "2026-12-18"
+ },
+ {
+  "kind": "my-action",
+  "thread_id": "1a2841e6a694cdb5",
+  "subject": "Alert: Sensitive Gmail rule updated",
+  "who": "Google Workspace Alerts (actor allan.monteiro@)",
+  "ask": "Admin changed a sensitive Gmail routing rule; check Alert Center",
   "status": "new",
   "elapsed_bd": 0
  },
@@ -25,16 +35,16 @@
   "who": "Nicole Hatcher / Arjun Jain (NEA)",
   "ask": "You replied 9 Dec; awaiting NEA feedback (cross-channel)",
   "status": "quiet - confirm",
-  "elapsed_bd": 5
+  "elapsed_bd": 6
  },
  {
   "kind": "waiting",
   "thread_id": "1a274a5209dc3266",
   "subject": "[URGENT] Sanitas overdue balance 60,174.50 EUR (INV4586 final reminder)",
   "who": "Sanitas (ybermejo@sanitas.es)",
-  "ask": "Final dunning sent 14 Dec from accounts.receivable@; awaiting payment or reply (collections 10 bd clock)",
-  "status": "due in 8 days",
-  "elapsed_bd": 2,
+  "ask": "Final dunning sent 14 Dec; awaiting payment or reply (collections 10 bd clock)",
+  "status": "due in 7 days",
+  "elapsed_bd": 3,
   "due": "2026-12-28"
  },
  {
@@ -42,9 +52,9 @@
   "thread_id": "1a260a372d2878ec",
   "subject": "Project Moon Landing - FY27 Budget for your review",
   "who": "Richard Yuan / deal team (D.A. Davidson)",
-  "ask": "Sent FY27 budget 10 Dec for their review; no response yet",
-  "status": "due in 1 days",
-  "elapsed_bd": 4,
+  "ask": "Sent FY27 budget 10 Dec; no response yet (call today 2PM ET)",
+  "status": "overdue",
+  "elapsed_bd": 5,
   "due": "2026-12-17"
  },
  {
@@ -53,8 +63,8 @@
   "subject": "Rocket.Chat Management Carve-Out Plan - Approved, Ready for Execution",
   "who": "Matt Eckert (Polsinelli)",
   "ask": "Asked Polsinelli to start execution tasks 10 Dec; no response yet",
-  "status": "due in 1 days",
-  "elapsed_bd": 4,
+  "status": "overdue",
+  "elapsed_bd": 5,
   "due": "2026-12-17"
  },
  {
@@ -199,7 +209,7 @@
  {
   "kind": "elsewhere",
   "subject": "Job approval requested: Operations Intern (reminder)",
-  "who": "Natália Villain (People)",
+  "who": "Nat\u00e1lia Villain (People)",
   "ask": "Approve opening the Operations Intern role",
   "status": "pending",
   "elapsed_bd": 0,
@@ -236,225 +246,126 @@
  {
   "kind": "elsewhere",
   "subject": "Zoho Sign: Order Forms - Partner (Amazic-Metrea to sales.ops; Carlos [EN]; Felipe [PT] IMA; Marcela reminder)",
-  "who": "Luis Zaleta / Carlos Mayorca / Felipe Guimarães / Marcela Lima",
+  "who": "Luis Zaleta / Carlos Mayorca / Felipe Guimar\u00e3es / Marcela Lima",
   "ask": "Several signature requests landed on sales.ops; confirm which are yours (Carlos's was recalled/completed, Felipe's IMA completed)",
   "status": "pending",
   "elapsed_bd": 0,
   "system": "Zoho Sign"
  },
  {
-  "kind": "archived",
-  "thread_id": "1a27ef63e1671d59",
-  "subject": "Zoho Sign request: [AMAZIC - METREA] Order Form - Partner",
+  "kind": "elsewhere",
+  "subject": "DocuSign: Damovo PMA Reseller Agreement execution version",
+  "who": "Dirk Schreier (Damovo)",
+  "ask": "Review and sign in DocuSign",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "DocuSign"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Zoho Sign: Order Form Q100784 (Pexip/FOI)",
   "who": "Luis Zaleta",
-  "ask": "Auto-archived notification: Zoho Sign request: [AMAZIC - METREA] Order Form - Partner",
-  "status": "archived",
-  "elapsed_bd": 0
+  "ask": "Review and sign",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Zoho Sign"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Zoho CRM: Concessions deal approval (Rafal Labeda)",
+  "who": "Zoho CRM",
+  "ask": "Approve deal",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Zoho CRM"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Insperity payroll ready for approval, pay date 21 Dec",
+  "who": "Insperity",
+  "ask": "Submit/approve payroll",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Insperity"
  },
  {
   "kind": "archived",
-  "thread_id": "1a27e3040565041c",
-  "subject": "Zoho Sign request: [EN] Order Form - Partner",
-  "who": "Carlos Mayorca",
-  "ask": "Auto-archived notification: Zoho Sign request: [EN] Order Form - Partner",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27e9a0c85a2097",
-  "subject": "Zoho Sign completed: [EN] Order Form - Partner",
-  "who": "Carlos Mayorca",
-  "ask": "Auto-archived notification: Zoho Sign completed: [EN] Order Form - Partner",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27ad4f7dd5e50b",
-  "subject": "Zoho Sign recalled: [EN] Order Form - Partner",
-  "who": "Carlos Mayorca",
-  "ask": "Auto-archived notification: Zoho Sign recalled: [EN] Order Form - Partner",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27a5dbc94b4f68",
-  "subject": "Zoho Sign request: [PT] Order Form - Partner - IMA",
-  "who": "Felipe Guimarães",
-  "ask": "Auto-archived notification: Zoho Sign request: [PT] Order Form - Partner - IMA",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27af0f031496ab",
-  "subject": "Zoho Sign completed: [PT] Order Form - Partner - IMA",
-  "who": "Felipe Guimarães",
-  "ask": "Auto-archived notification: Zoho Sign completed: [PT] Order Form - Partner - IMA",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27a11d1584bef4",
-  "subject": "Zoho Sign reminder: [EN] Order Form - Partner",
-  "who": "Marcela Lima",
-  "ask": "Auto-archived notification: Zoho Sign reminder: [EN] Order Form - Partner",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27b5b562a82fc7",
-  "subject": "Gemini notes: Quick Sync (15 Dec)",
-  "who": "Gemini",
-  "ask": "Auto-archived notification: Gemini notes: Quick Sync (15 Dec)",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27b10600ad3eca",
-  "subject": "Gemini notes: [Weekly] Rocket.Chat e Nova Gestão (15 Dec)",
-  "who": "Gemini",
-  "ask": "Auto-archived notification: Gemini notes: [Weekly] Rocket.Chat e Nova Gestão (15 Dec)",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27aec9b3756393",
-  "subject": "Gemini notes: OOB SKUs Price Review (15 Dec)",
-  "who": "Gemini",
-  "ask": "Auto-archived notification: Gemini notes: OOB SKUs Price Review (15 Dec)",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27a87df99ea11b",
-  "subject": "Gemini notes: Strategic Initiatives Meeting (15 Dec)",
-  "who": "Gemini",
-  "ask": "Auto-archived notification: Gemini notes: Strategic Initiatives Meeting (15 Dec)",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27a5106ba39bb1",
-  "subject": "Gemini notes: CEO Leadership Team (15 Dec)",
-  "who": "Gemini",
-  "ask": "Auto-archived notification: Gemini notes: CEO Leadership Team (15 Dec)",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27a02ab774f78d",
-  "subject": "Gemini notes: OKRs Checkpoint (15 Dec)",
-  "who": "Gemini",
-  "ask": "Auto-archived notification: Gemini notes: OKRs Checkpoint (15 Dec)",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a279f0aa6e85ca5",
-  "subject": "Gemini notes: [Ops Team] Daily Meeting (15 Dec)",
-  "who": "Gemini",
-  "ask": "Auto-archived notification: Gemini notes: [Ops Team] Daily Meeting (15 Dec)",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27ad201af2447f",
-  "subject": "Brex: Complimentary Brex Optimization Session thread",
-  "who": "Brex (Gabriel replied)",
-  "ask": "Auto-archived notification: Brex: Complimentary Brex Optimization Session thread",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27b048c601a46b",
-  "subject": "Claude/Anthropic account notification (content hidden by connector)",
+  "thread_id": "1a280c0830ba2bcc",
+  "subject": "Claude/Anthropic account notification (content hidden)",
   "who": "Anthropic",
-  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
+  "ask": "Auto-archived notification",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a27aae73c8f5acf",
-  "subject": "Claude/Anthropic account notification (content hidden by connector)",
+  "thread_id": "1a2808c6362be50c",
+  "subject": "Claude/Anthropic account notification (content hidden)",
   "who": "Anthropic",
-  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
+  "ask": "Auto-archived notification",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a27a832e6d4e7ac",
-  "subject": "Claude/Anthropic account notification (content hidden by connector)",
+  "thread_id": "1a2806047cea0ebc",
+  "subject": "Claude/Anthropic account notification (content hidden)",
   "who": "Anthropic",
-  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
+  "ask": "Auto-archived notification",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a27a3c7d919c111",
-  "subject": "Claude/Anthropic account notification (content hidden by connector)",
+  "thread_id": "1a27ffacf77aa7ad",
+  "subject": "Claude/Anthropic account notification (content hidden)",
   "who": "Anthropic",
-  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
+  "ask": "Auto-archived notification",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a2760a95d6352f6",
-  "subject": "Claude/Anthropic account notification (content hidden by connector)",
+  "thread_id": "1a27fa2eccbf2a72",
+  "subject": "Claude/Anthropic account notification (content hidden)",
   "who": "Anthropic",
-  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
+  "ask": "Auto-archived notification",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a275c4fb1d4975e",
-  "subject": "Claude/Anthropic account notification (content hidden by connector)",
+  "thread_id": "1a27f2ec4098781e",
+  "subject": "Claude/Anthropic account notification (content hidden)",
   "who": "Anthropic",
-  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
+  "ask": "Auto-archived notification",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a27573e9da4b71e",
-  "subject": "Claude/Anthropic account notification (content hidden by connector)",
-  "who": "Anthropic",
-  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
+  "thread_id": "1a27fe42aeacedbd",
+  "subject": "Zoho Sign: RC-OF-13551 Totalbet completed",
+  "who": "Luis Zaleta",
+  "ask": "Auto-archived notification",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a2756285b684f99",
-  "subject": "Claude/Anthropic account notification (content hidden by connector)",
-  "who": "Anthropic",
-  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
+  "thread_id": "1a27fe3c369d3a32",
+  "subject": "Zoho Sign: review RC-OF-13551 Totalbet",
+  "who": "Luis Zaleta",
+  "ask": "Auto-archived notification",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a274eebb1f38c0d",
-  "subject": "Claude/Anthropic account notification (content hidden by connector)",
-  "who": "Anthropic",
-  "ask": "Auto-archived notification: Claude/Anthropic account notification (content hidden by connector)",
+  "thread_id": "1a283fe76276a81f",
+  "subject": "Zoho Sign: sign Q100784 Order Form",
+  "who": "Luis Zaleta",
+  "ask": "Auto-archived notification",
   "status": "archived",
   "elapsed_bd": 0
  }
