@@ -1,0 +1,125 @@
+{
+  "id": "2026-12-18",
+  "kind": "daily",
+  "generated_at": "2026-12-18T21:20:00Z",
+  "label": "Fri 18 Dec",
+  "tab": "18 Dec",
+  "window_text": "Unread as of 4:00 pm ET",
+  "counts": {
+    "needs": 0,
+    "read": 3,
+    "rooms_triaged": 18,
+    "marked_read": 18,
+    "held": 0
+  },
+  "needs": [],
+  "read": [
+    {
+      "room": "Out of Band Comms SKU",
+      "rid": "69b96808bcc93d40547fe63c",
+      "who": "Gabriel Casals",
+      "summary": "OOB status: SKUs/positioning doc and pricing model written, order wording ready, Legal drafting contract language (LR-1145). Next: ICP qualification session, ops simulation of OOB scenarios (requested by you), set OOB SKUs in CRM.",
+      "why": "Pricing and contract exposure for out-of-band; includes a follow-up you requested.",
+      "link": "https://open.rocket.chat/group/JQvL9wG8sxfGmnsAC?msg=qowyEbptAWkuYFb7v",
+      "important": false
+    },
+    {
+      "room": "2027 R&D Offsite Participants",
+      "rid": "6b2554f1bc32b79640f436d6",
+      "who": "Rodrigo Nascimento",
+      "summary": "Answering your headcount question, proposed a reduced-group list of about 13+ (leaders, direct team, area leaders). Milton Rucks agrees with doing the summit with the reduced group.",
+      "why": "Offsite headcount and cost sizing; your question in the thread was answered.",
+      "link": "https://open.rocket.chat/group/C2BZnrBAb67vX7uRu?msg=FyDj2B3cxRdcr6x6Q",
+      "important": false
+    },
+    {
+      "room": "Transactional Renewals - Partners",
+      "rid": "6aa174983b679fe065f8259c",
+      "who": "Daniel Hauser Rosenberg",
+      "summary": "Académie de Rennes expires 1 Feb 2027, the only partner renewal with a close date now; partner changes from Orange NV/Fabulor to support taking over. Daniel asks Luis Zaleta whether to start the renewal now; the rest start the first week of January.",
+      "why": "Renewal and partner-change risk; no ask of you.",
+      "link": "https://open.rocket.chat/group/5pv652JXqzX3kLtbc?msg=6KQ3NACoudCzvttoY",
+      "important": false
+    }
+  ],
+  "skim": [
+    {
+      "room": "rocketchat-sales-alerts",
+      "gist": "22 lead-converted alerts (mostly Starter Sales, a few EMEA Enterprise/Community).",
+      "link": "https://open.rocket.chat/group/rocketchat-sales-alerts?msg=qmsQRjG6bpAvNEweY"
+    },
+    {
+      "room": "Rocket.Chat - RevOps & Biz Sys",
+      "gist": "Amanda asks whether AI can read Order Forms attached to CRM deals (ZohoSign workflow idea); mass-update scheduling in Portuguese threads.",
+      "link": "https://open.rocket.chat/group/rocket-chat-revops-and-biz-sys?msg=K2iBRDomeqmRMGHgB"
+    },
+    {
+      "room": "rocketchat-sales",
+      "gist": "Gabriel Casals FYI on Post-Quantum Cryptography reference, FAQ and marketing material.",
+      "link": "https://open.rocket.chat/group/rocketchat-sales?msg=b2wj6ZpJkRafespYm"
+    },
+    {
+      "room": "EMEA Sales Team",
+      "gist": "New OOB webinar hot lead handed to Ralf Labeda.",
+      "link": "https://open.rocket.chat/channel/emea-sales-team?msg=QWr93LvyW4pFn57RL"
+    },
+    {
+      "room": "rocketchat-website",
+      "gist": "Kevin Aleman reports navbar flicker on close and a chopped animation on mobile.",
+      "link": "https://open.rocket.chat/channel/rocketchat-website?msg=YjRSnYYJTPJXcciCE"
+    },
+    {
+      "room": "rocketchat-q-and-a",
+      "gist": "Koko daily check-in prompt only.",
+      "link": "https://open.rocket.chat/channel/rocketchat-q-and-a?msg=nG8TRxhE2eX3gKBda"
+    }
+  ],
+  "quiet": [
+    {
+      "room": "cloud-sre-support",
+      "count": 1
+    },
+    {
+      "room": "amplify-linkedIn",
+      "count": 1
+    },
+    {
+      "room": "Rocket.Chat Core Team",
+      "count": 2
+    },
+    {
+      "room": "random",
+      "count": 1
+    },
+    {
+      "room": "good-vibes",
+      "count": 1
+    },
+    {
+      "room": "rocketchat-thanks",
+      "count": 1
+    },
+    {
+      "room": "rocketchat-dev",
+      "count": 1
+    },
+    {
+      "room": "Koko (DM)",
+      "count": 1
+    },
+    {
+      "room": "amw-email-triage",
+      "count": 1
+    }
+  ],
+  "quiet_note": "Nothing triggered. (cloud-sre-support had one 'Exceptional: Add-on Provisioning on Starter Workspace' post with no body.)",
+  "watchlist": [
+    "Out of Band SKUs status",
+    "Académie de Rennes partner renewal"
+  ],
+  "integrity": "18 unread -> 18 marked read, 0 held; the re-check matched. Earlier held items (payments approval, Bruno DM) were answered by you. No failures.",
+  "dm": {
+    "rid": "6b04a6111b0e8554851a02c0",
+    "parent_id": "pYgHY7gRhCgbab2Rx"
+  }
+}
