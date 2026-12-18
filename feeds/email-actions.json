@@ -1,372 +1,286 @@
 [
- {
-  "kind": "my-action",
-  "thread_id": "1a23333f3b1142f2",
-  "subject": "Rocket.Chat - FY 2027 Board Meeting Dates (#032-#035)",
-  "who": "Antoine Cola\u00e7o (Valor)",
-  "ask": "Antoine can't do NY 13 May, can do 12 Aug in SP; his 3 Dec message is unanswered, deadline passed 11 Dec",
-  "status": "overdue",
-  "elapsed_bd": 10,
-  "due": "2026-12-11"
- },
- {
-  "kind": "my-action",
-  "thread_id": "1a27fdd2edab2fda",
-  "subject": "Linnovate INV4715 ($248,073) due 18 Dec",
-  "who": "Odeya Hubara (Linnovate)",
-  "ask": "Linnovate says year-end payment was agreed 18 Nov with Samuel; your conditional-flexibility offer needs written commitment by EOD 18 Dec",
-  "status": "due in 1 days",
-  "elapsed_bd": 0,
-  "due": "2026-12-18"
- },
- {
-  "kind": "my-action",
-  "thread_id": "1a2841e6a694cdb5",
-  "subject": "Alert: Sensitive Gmail rule updated",
-  "who": "Google Workspace Alerts (actor allan.monteiro@)",
-  "ask": "Admin changed a sensitive Gmail routing rule; check Alert Center",
-  "status": "new",
-  "elapsed_bd": 0
- },
- {
-  "kind": "waiting",
-  "thread_id": "19ffc6efab801fa2",
-  "subject": "NEA management carve-out",
-  "who": "Nicole Hatcher / Arjun Jain (NEA)",
-  "ask": "You replied 9 Dec; awaiting NEA feedback (cross-channel)",
-  "status": "quiet - confirm",
-  "elapsed_bd": 6
- },
- {
-  "kind": "waiting",
-  "thread_id": "1a274a5209dc3266",
-  "subject": "[URGENT] Sanitas overdue balance 60,174.50 EUR (INV4586 final reminder)",
-  "who": "Sanitas (ybermejo@sanitas.es)",
-  "ask": "Final dunning sent 14 Dec; awaiting payment or reply (collections 10 bd clock)",
-  "status": "due in 7 days",
-  "elapsed_bd": 3,
-  "due": "2026-12-28"
- },
- {
-  "kind": "waiting",
-  "thread_id": "1a260a372d2878ec",
-  "subject": "Project Moon Landing - FY27 Budget for your review",
-  "who": "Richard Yuan / deal team (D.A. Davidson)",
-  "ask": "Sent FY27 budget 10 Dec; no response yet (call today 2PM ET)",
-  "status": "overdue",
-  "elapsed_bd": 5,
-  "due": "2026-12-17"
- },
- {
-  "kind": "waiting",
-  "thread_id": "1a260678e9588f62",
-  "subject": "Rocket.Chat Management Carve-Out Plan - Approved, Ready for Execution",
-  "who": "Matt Eckert (Polsinelli)",
-  "ask": "Asked Polsinelli to start execution tasks 10 Dec; no response yet",
-  "status": "overdue",
-  "elapsed_bd": 5,
-  "due": "2026-12-17"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Asten: Drummond Tax Planning engagement letter envelope shows COMPLETED 10 Dec (Mayra said HOLD, do not sign)",
-  "who": "Drummond Advisors / Mayra Lima",
-  "ask": "Confirm whether it was signed intentionally",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Asten Assinatura"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Brex: new payment to approve (10 Dec)",
-  "who": "Brex",
-  "ask": "Approve payment in Brex",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Brex"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Google Cloud cost anomaly (API Integrations) + spend cap lifted",
-  "who": "Google Cloud",
-  "ask": "Review anomaly and cap change",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Google Cloud"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Approve Insperity power of attorney in FAMLI portal (Alan reported completing it 1 Dec)",
-  "who": "Insperity / MD FAMLI",
-  "ask": "Verify the pending POA is cleared",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "MD FAMLI portal",
-  "due": "2026-12-09"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Insperity 2027 renewal paperwork (#6255000)",
-  "who": "Insperity",
-  "ask": "Fernanda (People) found no reason to change and is waiting for your OK to sign the renewal",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Insperity"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Insperity nondiscrimination testing questionnaire",
-  "who": "Insperity",
-  "ask": "Submit questionnaire",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Insperity"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Brex: payment to approve",
-  "who": "Brex",
-  "ask": "Approve pending payment in Brex",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Brex"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Valor Capital quarterly data request (Sep 2026)",
-  "who": "Ipreo / IHS Markit",
-  "ask": "Submit quarterly data (reminder received 3 Dec)",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Ipreo"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Google Cloud Essential Contacts review",
-  "who": "Google Cloud",
-  "ask": "Review and update contacts",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Google Cloud console",
-  "due": "2026-12-09"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Deel: replace API tokens",
-  "who": "Deel",
-  "ask": "Replace API tokens",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Deel",
-  "due": "2027-01-04"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Drummond Tax Planning + Transfer Pricing engagement letter (Asten) - HOLD, do not sign",
-  "who": "Mayra Lima (Legal) / Drummond Advisors",
-  "ask": "Mayra asked 9 Dec not to sign: quote being revised to drop transfer pricing; she is following up with Drummond",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Asten Assinatura"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Deel: 1 item failed to sync to NetSuite",
-  "who": "Deel",
-  "ask": "Review the NetSuite sync error",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Deel"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Insperity Health Care FSA open enrollment ends 31 Dec",
-  "who": "Insperity Benefits",
-  "ask": "Enroll if wanted",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Insperity",
-  "due": "2026-12-31"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Zoho CRM: Concession POC deal submitted for approval (Rafal Labeda, Concessions Approval, 0/2)",
-  "who": "Zoho CRM",
-  "ask": "Approve or reject the concession",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Zoho CRM"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Damovo PMA Reseller agreement: Damovo asks about payment terms (60d under Pexip agreement); signature still to come",
-  "who": "Damovo (Lasse Peters) / Mayra Lima",
-  "ask": "Mayra is handling the terms question; Alan signs once Damovo's envelope arrives",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Damovo signature platform"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Job approval requested: Operations Intern (reminder)",
-  "who": "Nat\u00e1lia Villain (People)",
-  "ask": "Approve opening the Operations Intern role",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Recruiting platform"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Zoho CRM: IDF - IT 100 (ex Bynet) 3 years, CBO/COO discount approval 1/2",
-  "who": "Zoho CRM",
-  "ask": "Approve deal discount (submitted 14 Dec)",
-  "status": "pending",
-  "elapsed_bd": 1,
-  "system": "Zoho CRM"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Insperity payroll reminder: submit by Thu 17 Dec 3PM ET",
-  "who": "Insperity",
-  "ask": "Submit/approve payroll in Insperity portal",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Insperity",
-  "due": "2026-12-17"
- },
- {
-  "kind": "elsewhere",
-  "subject": "TeamGuide Complete Check-In 2026: peer selection stage started",
-  "who": "TeamGuide",
-  "ask": "Select peers in TeamGuide",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "TeamGuide"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Zoho Sign: Order Forms - Partner (Amazic-Metrea to sales.ops; Carlos [EN]; Felipe [PT] IMA; Marcela reminder)",
-  "who": "Luis Zaleta / Carlos Mayorca / Felipe Guimar\u00e3es / Marcela Lima",
-  "ask": "Several signature requests landed on sales.ops; confirm which are yours (Carlos's was recalled/completed, Felipe's IMA completed)",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Zoho Sign"
- },
- {
-  "kind": "elsewhere",
-  "subject": "DocuSign: Damovo PMA Reseller Agreement execution version",
-  "who": "Dirk Schreier (Damovo)",
-  "ask": "Review and sign in DocuSign",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "DocuSign"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Zoho Sign: Order Form Q100784 (Pexip/FOI)",
-  "who": "Luis Zaleta",
-  "ask": "Review and sign",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Zoho Sign"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Zoho CRM: Concessions deal approval (Rafal Labeda)",
-  "who": "Zoho CRM",
-  "ask": "Approve deal",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Zoho CRM"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Insperity payroll ready for approval, pay date 21 Dec",
-  "who": "Insperity",
-  "ask": "Submit/approve payroll",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Insperity"
- },
- {
-  "kind": "archived",
-  "thread_id": "1a280c0830ba2bcc",
-  "subject": "Claude/Anthropic account notification (content hidden)",
-  "who": "Anthropic",
-  "ask": "Auto-archived notification",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a2808c6362be50c",
-  "subject": "Claude/Anthropic account notification (content hidden)",
-  "who": "Anthropic",
-  "ask": "Auto-archived notification",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a2806047cea0ebc",
-  "subject": "Claude/Anthropic account notification (content hidden)",
-  "who": "Anthropic",
-  "ask": "Auto-archived notification",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27ffacf77aa7ad",
-  "subject": "Claude/Anthropic account notification (content hidden)",
-  "who": "Anthropic",
-  "ask": "Auto-archived notification",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27fa2eccbf2a72",
-  "subject": "Claude/Anthropic account notification (content hidden)",
-  "who": "Anthropic",
-  "ask": "Auto-archived notification",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27f2ec4098781e",
-  "subject": "Claude/Anthropic account notification (content hidden)",
-  "who": "Anthropic",
-  "ask": "Auto-archived notification",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27fe42aeacedbd",
-  "subject": "Zoho Sign: RC-OF-13551 Totalbet completed",
-  "who": "Luis Zaleta",
-  "ask": "Auto-archived notification",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a27fe3c369d3a32",
-  "subject": "Zoho Sign: review RC-OF-13551 Totalbet",
-  "who": "Luis Zaleta",
-  "ask": "Auto-archived notification",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a283fe76276a81f",
-  "subject": "Zoho Sign: sign Q100784 Order Form",
-  "who": "Luis Zaleta",
-  "ask": "Auto-archived notification",
-  "status": "archived",
-  "elapsed_bd": 0
- }
+  {
+    "kind": "my-action",
+    "thread_id": "1a23333f3b1142f2",
+    "subject": "Rocket.Chat - FY 2027 Board Meeting Dates (#032-#035)",
+    "who": "Antoine Colaço (Valor)",
+    "ask": "Antoine can't do NY 13 May, can do 12 Aug in SP; his 3 Dec message is unanswered, deadline passed 11 Dec",
+    "status": "overdue",
+    "elapsed_bd": 11,
+    "due": "2026-12-11"
+  },
+  {
+    "kind": "my-action",
+    "thread_id": "1a28924b36965551",
+    "subject": "Lembrete: Vencimento INV70012422 (USD 2,400)",
+    "who": "David Smith (Drummond Advisors)",
+    "ask": "Reminder that Tax Planning Starter invoice USD 2,400 is due; payment needed",
+    "status": "new",
+    "elapsed_bd": 0
+  },
+  {
+    "kind": "my-action",
+    "thread_id": "1a2841e6a694cdb5",
+    "subject": "Alert: Sensitive Gmail rule updated",
+    "who": "Google Workspace Alerts (actor allan.monteiro@)",
+    "ask": "Admin changed a sensitive Gmail routing rule; check Alert Center",
+    "status": "new",
+    "elapsed_bd": 1
+  },
+  {
+    "kind": "waiting",
+    "thread_id": "19ffc6efab801fa2",
+    "subject": "NEA management carve-out",
+    "who": "Nicole Hatcher / Arjun Jain (NEA)",
+    "ask": "You replied 9 Dec; awaiting NEA feedback (cross-channel)",
+    "status": "quiet - confirm",
+    "elapsed_bd": 7
+  },
+  {
+    "kind": "waiting",
+    "thread_id": "1a274a5209dc3266",
+    "subject": "[URGENT] Sanitas overdue balance 60,174.50 EUR (INV4586 final reminder)",
+    "who": "Sanitas (ybermejo@sanitas.es)",
+    "ask": "AR final reminder sent 14 Dec; no reply yet (collections clock 10 bd)",
+    "status": "due in 6 days",
+    "elapsed_bd": 4
+  },
+  {
+    "kind": "waiting",
+    "thread_id": "1a260a372d2878ec",
+    "subject": "Project Moon Landing - FY27 Budget for your review",
+    "who": "D.A. Davidson (Richard Yuan)",
+    "ask": "Your 10 Dec budget message awaits D.A. Davidson response",
+    "status": "overdue",
+    "elapsed_bd": 6
+  },
+  {
+    "kind": "waiting",
+    "thread_id": "1a260678e9588f62",
+    "subject": "Rocket.Chat Management Carve-Out Plan - Approved, Ready for Execution",
+    "who": "Polsinelli (Matt Eckert)",
+    "ask": "Your 10 Dec execution message; Matt said 'Will do' in a side thread",
+    "status": "overdue",
+    "elapsed_bd": 6
+  },
+  {
+    "kind": "waiting",
+    "thread_id": "1a260ed021c5bc44",
+    "subject": "Re: Management Carve-Out Plan - Approved, Ready for Execution (timeline check-in)",
+    "who": "Polsinelli (Matt Eckert)",
+    "ask": "You asked 16 Dec for a timeline on drafting/executing the agreement",
+    "status": "due in 3 days",
+    "elapsed_bd": 2
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Asten: Drummond Tax Planning engagement letter envelope shows COMPLETED 10 Dec (Mayra said HOLD, do not sign)",
+    "who": "Drummond Advisors / Mayra Lima",
+    "ask": "Confirm whether it was signed intentionally",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Asten Assinatura"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Brex: new payment to approve (10 Dec)",
+    "who": "Brex",
+    "ask": "Approve payment in Brex",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Brex"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Google Cloud cost anomaly (API Integrations) + spend cap lifted",
+    "who": "Google Cloud",
+    "ask": "Review anomaly and cap change",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Google Cloud"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Approve Insperity power of attorney in FAMLI portal (Alan reported completing it 1 Dec)",
+    "who": "Insperity / MD FAMLI",
+    "ask": "Verify the pending POA is cleared",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "MD FAMLI portal",
+    "due": "2026-12-09"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Insperity 2027 renewal paperwork (#6255000)",
+    "who": "Insperity",
+    "ask": "Fernanda (People) found no reason to change and is waiting for your OK to sign the renewal",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Insperity"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Insperity nondiscrimination testing questionnaire",
+    "who": "Insperity",
+    "ask": "Submit questionnaire",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Insperity"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Brex: payment to approve",
+    "who": "Brex",
+    "ask": "Approve pending payment in Brex",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Brex"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Valor Capital quarterly data request (Sep 2026)",
+    "who": "Ipreo / IHS Markit",
+    "ask": "Submit quarterly data (reminder received 3 Dec)",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Ipreo"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Google Cloud Essential Contacts review",
+    "who": "Google Cloud",
+    "ask": "Review and update contacts",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Google Cloud console",
+    "due": "2026-12-09"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Deel: replace API tokens",
+    "who": "Deel",
+    "ask": "Replace API tokens",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Deel",
+    "due": "2027-01-04"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Drummond Tax Planning + Transfer Pricing engagement letter (Asten) - HOLD, do not sign",
+    "who": "Mayra Lima (Legal) / Drummond Advisors",
+    "ask": "Mayra asked 9 Dec not to sign: quote being revised to drop transfer pricing; she is following up with Drummond",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Asten Assinatura"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Deel: 1 item failed to sync to NetSuite",
+    "who": "Deel",
+    "ask": "Review the NetSuite sync error",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Deel"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Insperity Health Care FSA open enrollment ends 31 Dec",
+    "who": "Insperity Benefits",
+    "ask": "Enroll if wanted",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Insperity",
+    "due": "2026-12-31"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Zoho CRM: Concession POC deal submitted for approval (Rafal Labeda, Concessions Approval, 0/2)",
+    "who": "Zoho CRM",
+    "ask": "Approve or reject the concession",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Zoho CRM"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Damovo PMA Reseller agreement: Damovo asks about payment terms (60d under Pexip agreement); DocuSign completed 17 Dec",
+    "who": "Damovo (Lasse Peters) / Mayra Lima",
+    "ask": "Mayra is handling the terms question; Alan signs once Damovo's envelope arrives",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Damovo signature platform"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Job approval requested: Operations Intern (reminder)",
+    "who": "Natália Villain (People)",
+    "ask": "Approve opening the Operations Intern role",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Recruiting platform"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Zoho CRM: IDF - IT 100 (ex Bynet) 3 years, CBO/COO discount approval 1/2",
+    "who": "Zoho CRM",
+    "ask": "Approve deal discount (submitted 14 Dec)",
+    "status": "pending",
+    "elapsed_bd": 1,
+    "system": "Zoho CRM"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "TeamGuide Complete Check-In 2026: peer selection stage started",
+    "who": "TeamGuide",
+    "ask": "Select peers in TeamGuide",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "TeamGuide"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Zoho Sign: Order Forms - Partner (Amazic-Metrea to sales.ops; Carlos [EN]; Felipe [PT] IMA; Marcela reminder)",
+    "who": "Luis Zaleta / Carlos Mayorca / Felipe Guimarães / Marcela Lima",
+    "ask": "Several signature requests landed on sales.ops; confirm which are yours (Carlos's was recalled/completed, Felipe's IMA completed)",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Zoho Sign"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Zoho CRM: Concessions deal approval (Rafal Labeda)",
+    "who": "Zoho CRM",
+    "ask": "Approve deal",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Zoho CRM"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Insperity payroll ready for approval, pay date 21 Dec",
+    "who": "Insperity",
+    "ask": "Submit/approve payroll",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Insperity"
+  },
+  {
+    "kind": "elsewhere",
+    "subject": "Zoho CRM: MP-RO [CitEng] Omnichannel deal discount approval (Felipe Guimarães)",
+    "who": "Felipe Carvalho Guimarães",
+    "ask": "Approve CBO/COO discount request, stage 0/1",
+    "status": "pending",
+    "elapsed_bd": 0,
+    "system": "Zoho CRM"
+  },
+  {
+    "kind": "archived",
+    "thread_id": "1a284bd252478ae6",
+    "subject": "Claude/Anthropic account notification (content hidden)",
+    "who": "Anthropic",
+    "ask": "Automated account email; withheld by connector, archived by ID",
+    "status": "archived",
+    "elapsed_bd": 0
+  }
 ]
