@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-21",
+  "kind": "daily",
+  "generated_at": "2026-12-21T21:08:29Z",
+  "label": "Mon 21 Dec",
+  "tab": "21 Dec",
+  "window_text": "Unread as of 4:00 pm ET",
+  "counts": {
+    "needs": 0,
+    "read": 0,
+    "rooms_triaged": 11,
+    "marked_read": 11,
+    "held": 0
+  },
+  "needs": [],
+  "read": [],
+  "skim": [
+    {
+      "room": "CSM&CX-Operations",
+      "gist": "Q1 2027 renewal review CSM follow-ups posted (SAAB, Leidos Scott Data Center, Lumen, EVIG at-risk, Hetzner $36k); you were tagged FYI only.",
+      "link": "https://open.rocket.chat/group/csm-and-cx-operations?msg=nRo3uh8gLrTEkdhiD"
+    },
+    {
+      "room": "rocketchat-dev",
+      "gist": "Nazareno reports cloud@rocket.chat emailing every 30 min since Dec 18; plus daily appsqa workspace-update bot posts.",
+      "link": "https://open.rocket.chat/channel/rocketchat-dev"
+    },
+    {
+      "room": "[Ops Team] Sprint Planning & Review",
+      "gist": "Sprint 26 (Dec 21 – Jan 1) planning posted with main projects.",
+      "link": "https://open.rocket.chat/group/66e82cb06e5d28b96f1176cf"
+    },
+    {
+      "room": "[RevOps] Pipeline Reports - EMEA-APAC",
+      "gist": "Weekly regional report for week of Dec 14–18 posted by revops.bot.",
+      "link": "https://open.rocket.chat/group/6a67bbc7afb371486f901b82"
+    },
+    {
+      "room": "EMEA Sales Team",
+      "gist": "Bruno announced EMEA Team Meeting Dec 21.",
+      "link": "https://open.rocket.chat/channel/vjmkPMtfA7XWvXDNS"
+    },
+    {
+      "room": "rocketchat-q-and-a",
+      "gist": "Koko bot check-in and question posts only.",
+      "link": "https://open.rocket.chat/channel/3rjyfdASbbaZmuby8"
+    }
+  ],
+  "quiet": [
+    {
+      "room": "rocketchat-sales-alerts",
+      "count": 30
+    },
+    {
+      "room": "cloud-sre-support",
+      "count": 3
+    },
+    {
+      "room": "[RevOps] Pipeline Reports - NORAM",
+      "count": 2
+    },
+    {
+      "room": "Koko",
+      "count": 2
+    },
+    {
+      "room": "random",
+      "count": 1
+    }
+  ],
+  "quiet_note": "Nothing triggered.",
+  "watchlist": [],
+  "integrity": "11 unread -> 11 marked read, 0 held; the re-check matched. No failures. No posts to review: nothing needed you and nothing was worth reading, so the briefing thread and push were skipped. Page: not published from cloud (nothing new to show; the local conductor republishes it). Note: this run followed rc-triage/PROMPT.md; the run message also mentioned tier commands, stars and rc-starred.json, which PROMPT.md does not define, so those were not done."
+}
