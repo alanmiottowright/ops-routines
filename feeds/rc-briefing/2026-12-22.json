@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-22",
+  "kind": "daily",
+  "generated_at": "2026-12-22T21:15:00Z",
+  "label": "Tue 22 Dec",
+  "tab": "22 Dec",
+  "window_text": "Unread as of 4:00 pm ET",
+  "counts": {
+    "needs": 0,
+    "read": 2,
+    "rooms_triaged": 6,
+    "marked_read": 6,
+    "held": 0
+  },
+  "needs": [],
+  "read": [
+    {
+      "room": "important",
+      "rid": "QG6WKaB3YZKzv2ykN",
+      "who": "Julio Araujo",
+      "summary": "Security follow-up: admins being removed and over-broad roles restricted; any user with app read access can read stored AWS/GitHub credentials and pivot.",
+      "why": "Active security exposure and least-privilege cleanup across Open.",
+      "link": "https://open.rocket.chat/channel/important?msg=6YuJyPAZN7ZHTKp3K",
+      "important": true
+    },
+    {
+      "room": "rocketchat-sales-ops",
+      "rid": "Tnz6huWGGDhwqPA3N",
+      "who": "Mayra Lima",
+      "summary": "Tactical ID NDA: redline bars their confidential info leaving the US without written consent; Legal took it and will reply tomorrow. Sales says US-only is manageable; demo is 6 Jan.",
+      "why": "Legal/contract exposure, you were tagged but Mayra owns it.",
+      "link": "https://open.rocket.chat/group/Tnz6huWGGDhwqPA3N?msg=GzwxfGAgdJYi2dRKb",
+      "important": false
+    }
+  ],
+  "skim": [
+    {
+      "room": "rocketchat-dev",
+      "gist": "Titlebar for discussions not reactive after rename; duplicate link previews after edit; daily appsqa update bot.",
+      "link": "https://open.rocket.chat/channel/rocketchat-dev"
+    },
+    {
+      "room": "BBTS Internal",
+      "gist": "BBTS 8.7.4 rollout triggered and under way.",
+      "link": "https://open.rocket.chat/group/65a56a919a64d730c0540f1a?msg=Och5eZdohq93rBbzJ"
+    }
+  ],
+  "quiet": [
+    {
+      "room": "rocketchat-sales-alerts",
+      "count": 26
+    },
+    {
+      "room": "rocketchat-thanks",
+      "count": 1
+    }
+  ],
+  "quiet_note": "Nothing triggered.",
+  "watchlist": [
+    "Tactical ID NDA US-only clause",
+    "Admin/permission hardening"
+  ],
+  "integrity": "6 unread → 6 marked read, 0 held; the re-check matched. No failures. Note: PROMPT.md has no Part A0/stars, so none run. page: not published from cloud (the local conductor republishes it)",
+  "dm": {
+    "rid": "6b04a6111b0e8554851a02c0",
+    "parent_id": "t9iGpxvwoF7aeEkDr"
+  }
+}
