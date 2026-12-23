@@ -6,7 +6,7 @@
   "who": "Antoine Cola\u00e7o (Valor)",
   "ask": "Antoine can't do NY 13 May, can do 12 Aug in SP; his 3 Dec message unanswered, deadline passed 11 Dec",
   "status": "overdue",
-  "elapsed_bd": 12,
+  "elapsed_bd": 14,
   "due": "2026-12-11"
  },
  {
@@ -16,7 +16,7 @@
   "who": "David Smith (Drummond Advisors)",
   "ask": "Reminder that Tax Planning Starter invoice USD 2,400 is due; payment needed",
   "status": "new",
-  "elapsed_bd": 1
+  "elapsed_bd": 2
  },
  {
   "kind": "my-action",
@@ -25,7 +25,7 @@
   "who": "Google Workspace Alerts (actor allan.monteiro@)",
   "ask": "Admin changed a sensitive Gmail routing rule; check Alert Center",
   "status": "new",
-  "elapsed_bd": 2
+  "elapsed_bd": 3
  },
  {
   "kind": "waiting",
@@ -33,8 +33,8 @@
   "subject": "[URGENT] Curso s.r.o. overdue balance $3,570 (INV4620 final reminder)",
   "who": "Curso s.r.o. (blahobyty.cz)",
   "ask": "AR final reminder sent 21 Dec; no reply yet (collections clock 10 bd)",
-  "status": "due in 10 days",
-  "elapsed_bd": 0
+  "status": "due in 8 days",
+  "elapsed_bd": 2
  },
  {
   "kind": "waiting",
@@ -42,8 +42,8 @@
   "subject": "[URGENT] Sanitas overdue balance 60,174.50 EUR (INV4586)",
   "who": "Sanitas (sanitas.es)",
   "ask": "AR final reminder sent 14 Dec; no reply yet (collections clock 10 bd)",
-  "status": "due in 5 days",
-  "elapsed_bd": 5
+  "status": "due in 3 days",
+  "elapsed_bd": 7
  },
  {
   "kind": "waiting",
@@ -52,7 +52,7 @@
   "who": "D.A. Davidson (Richard Yuan)",
   "ask": "Your 10 Dec budget message awaits D.A. Davidson response",
   "status": "overdue",
-  "elapsed_bd": 7
+  "elapsed_bd": 9
  },
  {
   "kind": "waiting",
@@ -61,7 +61,27 @@
   "who": "Polsinelli (Matt Eckert)",
   "ask": "Your 10 Dec execution message; Matt now corresponding with Gabriel in side thread",
   "status": "overdue",
-  "elapsed_bd": 7
+  "elapsed_bd": 9
+ },
+ {
+  "kind": "waiting",
+  "thread_id": "1a0d3f4db806c2b1",
+  "subject": "Notice of Non-Renewal - Assist Digital (INV4051 2nd installment EUR 30,000)",
+  "who": "Assist Digital (Claudio Sanchirico)",
+  "ask": "cfo@ 21 Dec asked for payment status by 22 Dec; installment due 15 Dec still unpaid",
+  "status": "overdue",
+  "elapsed_bd": 2,
+  "due": "2026-12-22"
+ },
+ {
+  "kind": "waiting",
+  "thread_id": "1a22d9ba7f77a3c6",
+  "subject": "Account Reconciliation | Outstanding 2025 Invoice (INV4716 EUR 6,624)",
+  "who": "OrderLemon (Diederick Splinter)",
+  "ask": "cfo@ 16 Dec asked for payment plan or payment by 3 Jan 2027",
+  "status": "due in 7 days",
+  "elapsed_bd": 5,
+  "due": "2027-01-03"
  },
  {
   "kind": "waiting",
@@ -70,7 +90,7 @@
   "who": "NEA (Nicole Hatcher / Arjun Jain)",
   "ask": "You replied 9 Dec; awaiting NEA feedback (cross-channel)",
   "status": "quiet - confirm",
-  "elapsed_bd": 8
+  "elapsed_bd": 10
  },
  {
   "kind": "elsewhere",
@@ -294,7 +314,7 @@
  },
  {
   "kind": "elsewhere",
-  "subject": "Deel: items not synced with NetSuite (x2)",
+  "subject": "Deel: 68 items not synced with NetSuite (x3 alerts)",
   "who": "Deel",
   "ask": "Review NetSuite sync failures",
   "status": "pending",
@@ -312,55 +332,19 @@
  },
  {
   "kind": "archived",
-  "thread_id": "1a28be0d099e2a6c",
-  "subject": "Anthropic automated account email",
-  "who": "anthropic.com",
-  "ask": "Automated account email (sign-in/notification)",
+  "thread_id": "1a2a0130fb62c790",
+  "subject": "Claude / Anthropic automated account email (1 of 2)",
+  "who": "Anthropic",
+  "ask": "Automated account email, content not readable by connector",
   "status": "archived",
   "elapsed_bd": 0
  },
  {
   "kind": "archived",
-  "thread_id": "1a28ac8b2119ffa6",
-  "subject": "Anthropic automated account email",
-  "who": "anthropic.com",
-  "ask": "Automated account email (sign-in/notification)",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a28aa583d103201",
-  "subject": "Anthropic automated account email",
-  "who": "anthropic.com",
-  "ask": "Automated account email (sign-in/notification)",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a28a8b9cec3d541",
-  "subject": "Anthropic automated account email",
-  "who": "anthropic.com",
-  "ask": "Automated account email (sign-in/notification)",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a289e0748aa824b",
-  "subject": "Anthropic automated account email",
-  "who": "anthropic.com",
-  "ask": "Automated account email (sign-in/notification)",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a28972bc5463ef3",
-  "subject": "Anthropic automated account email",
-  "who": "anthropic.com",
-  "ask": "Automated account email (sign-in/notification)",
+  "thread_id": "1a29fab2d83b2b8d",
+  "subject": "Claude / Anthropic automated account email (2 of 2)",
+  "who": "Anthropic",
+  "ask": "Automated account email, content not readable by connector",
   "status": "archived",
   "elapsed_bd": 0
  }
