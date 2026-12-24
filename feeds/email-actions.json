@@ -1,49 +1,40 @@
 [
  {
   "kind": "my-action",
-  "thread_id": "1a23333f3b1142f2",
-  "subject": "Rocket.Chat - FY 2027 Board Meeting Dates (#032-#035)",
-  "who": "Antoine Cola\u00e7o (Valor)",
-  "ask": "Antoine can't do NY 13 May, can do 12 Aug in SP; his 3 Dec message unanswered, deadline passed 11 Dec",
+  "thread_id": "1a2a499d57a64580",
+  "subject": "CONFIDENTIAL: Agreement for your review",
+  "who": "Insperity (Renee Adams covering Tracy Giuffreda)",
+  "ask": "Insperity-prepared Separation and Release Agreement for Faria Masood attached for your review",
+  "status": "new",
+  "elapsed_bd": 1
+ },
+ {
+  "kind": "my-action",
+  "thread_id": "1a29f7e581b0a7d4",
+  "subject": "Compilation Q2 June / Q3 September 2026 - Signed",
+  "who": "Willians Mauricio (Drummond Advisors)",
+  "ask": "Draft Q2/Q3 compilations sent to Guilherme and you; Willians on leave until 4 Jan",
+  "status": "new",
+  "elapsed_bd": 2
+ },
+ {
+  "kind": "my-action",
+  "thread_id": "1a13bc9373b9f165",
+  "subject": "Rocket.Chat - Netsuite Access",
+  "who": "Richard Yuan (D.A. Davidson)",
+  "ask": "NetSuite password recovery needs the admin; asked Guilherme, you Cc",
+  "status": "new",
+  "elapsed_bd": 1
+ },
+ {
+  "kind": "waiting",
+  "thread_id": "1a0d3f4db806c2b1",
+  "subject": "Notice of Non-Renewal - Assist Digital (INV4051 2nd installment EUR 30,000)",
+  "who": "Assist Digital (Claudio Sanchirico)",
+  "ask": "cfo@ 21 Dec asked for payment status by 22 Dec; deadline passed",
   "status": "overdue",
-  "elapsed_bd": 14,
-  "due": "2026-12-11"
- },
- {
-  "kind": "my-action",
-  "thread_id": "1a28924b36965551",
-  "subject": "Lembrete: Vencimento INV70012422 (USD 2,400)",
-  "who": "David Smith (Drummond Advisors)",
-  "ask": "Reminder that Tax Planning Starter invoice USD 2,400 is due; payment needed",
-  "status": "new",
-  "elapsed_bd": 2
- },
- {
-  "kind": "my-action",
-  "thread_id": "1a2841e6a694cdb5",
-  "subject": "Alert: Sensitive Gmail rule updated",
-  "who": "Google Workspace Alerts (actor allan.monteiro@)",
-  "ask": "Admin changed a sensitive Gmail routing rule; check Alert Center",
-  "status": "new",
-  "elapsed_bd": 3
- },
- {
-  "kind": "waiting",
-  "thread_id": "1a298b1032d697f2",
-  "subject": "[URGENT] Curso s.r.o. overdue balance $3,570 (INV4620 final reminder)",
-  "who": "Curso s.r.o. (blahobyty.cz)",
-  "ask": "AR final reminder sent 21 Dec; no reply yet (collections clock 10 bd)",
-  "status": "due in 8 days",
-  "elapsed_bd": 2
- },
- {
-  "kind": "waiting",
-  "thread_id": "1a274a5209dc3266",
-  "subject": "[URGENT] Sanitas overdue balance 60,174.50 EUR (INV4586)",
-  "who": "Sanitas (sanitas.es)",
-  "ask": "AR final reminder sent 14 Dec; no reply yet (collections clock 10 bd)",
-  "status": "due in 3 days",
-  "elapsed_bd": 7
+  "elapsed_bd": 3,
+  "due": "2026-12-22"
  },
  {
   "kind": "waiting",
@@ -52,45 +43,90 @@
   "who": "D.A. Davidson (Richard Yuan)",
   "ask": "Your 10 Dec budget message awaits D.A. Davidson response",
   "status": "overdue",
-  "elapsed_bd": 9
+  "elapsed_bd": 10
  },
  {
   "kind": "waiting",
   "thread_id": "1a260678e9588f62",
   "subject": "Rocket.Chat Management Carve-Out Plan - Approved, Ready for Execution",
   "who": "Polsinelli (Matt Eckert)",
-  "ask": "Your 10 Dec execution message; Matt now corresponding with Gabriel in side thread",
+  "ask": "Your 10 Dec execution message; Matt now working with Gabriel in a side thread",
   "status": "overdue",
-  "elapsed_bd": 9
+  "elapsed_bd": 10
  },
  {
   "kind": "waiting",
-  "thread_id": "1a0d3f4db806c2b1",
-  "subject": "Notice of Non-Renewal - Assist Digital (INV4051 2nd installment EUR 30,000)",
-  "who": "Assist Digital (Claudio Sanchirico)",
-  "ask": "cfo@ 21 Dec asked for payment status by 22 Dec; installment due 15 Dec still unpaid",
-  "status": "overdue",
-  "elapsed_bd": 2,
-  "due": "2026-12-22"
+  "thread_id": "19ffc6efab801fa2",
+  "subject": "NEA management carve-out",
+  "who": "NEA (Arjun Jain / Nicole Hatcher)",
+  "ask": "Your 9 Dec message awaits NEA; cross-channel workstream",
+  "status": "quiet - confirm",
+  "elapsed_bd": 11
+ },
+ {
+  "kind": "waiting",
+  "thread_id": "1a274a5209dc3266",
+  "subject": "[URGENT] Sanitas overdue balance 60,174.50 EUR (INV4586)",
+  "who": "Sanitas (sanitas.es)",
+  "ask": "AR final reminder sent 14 Dec; no reply (collections clock 10 bd)",
+  "status": "due in 2 days",
+  "elapsed_bd": 8
  },
  {
   "kind": "waiting",
   "thread_id": "1a22d9ba7f77a3c6",
   "subject": "Account Reconciliation | Outstanding 2025 Invoice (INV4716 EUR 6,624)",
   "who": "OrderLemon (Diederick Splinter)",
-  "ask": "cfo@ 16 Dec asked for payment plan or payment by 3 Jan 2027",
-  "status": "due in 7 days",
-  "elapsed_bd": 5,
+  "ask": "cfo@ 16 Dec asked for reconciliation; stated deadline 3 Jan 2027",
+  "status": "due in 6 days",
+  "elapsed_bd": 6,
   "due": "2027-01-03"
  },
  {
   "kind": "waiting",
-  "thread_id": "19ffc6efab801fa2",
-  "subject": "NEA management carve-out",
-  "who": "NEA (Nicole Hatcher / Arjun Jain)",
-  "ask": "You replied 9 Dec; awaiting NEA feedback (cross-channel)",
-  "status": "quiet - confirm",
-  "elapsed_bd": 10
+  "thread_id": "1a298b1032d697f2",
+  "subject": "[URGENT] Curso s.r.o. overdue balance $3,570 (INV4620 final reminder)",
+  "who": "Curso s.r.o. (blahobyty.cz)",
+  "ask": "AR final reminder sent 21 Dec; no reply (collections clock 10 bd)",
+  "status": "due in 7 days",
+  "elapsed_bd": 3
+ },
+ {
+  "kind": "stale",
+  "thread_id": "1a23333f3b1142f2",
+  "subject": "Rocket.Chat - FY 2027 Board Meeting Dates (#032-#035)",
+  "who": "Antoine Cola\u00e7o (Valor)",
+  "ask": "His 3 Dec message (can't do NY 13 May, can do 12 Aug in SP) never answered; 15 bd, deadline 11 Dec passed; labels removed",
+  "status": "overdue",
+  "elapsed_bd": 15,
+  "due": "2026-12-11"
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a2a4165fd4dc5b8",
+  "subject": "Anthropic account email (subject hidden by connector)",
+  "who": "Anthropic",
+  "ask": "Automated Anthropic account email; archived unread-by-me",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a2a3914432a5196",
+  "subject": "Anthropic account email (subject hidden by connector)",
+  "who": "Anthropic",
+  "ask": "Automated Anthropic account email; archived unread-by-me",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a2a33cc7c4db737",
+  "subject": "Anthropic account email (subject hidden by connector)",
+  "who": "Anthropic",
+  "ask": "Automated Anthropic account email; archived unread-by-me",
+  "status": "archived",
+  "elapsed_bd": 0
  },
  {
   "kind": "elsewhere",
@@ -331,21 +367,21 @@
   "system": "TeamGuide"
  },
  {
-  "kind": "archived",
-  "thread_id": "1a2a0130fb62c790",
-  "subject": "Claude / Anthropic automated account email (1 of 2)",
-  "who": "Anthropic",
-  "ask": "Automated account email, content not readable by connector",
-  "status": "archived",
-  "elapsed_bd": 0
+  "kind": "elsewhere",
+  "subject": "Zoho CRM: ELTA Israel Aerospace Industries POC extension submitted for approval (Christian Calcagni, Concessions Approval)",
+  "who": "Zoho CRM",
+  "ask": "Approve or reject the concession",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Zoho CRM"
  },
  {
-  "kind": "archived",
-  "thread_id": "1a29fab2d83b2b8d",
-  "subject": "Claude / Anthropic automated account email (2 of 2)",
-  "who": "Anthropic",
-  "ask": "Automated account email, content not readable by connector",
-  "status": "archived",
-  "elapsed_bd": 0
+  "kind": "elsewhere",
+  "subject": "Deel: 13 items not synced to NetSuite (24 Dec alert)",
+  "who": "Deel",
+  "ask": "Review NetSuite sync failures",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "Deel"
  }
 ]
