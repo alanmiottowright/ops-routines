@@ -3,8 +3,8 @@
   "kind": "my-action",
   "thread_id": "1a2a499d57a64580",
   "subject": "CONFIDENTIAL: Agreement for your review",
-  "who": "Insperity (Renee Adams covering Tracy Giuffreda)",
-  "ask": "Insperity-prepared Separation and Release Agreement for Faria Masood attached for your review",
+  "who": "Insperity (Renee Adams)",
+  "ask": "Renee says she cannot open your attachment and asks to connect by phone (24 Dec)",
   "status": "new",
   "elapsed_bd": 1
  },
@@ -15,25 +15,16 @@
   "who": "Willians Mauricio (Drummond Advisors)",
   "ask": "Draft Q2/Q3 compilations sent to Guilherme and you; Willians on leave until 4 Jan",
   "status": "new",
-  "elapsed_bd": 2
- },
- {
-  "kind": "my-action",
-  "thread_id": "1a13bc9373b9f165",
-  "subject": "Rocket.Chat - Netsuite Access",
-  "who": "Richard Yuan (D.A. Davidson)",
-  "ask": "NetSuite password recovery needs the admin; asked Guilherme, you Cc",
-  "status": "new",
-  "elapsed_bd": 1
+  "elapsed_bd": 3
  },
  {
   "kind": "waiting",
   "thread_id": "1a0d3f4db806c2b1",
   "subject": "Notice of Non-Renewal - Assist Digital (INV4051 2nd installment EUR 30,000)",
   "who": "Assist Digital (Claudio Sanchirico)",
-  "ask": "cfo@ 21 Dec asked for payment status by 22 Dec; deadline passed",
+  "ask": "cfo@ 21 Dec asked for payment status by 22 Dec; deadline passed; next lever is escalation or counsel",
   "status": "overdue",
-  "elapsed_bd": 3,
+  "elapsed_bd": 4,
   "due": "2026-12-22"
  },
  {
@@ -43,90 +34,53 @@
   "who": "D.A. Davidson (Richard Yuan)",
   "ask": "Your 10 Dec budget message awaits D.A. Davidson response",
   "status": "overdue",
-  "elapsed_bd": 10
+  "elapsed_bd": 11
  },
  {
   "kind": "waiting",
   "thread_id": "1a260678e9588f62",
-  "subject": "Rocket.Chat Management Carve-Out Plan - Approved, Ready for Execution",
+  "subject": "Rocket.Chat Management Carve-Out Plan - Approved, Ready for execution",
   "who": "Polsinelli (Matt Eckert)",
-  "ask": "Your 10 Dec execution message; Matt now working with Gabriel in a side thread",
+  "ask": "Your 10 Dec message; Matt is also corresponding with Gabriel on a related thread",
   "status": "overdue",
-  "elapsed_bd": 10
+  "elapsed_bd": 11
  },
  {
   "kind": "waiting",
   "thread_id": "19ffc6efab801fa2",
   "subject": "NEA management carve-out",
   "who": "NEA (Arjun Jain / Nicole Hatcher)",
-  "ask": "Your 9 Dec message awaits NEA; cross-channel workstream",
-  "status": "quiet - confirm",
-  "elapsed_bd": 11
+  "ask": "Your 9 Dec reply to Nicole awaits NEA feedback; investor 5-bd clock",
+  "status": "overdue",
+  "elapsed_bd": 12
  },
  {
   "kind": "waiting",
   "thread_id": "1a274a5209dc3266",
   "subject": "[URGENT] Sanitas overdue balance 60,174.50 EUR (INV4586)",
   "who": "Sanitas (sanitas.es)",
-  "ask": "AR final reminder sent 14 Dec; no reply (collections clock 10 bd)",
-  "status": "due in 2 days",
-  "elapsed_bd": 8
+  "ask": "AR dunning 14 Dec; collections 10-bd clock; next lever is statement or escalation to their AP lead",
+  "status": "due in 1 days",
+  "elapsed_bd": 9
  },
  {
   "kind": "waiting",
   "thread_id": "1a22d9ba7f77a3c6",
-  "subject": "Account Reconciliation | Outstanding 2025 Invoice (INV4716 EUR 6,624)",
+  "subject": "Account Reconciliation | Outstanding 2025 Invoice (INV4716)",
   "who": "OrderLemon (Diederick Splinter)",
-  "ask": "cfo@ 16 Dec asked for reconciliation; stated deadline 3 Jan 2027",
-  "status": "due in 6 days",
-  "elapsed_bd": 6,
+  "ask": "cfo@ 16 Dec message awaits OrderLemon response; stated deadline 3 Jan",
+  "status": "due in 5 days",
+  "elapsed_bd": 7,
   "due": "2027-01-03"
  },
  {
   "kind": "waiting",
   "thread_id": "1a298b1032d697f2",
-  "subject": "[URGENT] Curso s.r.o. overdue balance $3,570 (INV4620 final reminder)",
+  "subject": "[URGENT] Curso s.r.o. overdue balance $3,570 (INV4620 final)",
   "who": "Curso s.r.o. (blahobyty.cz)",
-  "ask": "AR final reminder sent 21 Dec; no reply (collections clock 10 bd)",
-  "status": "due in 7 days",
-  "elapsed_bd": 3
- },
- {
-  "kind": "stale",
-  "thread_id": "1a23333f3b1142f2",
-  "subject": "Rocket.Chat - FY 2027 Board Meeting Dates (#032-#035)",
-  "who": "Antoine Cola\u00e7o (Valor)",
-  "ask": "His 3 Dec message (can't do NY 13 May, can do 12 Aug in SP) never answered; 15 bd, deadline 11 Dec passed; labels removed",
-  "status": "overdue",
-  "elapsed_bd": 15,
-  "due": "2026-12-11"
- },
- {
-  "kind": "archived",
-  "thread_id": "1a2a4165fd4dc5b8",
-  "subject": "Anthropic account email (subject hidden by connector)",
-  "who": "Anthropic",
-  "ask": "Automated Anthropic account email; archived unread-by-me",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a2a3914432a5196",
-  "subject": "Anthropic account email (subject hidden by connector)",
-  "who": "Anthropic",
-  "ask": "Automated Anthropic account email; archived unread-by-me",
-  "status": "archived",
-  "elapsed_bd": 0
- },
- {
-  "kind": "archived",
-  "thread_id": "1a2a33cc7c4db737",
-  "subject": "Anthropic account email (subject hidden by connector)",
-  "who": "Anthropic",
-  "ask": "Automated Anthropic account email; archived unread-by-me",
-  "status": "archived",
-  "elapsed_bd": 0
+  "ask": "AR dunning 21 Dec; collections 10-bd clock",
+  "status": "due in 6 days",
+  "elapsed_bd": 4
  },
  {
   "kind": "elsewhere",
@@ -232,15 +186,6 @@
  },
  {
   "kind": "elsewhere",
-  "subject": "Deel: 1 item failed to sync to NetSuite",
-  "who": "Deel",
-  "ask": "Review the NetSuite sync error",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Deel"
- },
- {
-  "kind": "elsewhere",
   "subject": "Insperity Health Care FSA open enrollment ends 31 Dec",
   "who": "Insperity Benefits",
   "ask": "Enroll if wanted",
@@ -270,7 +215,7 @@
  {
   "kind": "elsewhere",
   "subject": "Job approval requested: Operations Intern (reminder)",
-  "who": "Nat\u00e1lia Villain (People)",
+  "who": "Natália Villain (People)",
   "ask": "Approve opening the Operations Intern role",
   "status": "pending",
   "elapsed_bd": 0,
@@ -297,7 +242,7 @@
  {
   "kind": "elsewhere",
   "subject": "Zoho Sign: Order Forms - Partner (Amazic-Metrea to sales.ops; Carlos [EN]; Felipe [PT] IMA; Marcela reminder)",
-  "who": "Luis Zaleta / Carlos Mayorca / Felipe Guimar\u00e3es / Marcela Lima",
+  "who": "Luis Zaleta / Carlos Mayorca / Felipe Guimarães / Marcela Lima",
   "ask": "Several signature requests landed on sales.ops; confirm which are yours (Carlos's was recalled/completed, Felipe's IMA completed)",
   "status": "pending",
   "elapsed_bd": 0,
@@ -323,8 +268,8 @@
  },
  {
   "kind": "elsewhere",
-  "subject": "Zoho CRM: MP-RO [CitEng] Omnichannel deal discount approval (Felipe Guimar\u00e3es)",
-  "who": "Felipe Carvalho Guimar\u00e3es",
+  "subject": "Zoho CRM: MP-RO [CitEng] Omnichannel deal discount approval (Felipe Guimarães)",
+  "who": "Felipe Carvalho Guimarães",
   "ask": "Approve CBO/COO discount request, stage 0/1",
   "status": "pending",
   "elapsed_bd": 0,
@@ -332,7 +277,7 @@
  },
  {
   "kind": "elsewhere",
-  "subject": "Order Form - Partner (x4) - Felipe Guimar\u00e3es",
+  "subject": "Order Form - Partner (x4) - Felipe Guimarães",
   "who": "Zoho Sign",
   "ask": "Sign Order Form Partner requests",
   "status": "pending",
@@ -347,15 +292,6 @@
   "status": "pending",
   "elapsed_bd": 0,
   "system": "Zoho Sign"
- },
- {
-  "kind": "elsewhere",
-  "subject": "Deel: 68 items not synced with NetSuite (x3 alerts)",
-  "who": "Deel",
-  "ask": "Review NetSuite sync failures",
-  "status": "pending",
-  "elapsed_bd": 0,
-  "system": "Deel"
  },
  {
   "kind": "elsewhere",
@@ -377,9 +313,9 @@
  },
  {
   "kind": "elsewhere",
-  "subject": "Deel: 13 items not synced to NetSuite (24 Dec alert)",
+  "subject": "Deel: 11 items not synced to NetSuite (25 Dec alert)",
   "who": "Deel",
-  "ask": "Review NetSuite sync failures",
+  "ask": "Review the 11 unsynced items on the Deel NetSuite integration page",
   "status": "pending",
   "elapsed_bd": 0,
   "system": "Deel"
