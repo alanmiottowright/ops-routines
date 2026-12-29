@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-29",
+  "kind": "daily",
+  "generated_at": "2026-12-29T21:20:00Z",
+  "label": "Tue 29 Dec",
+  "tab": "29 Dec",
+  "window_text": "Unread as of 4:00 pm ET",
+  "counts": {
+    "needs": 1,
+    "read": 1,
+    "rooms_triaged": 12,
+    "marked_read": 11,
+    "held": 1
+  },
+  "needs": [
+    {
+      "room": "rocketchat-sales-ops",
+      "rid": "Tnz6huWGGDhwqPA3N",
+      "who": "Mayra Lima",
+      "ask": "Legal recommends keeping BCS (Factor Group) without add-ons, even free, over sanctions exposure; tags you and Gabriel to rediscuss if you want.",
+      "age_days": 0,
+      "link": "https://open.rocket.chat/group/rocketchat-sales-ops?msg=4CQaaYuEk5KyiXHLW"
+    }
+  ],
+  "read": [
+    {
+      "room": "[AI] Meeting Intelligence Hub (Recorder)",
+      "rid": "6b298244a2356709898d5824",
+      "who": "Julia Knabem",
+      "summary": "Feasibility done; Company Brain chosen as the source of meeting transcripts for the Meeting Intelligence Hub.",
+      "why": "Tooling/process decision for the AI initiative.",
+      "link": "https://open.rocket.chat/group/6gYJhDCxxtCLrZZTn?msg=mvPWBNhbJhwbSZJWG",
+      "important": false
+    }
+  ],
+  "skim": [
+    {
+      "room": "rocketchat-sales-ops",
+      "gist": "Also: VeriSign order form ready with SHI's special terms; Natalie takes over an account case and will send initial quotes (Stripe sub may be cancelled, renewal deal to follow).",
+      "link": "https://open.rocket.chat/group/rocketchat-sales-ops?msg=XM5W8PsXpEqwHuJ4d"
+    },
+    {
+      "room": "Marketing&Operations",
+      "gist": "Kristina built an icp-tier-identification skill and could shrink website forms; Adrien got Zoho CRM access.",
+      "link": "https://open.rocket.chat/group/marketing-and-operations?msg=qgBaDHfxjQutaHN2N"
+    },
+    {
+      "room": "rocketchat-dev",
+      "gist": "Setup wizard email field bug reported; two questions from devs; 9.2.0-rc.1 workspace update.",
+      "link": "https://open.rocket.chat/channel/rocketchat-dev?msg=QnW3iNLYnykHp76jB"
+    },
+    {
+      "room": "rocketchat-procurement",
+      "gist": "Kristina signed a contract; it can now go to Stripe for signature.",
+      "link": "https://open.rocket.chat/group/rocketchat-procurement?msg=xBsq3RbRGWNmdKXZd"
+    },
+    {
+      "room": "rocketchat-ai-club",
+      "gist": "Link shared on Gemini exfiltration testing.",
+      "link": "https://open.rocket.chat/channel/rocketchat-ai-club?msg=7V4jgMwUSsV1dbJQB"
+    },
+    {
+      "room": "Ops-Moment of Zen",
+      "gist": "Social chatter about a portable monitor.",
+      "link": "https://open.rocket.chat/group/s8mjihpamnz7qbd6q"
+    },
+    {
+      "room": "amw-email-triage",
+      "gist": "Daily email triage post: Sanitas INV4586 now overdue.",
+      "link": "https://open.rocket.chat/group/amw-email-triage"
+    }
+  ],
+  "quiet": [
+    {
+      "room": "rocketchat-sales-alerts",
+      "count": 30
+    },
+    {
+      "room": "rocketchat-website",
+      "count": 1
+    },
+    {
+      "room": "Rocket.Chat Core Team",
+      "count": 1
+    },
+    {
+      "room": "random",
+      "count": 1
+    }
+  ],
+  "quiet_note": "Nothing triggered.",
+  "watchlist": [
+    "BCS / Factor Group sanctions exposure"
+  ],
+  "integrity": "12 unread → 11 marked read, 1 held; the re-check matched. No failures. Note: the run message mentioned tier commands, stars and rcpost, but PROMPT.md has none of those, so I followed PROMPT.md (webhook posting).",
+  "dm": {
+    "rid": "6b04a6111b0e8554851a02c0",
+    "parent_id": "FqeMzJdNBrHK3dBns"
+  }
+}
