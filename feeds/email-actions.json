@@ -5,8 +5,8 @@
   "subject": "CONFIDENTIAL: Agreement for your review",
   "who": "Insperity (Renee Adams)",
   "ask": "Renee says she cannot open your attachment and asks to connect by phone (24 Dec)",
-  "status": "new",
-  "elapsed_bd": 1
+  "status": "due in 2 days",
+  "elapsed_bd": 3
  },
  {
   "kind": "my-action",
@@ -14,8 +14,8 @@
   "subject": "Compilation Q2 June / Q3 September 2026 - Signed",
   "who": "Willians Mauricio (Drummond Advisors)",
   "ask": "Draft Q2/Q3 compilations sent to Guilherme and you; Willians on leave until 4 Jan",
-  "status": "new",
-  "elapsed_bd": 3
+  "status": "overdue",
+  "elapsed_bd": 5
  },
  {
   "kind": "waiting",
@@ -24,7 +24,7 @@
   "who": "Assist Digital (Claudio Sanchirico)",
   "ask": "cfo@ 21 Dec asked for payment status by 22 Dec; deadline passed; next lever is escalation or counsel",
   "status": "overdue",
-  "elapsed_bd": 4,
+  "elapsed_bd": 6,
   "due": "2026-12-22"
  },
  {
@@ -34,7 +34,7 @@
   "who": "D.A. Davidson (Richard Yuan)",
   "ask": "Your 10 Dec budget message awaits D.A. Davidson response",
   "status": "overdue",
-  "elapsed_bd": 11
+  "elapsed_bd": 13
  },
  {
   "kind": "waiting",
@@ -43,7 +43,7 @@
   "who": "Polsinelli (Matt Eckert)",
   "ask": "Your 10 Dec message; Matt is also corresponding with Gabriel on a related thread",
   "status": "overdue",
-  "elapsed_bd": 11
+  "elapsed_bd": 13
  },
  {
   "kind": "waiting",
@@ -52,7 +52,7 @@
   "who": "NEA (Arjun Jain / Nicole Hatcher)",
   "ask": "Your 9 Dec reply to Nicole awaits NEA feedback; investor 5-bd clock",
   "status": "overdue",
-  "elapsed_bd": 12
+  "elapsed_bd": 14
  },
  {
   "kind": "waiting",
@@ -60,8 +60,8 @@
   "subject": "[URGENT] Sanitas overdue balance 60,174.50 EUR (INV4586)",
   "who": "Sanitas (sanitas.es)",
   "ask": "AR dunning 14 Dec; collections 10-bd clock; next lever is statement or escalation to their AP lead",
-  "status": "due in 1 days",
-  "elapsed_bd": 9
+  "status": "overdue",
+  "elapsed_bd": 11
  },
  {
   "kind": "waiting",
@@ -69,8 +69,8 @@
   "subject": "Account Reconciliation | Outstanding 2025 Invoice (INV4716)",
   "who": "OrderLemon (Diederick Splinter)",
   "ask": "cfo@ 16 Dec message awaits OrderLemon response; stated deadline 3 Jan",
-  "status": "due in 5 days",
-  "elapsed_bd": 7,
+  "status": "due in 3 days",
+  "elapsed_bd": 9,
   "due": "2027-01-03"
  },
  {
@@ -79,8 +79,8 @@
   "subject": "[URGENT] Curso s.r.o. overdue balance $3,570 (INV4620 final)",
   "who": "Curso s.r.o. (blahobyty.cz)",
   "ask": "AR dunning 21 Dec; collections 10-bd clock",
-  "status": "due in 6 days",
-  "elapsed_bd": 4
+  "status": "due in 4 days",
+  "elapsed_bd": 6
  },
  {
   "kind": "elsewhere",
@@ -215,7 +215,7 @@
  {
   "kind": "elsewhere",
   "subject": "Job approval requested: Operations Intern (reminder)",
-  "who": "Natália Villain (People)",
+  "who": "Nat\u00e1lia Villain (People)",
   "ask": "Approve opening the Operations Intern role",
   "status": "pending",
   "elapsed_bd": 0,
@@ -242,7 +242,7 @@
  {
   "kind": "elsewhere",
   "subject": "Zoho Sign: Order Forms - Partner (Amazic-Metrea to sales.ops; Carlos [EN]; Felipe [PT] IMA; Marcela reminder)",
-  "who": "Luis Zaleta / Carlos Mayorca / Felipe Guimarães / Marcela Lima",
+  "who": "Luis Zaleta / Carlos Mayorca / Felipe Guimar\u00e3es / Marcela Lima",
   "ask": "Several signature requests landed on sales.ops; confirm which are yours (Carlos's was recalled/completed, Felipe's IMA completed)",
   "status": "pending",
   "elapsed_bd": 0,
@@ -268,8 +268,8 @@
  },
  {
   "kind": "elsewhere",
-  "subject": "Zoho CRM: MP-RO [CitEng] Omnichannel deal discount approval (Felipe Guimarães)",
-  "who": "Felipe Carvalho Guimarães",
+  "subject": "Zoho CRM: MP-RO [CitEng] Omnichannel deal discount approval (Felipe Guimar\u00e3es)",
+  "who": "Felipe Carvalho Guimar\u00e3es",
   "ask": "Approve CBO/COO discount request, stage 0/1",
   "status": "pending",
   "elapsed_bd": 0,
@@ -277,7 +277,7 @@
  },
  {
   "kind": "elsewhere",
-  "subject": "Order Form - Partner (x4) - Felipe Guimarães",
+  "subject": "Order Form - Partner (x4) - Felipe Guimar\u00e3es",
   "who": "Zoho Sign",
   "ask": "Sign Order Form Partner requests",
   "status": "pending",
@@ -319,5 +319,32 @@
   "status": "pending",
   "elapsed_bd": 0,
   "system": "Deel"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Zoho Sign: Order Form Q101100 - Partner (Luis Zaleta)",
+  "who": "Luis Zaleta / Zoho Sign",
+  "ask": "Signature request, since completed - confirm nothing left to sign",
+  "status": "open",
+  "elapsed_bd": 0,
+  "system": "Zoho Sign"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "Zoho Sign: RC-OF-13551-V2 Totalbet Sp. z o.o.",
+  "who": "Luis Zaleta / Zoho Sign",
+  "ask": "Order form review/signature routed to orders.partners, since completed",
+  "status": "open",
+  "elapsed_bd": 0,
+  "system": "Zoho Sign"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "TeamGuide Pulse #5 survey",
+  "who": "TeamGuide",
+  "ask": "Complete the pulse survey",
+  "status": "open",
+  "elapsed_bd": 0,
+  "system": "TeamGuide"
  }
 ]
