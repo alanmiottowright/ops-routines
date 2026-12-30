@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-30",
+  "kind": "daily",
+  "generated_at": "2026-12-30T21:08:21Z",
+  "label": "Wed 30 Dec",
+  "tab": "30 Dec",
+  "window_text": "Unread as of 4:00 pm ET",
+  "counts": {
+    "needs": 1,
+    "read": 0,
+    "rooms_triaged": 9,
+    "marked_read": 8,
+    "held": 1
+  },
+  "needs": [
+    {
+      "room": "rocketchat-revenue-ops-team",
+      "rid": "Kwh8yvkdQfZcbyA9u",
+      "who": "Daniel Rosenberg",
+      "ask": "Review the final pipeline artifact: 8 Q1 deals may have the wrong ICP, and handraise, upsell and outreach definitions need confirming",
+      "age_days": 0,
+      "link": "https://open.rocket.chat/group/rocketchat-revenue-ops-team?msg=txDtBbpGQ99AJTPQd"
+    }
+  ],
+  "possibly_missed": [],
+  "read": [],
+  "skim": [
+    {
+      "room": "rocketchat-dev",
+      "gist": "Nazareno: infinite loader on Integrations > Zapier only in TEST_MODE (deprecated feature); also two UI quirks reported",
+      "link": "https://open.rocket.chat/channel/rocketchat-dev?msg=ekrB833qpmFKLg5eX"
+    },
+    {
+      "room": "RevOps-Pipeline-Reports-EMEA-APAC",
+      "gist": "Weekly regional report posted (Bruno Weiblen, week of 28 Dec)",
+      "link": "https://open.rocket.chat/group/RevOps-Pipeline-Reports-EMEA-APAC?msg=YMv6E9r9Cp6zj3nHn"
+    },
+    {
+      "room": "Out of Band Comms SKU",
+      "gist": "Kristina: Rocket.Chat listed in Gartner's Buyer's Guide to Out-of-Band Communication Platforms for Cybersecurity Incidents",
+      "link": "https://open.rocket.chat/group/JQvL9wG8sxfGmnsAC?msg=F88n3KTDwswjWhyvi"
+    },
+    {
+      "room": "rocketchat-security",
+      "gist": "Tasso shared a link only, no discussion",
+      "link": "https://open.rocket.chat/channel/rocketchat-security?msg=5CHQhW8YEA5RNej9J"
+    },
+    {
+      "room": "rocketchat-q-and-a",
+      "gist": "Koko daily emoji check-in",
+      "link": "https://open.rocket.chat/channel/rocketchat-q-and-a?msg=r9D5uLdoxmHcxjosD"
+    }
+  ],
+  "quiet": [
+    {
+      "room": "rocketchat-sales-alerts",
+      "count": 30
+    },
+    {
+      "room": "random",
+      "count": 4
+    },
+    {
+      "room": "RevOps-Pipeline-Reports-NORAM",
+      "count": 2
+    }
+  ],
+  "quiet_note": "Nothing triggered.",
+  "watchlist": [],
+  "integrity": "9 unread → 8 marked read, 1 held; the re-check matched (only rocketchat-revenue-ops-team remains unread). Previous held item (sales-ops BCS add-ons) is no longer unread, so it dropped off the feed. No failures.",
+  "dm": {
+    "rid": "6b04a6111b0e8554851a02c0",
+    "parent_id": "sRAjztzwy9XfTyrvo"
+  }
+}
