@@ -5,8 +5,8 @@
   "subject": "CONFIDENTIAL: Agreement for your review",
   "who": "Insperity (Renee Adams)",
   "ask": "Renee says she cannot open your attachment and asks to connect by phone (24 Dec)",
-  "status": "due in 2 days",
-  "elapsed_bd": 3
+  "status": "overdue",
+  "elapsed_bd": 5
  },
  {
   "kind": "my-action",
@@ -15,7 +15,7 @@
   "who": "Willians Mauricio (Drummond Advisors)",
   "ask": "Draft Q2/Q3 compilations sent to Guilherme and you; Willians on leave until 4 Jan",
   "status": "overdue",
-  "elapsed_bd": 5
+  "elapsed_bd": 7
  },
  {
   "kind": "waiting",
@@ -24,35 +24,35 @@
   "who": "Assist Digital (Claudio Sanchirico)",
   "ask": "cfo@ 21 Dec asked for payment status by 22 Dec; deadline passed; next lever is escalation or counsel",
   "status": "overdue",
-  "elapsed_bd": 6,
+  "elapsed_bd": 8,
   "due": "2026-12-22"
  },
  {
-  "kind": "waiting",
+  "kind": "stale",
   "thread_id": "1a260a372d2878ec",
   "subject": "Project Moon Landing - FY27 Budget for your review",
   "who": "D.A. Davidson (Richard Yuan)",
-  "ask": "Your 10 Dec budget message awaits D.A. Davidson response",
+  "ask": "Retired at 15+ bd with no reply: Your 10 Dec budget message awaits D.A. Davidson response",
   "status": "overdue",
-  "elapsed_bd": 13
+  "elapsed_bd": 15
  },
  {
-  "kind": "waiting",
+  "kind": "stale",
   "thread_id": "1a260678e9588f62",
   "subject": "Rocket.Chat Management Carve-Out Plan - Approved, Ready for execution",
   "who": "Polsinelli (Matt Eckert)",
-  "ask": "Your 10 Dec message; Matt is also corresponding with Gabriel on a related thread",
+  "ask": "Retired at 15+ bd with no reply: Your 10 Dec message; Matt is also corresponding with Gabriel on a related thread",
   "status": "overdue",
-  "elapsed_bd": 13
+  "elapsed_bd": 15
  },
  {
-  "kind": "waiting",
+  "kind": "stale",
   "thread_id": "19ffc6efab801fa2",
   "subject": "NEA management carve-out",
   "who": "NEA (Arjun Jain / Nicole Hatcher)",
-  "ask": "Your 9 Dec reply to Nicole awaits NEA feedback; investor 5-bd clock",
+  "ask": "Retired at 15+ bd with no reply: Your 9 Dec reply to Nicole awaits NEA feedback; investor 5-bd clock",
   "status": "overdue",
-  "elapsed_bd": 14
+  "elapsed_bd": 16
  },
  {
   "kind": "waiting",
@@ -61,7 +61,7 @@
   "who": "Sanitas (sanitas.es)",
   "ask": "AR dunning 14 Dec; collections 10-bd clock; next lever is statement or escalation to their AP lead",
   "status": "overdue",
-  "elapsed_bd": 11
+  "elapsed_bd": 13
  },
  {
   "kind": "waiting",
@@ -69,8 +69,8 @@
   "subject": "Account Reconciliation | Outstanding 2025 Invoice (INV4716)",
   "who": "OrderLemon (Diederick Splinter)",
   "ask": "cfo@ 16 Dec message awaits OrderLemon response; stated deadline 3 Jan",
-  "status": "due in 3 days",
-  "elapsed_bd": 9,
+  "status": "due in 1 days",
+  "elapsed_bd": 11,
   "due": "2027-01-03"
  },
  {
@@ -79,8 +79,8 @@
   "subject": "[URGENT] Curso s.r.o. overdue balance $3,570 (INV4620 final)",
   "who": "Curso s.r.o. (blahobyty.cz)",
   "ask": "AR dunning 21 Dec; collections 10-bd clock",
-  "status": "due in 4 days",
-  "elapsed_bd": 6
+  "status": "due in 2 days",
+  "elapsed_bd": 8
  },
  {
   "kind": "elsewhere",
@@ -188,7 +188,7 @@
   "kind": "elsewhere",
   "subject": "Insperity Health Care FSA open enrollment ends 31 Dec",
   "who": "Insperity Benefits",
-  "ask": "Enroll if wanted",
+  "ask": "Enroll if wanted; window closes 11:59pm Central today",
   "status": "pending",
   "elapsed_bd": 0,
   "system": "Insperity",
@@ -215,7 +215,7 @@
  {
   "kind": "elsewhere",
   "subject": "Job approval requested: Operations Intern (reminder)",
-  "who": "Nat\u00e1lia Villain (People)",
+  "who": "Natália Villain (People)",
   "ask": "Approve opening the Operations Intern role",
   "status": "pending",
   "elapsed_bd": 0,
@@ -242,7 +242,7 @@
  {
   "kind": "elsewhere",
   "subject": "Zoho Sign: Order Forms - Partner (Amazic-Metrea to sales.ops; Carlos [EN]; Felipe [PT] IMA; Marcela reminder)",
-  "who": "Luis Zaleta / Carlos Mayorca / Felipe Guimar\u00e3es / Marcela Lima",
+  "who": "Luis Zaleta / Carlos Mayorca / Felipe Guimarães / Marcela Lima",
   "ask": "Several signature requests landed on sales.ops; confirm which are yours (Carlos's was recalled/completed, Felipe's IMA completed)",
   "status": "pending",
   "elapsed_bd": 0,
@@ -268,8 +268,8 @@
  },
  {
   "kind": "elsewhere",
-  "subject": "Zoho CRM: MP-RO [CitEng] Omnichannel deal discount approval (Felipe Guimar\u00e3es)",
-  "who": "Felipe Carvalho Guimar\u00e3es",
+  "subject": "Zoho CRM: MP-RO [CitEng] Omnichannel deal discount approval (Felipe Guimarães)",
+  "who": "Felipe Carvalho Guimarães",
   "ask": "Approve CBO/COO discount request, stage 0/1",
   "status": "pending",
   "elapsed_bd": 0,
@@ -277,7 +277,7 @@
  },
  {
   "kind": "elsewhere",
-  "subject": "Order Form - Partner (x4) - Felipe Guimar\u00e3es",
+  "subject": "Order Form - Partner (x4) - Felipe Guimarães",
   "who": "Zoho Sign",
   "ask": "Sign Order Form Partner requests",
   "status": "pending",
@@ -346,5 +346,32 @@
   "status": "open",
   "elapsed_bd": 0,
   "system": "TeamGuide"
+ },
+ {
+  "kind": "elsewhere",
+  "subject": "E-sign requests on sales.ops: [EN] Order Form - Partner (Marcela reminder) and Linnovate NEMA Order Form (Christian Calcagni)",
+  "who": "Marcela Lima / Christian Calcagni",
+  "ask": "Sent to sales.ops@; confirm whether either is yours to sign",
+  "status": "pending",
+  "elapsed_bd": 0,
+  "system": "E-signature platform"
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a2c744d774bee1d",
+  "subject": "Meeting records: Dec 30, 2026 at 9:03 AM EST",
+  "who": "Google Meet",
+  "ask": "Meeting records uploaded to Drive",
+  "status": "archived",
+  "elapsed_bd": 0
+ },
+ {
+  "kind": "archived",
+  "thread_id": "1a2c8999c9bf8aec",
+  "subject": "Anthropic account email (not readable via connector)",
+  "who": "Anthropic",
+  "ask": "Automated account email",
+  "status": "archived",
+  "elapsed_bd": 0
  }
 ]
