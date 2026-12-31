@@ -1,0 +1,113 @@
+{
+  "id": "2026-12-31",
+  "kind": "daily",
+  "generated_at": "2026-12-31T21:09:01Z",
+  "label": "Thu 31 Dec",
+  "tab": "31 Dec",
+  "window_text": "Unread as of 4:00 pm ET",
+  "counts": {
+    "needs": 2,
+    "read": 2,
+    "rooms_triaged": 14,
+    "marked_read": 12,
+    "held": 2
+  },
+  "needs": [
+    {
+      "room": "Amanda Oliveira (DM)",
+      "rid": "ELdRTp6F4MGdGx9zjzssPT52X9eKWz8YmA",
+      "who": "Amanda Oliveira",
+      "ask": "Review the Dec26 ARR preview (14.7M): pending your review of Sep corrections, downsell and upsell",
+      "age_days": 0,
+      "link": "https://open.rocket.chat/direct/ELdRTp6F4MGdGx9zjzssPT52X9eKWz8YmA?msg=jT4ruRtu6rCZkKg5B"
+    },
+    {
+      "room": "rocketchat-revenue-ops-team",
+      "rid": "Kwh8yvkdQfZcbyA9u",
+      "who": "Daniel Rosenberg",
+      "ask": "Review the final pipeline artifact: 8 Q1 deals may have the wrong ICP, and handraise/upsell/outreach definitions need confirming",
+      "age_days": 1,
+      "link": "https://open.rocket.chat/group/rocketchat-revenue-ops-team?msg=txDtBbpGQ99AJTPQd"
+    }
+  ],
+  "possibly_missed": [],
+  "read": [
+    {
+      "room": "rocketchat-won-deals",
+      "rid": "aSzxwWNe9cNAsTHZR",
+      "who": "Team (Alan, Christian Calcagni, Bruno Weiblen)",
+      "summary": "Damovo/HZD deal closed; team congratulations thread (you replied). Earlier thread: EUR 500K commitment plus EUR 26.2K POC.",
+      "why": "Large deal (over $350K) closing Q4; drives booking, commission provision and the ARR figure.",
+      "link": "https://open.rocket.chat/channel/rocketchat-won-deals?msg=K5J3fIc9pg4W0RE2h",
+      "important": false
+    },
+    {
+      "room": "Customer Support Backroom",
+      "rid": "EHcemnckAFFisuS8K",
+      "who": "Gabriel Casals",
+      "summary": "Hosted customers are to be patched to the 9.1.3 RC release because of recently reported vulnerabilities; one self-managed customer already affected (Desk ticket linked).",
+      "why": "Security exposure across hosted customers.",
+      "link": "https://open.rocket.chat/group/Customer Support Backroom?msg=z6z2pYqfkYyrznZLg",
+      "important": false
+    }
+  ],
+  "skim": [
+    {
+      "room": "RevOps Alignment (Achy, Alan, Amanda)",
+      "gist": "Only Amanda thanking you after the Damovo booking plan; nothing open.",
+      "link": "https://open.rocket.chat/group/RevOps Alignment (Achy, Alan, Amanda)?msg=qWC8WNgCkbtJjYjz7"
+    },
+    {
+      "room": "rocketchat-dev",
+      "gist": "Federation CI job failing since 01:00 UTC, probably an expired license (Tasso Evangelista).",
+      "link": "https://open.rocket.chat/channel/rocketchat-dev?msg=iJeK4Z2C2KN2WZ6Ro"
+    },
+    {
+      "room": "rocketchat-security",
+      "gist": "Two links: NSA statement on post-quantum transition, and an X post.",
+      "link": "https://open.rocket.chat/channel/rocketchat-security?msg=L3YBtPMdDFkhq3lX9"
+    },
+    {
+      "room": "rocketchat-sales-ops",
+      "gist": "Thread on whether a customer received license keys; Jairo says not yet, send on the existing email thread.",
+      "link": "https://open.rocket.chat/group/rocketchat-sales-ops?msg=yhAXnmKALLuoHjb7o"
+    }
+  ],
+  "quiet": [
+    {
+      "room": "rocketchat-sales-alerts",
+      "count": 17
+    },
+    {
+      "room": "rocketchat-q-and-a",
+      "count": 1
+    },
+    {
+      "room": "random",
+      "count": 2
+    },
+    {
+      "room": "Koko DM",
+      "count": 1
+    },
+    {
+      "room": "Rocket.Chat Core Team",
+      "count": 1
+    },
+    {
+      "room": "amw-email-triage",
+      "count": 1
+    }
+  ],
+  "quiet_note": "Triggers fired in Customer Support Backroom (security) and rocketchat-won-deals (deal over $350K).",
+  "watchlist": [
+    "Damovo/HZD deal closed (31-Dec)",
+    "Dec26 ARR preview 14.7M",
+    "Hosted customers patch to 9.1.3 RC"
+  ],
+  "integrity": "14 unread → 12 marked read, 2 held; the re-check matched. amw-email-triage was marked read after only a glance at its latest message. No failures.",
+  "dm": {
+    "rid": "6b04a6111b0e8554851a02c0",
+    "parent_id": "qRTu66qGnFzatXCyy"
+  }
+}

@@ -1,1 +1,18 @@
-[{"rid":"Kwh8yvkdQfZcbyA9u","room":"rocketchat-revenue-ops-team","ask":"Daniel Rosenberg asks you, Amanda and Achylley to review the final pipeline artifact (8 Q1 deals may have wrong ICP; handraise/upsell/outreach definitions to confirm)","age_days":0,"held_since":"2026-12-30","link":"https://open.rocket.chat/group/rocketchat-revenue-ops-team?msg=txDtBbpGQ99AJTPQd"}]
+[
+  {
+    "rid": "Kwh8yvkdQfZcbyA9u",
+    "room": "rocketchat-revenue-ops-team",
+    "ask": "Daniel Rosenberg asks you, Amanda and Achylley to review the final pipeline artifact (8 Q1 deals may have wrong ICP; handraise/upsell/outreach definitions to confirm)",
+    "age_days": 1,
+    "held_since": "2026-12-30",
+    "link": "https://open.rocket.chat/group/rocketchat-revenue-ops-team?msg=txDtBbpGQ99AJTPQd"
+  },
+  {
+    "rid": "ELdRTp6F4MGdGx9zjzssPT52X9eKWz8YmA",
+    "room": "Amanda Oliveira (DM)",
+    "ask": "Amanda asks you to review the Dec26 ARR preview 14.7M (Sep corrections, downsell, upsell pending)",
+    "age_days": 0,
+    "held_since": "2026-12-31",
+    "link": "https://open.rocket.chat/direct/ELdRTp6F4MGdGx9zjzssPT52X9eKWz8YmA?msg=jT4ruRtu6rCZkKg5B"
+  }
+]
